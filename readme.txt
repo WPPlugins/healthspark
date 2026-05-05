@@ -1,11 +1,11 @@
 === HealthSpark Site Health Dashboard ===
-Contributors: pluginjoy, aacers
+Contributors: aacers
 Donate link: https://pluginjoy.com
-Tags: site health, accessibility, security, performance, compliance
+Tags: site health, performance, security, accessibility, seo audit, web vitals, lighthouse, gdpr, wcag, core web vitals, ai fixes, dashboard
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -110,6 +110,9 @@ Yes. With Pro you can white-label the plugin and use it on unlimited client site
 4. Welcome screen with first scan button
 
 == Changelog ==
+
+= 1.0.6 =
+* Readme metadata cleanup — fix contributors order; optimized search tags.
 
 = 1.0.5 =
 * **New**: v3 review boost — direct 5-star review URL pre-fills rating, lower friction.
