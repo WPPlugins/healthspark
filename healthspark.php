@@ -1,9 +1,12 @@
 <?php
+
+// v3 review boost (since 1.0.5)
+require_once plugin_dir_path( __FILE__ ) . 'includes/v3-review-boost.php';
 /**
  * Plugin Name:       HealthSpark Site Health Dashboard
  * Plugin URI:        https://wordpress.org/plugins/healthspark/
  * Description:       HealthSpark gives your site a complete health overview in one beautiful dashboard. Monitor accessibility, performance, security, SEO, and EU compliance with one-click fixes.
- * Version:           1.0.4
+* Version: 1.0.5
  * Author:            Pluginjoy
  * Author URI:        https://pluginjoy.com
  * License:           GPL-2.0-or-later
