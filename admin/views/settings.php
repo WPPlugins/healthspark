@@ -1,0 +1,74 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) exit;
+
+$healthspark_settings = get_option( 'healthspark_settings', array() );
+$healthspark_mods  = isset( $healthspark_settings['modules_enabled'] ) ? $healthspark_settings['modules_enabled'] : array();
+$healthspark_all_modules = array( 'accessibility', 'performance', 'security', 'seo', 'compliance' );
+?>
+
+<div class="healthspark-wrap">
+    <div class="healthspark-header">
+        <div class="healthspark-header__left">
+            <div class="healthspark-logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                <h1><?php esc_html_e( 'Settings', 'healthspark' ); ?></h1>
+            </div>
+        </div>
+        <div class="healthspark-header__right">
+            <a href="<?php echo esc_url( admin_url( 'admin.php?page=healthspark' ) ); ?>" class="healthspark-btn">
+                ← <?php esc_html_e( 'Back to Dashboard', 'healthspark' ); ?>
+            </a>
+        </div>
+    </div>
+
+    <form method="post" class="healthspark-settings-form">
+        <?php wp_nonce_field( 'healthspark_settings_nonce' ); ?>
+
+        <div class="healthspark-settings-section">
+            <h2><?php esc_html_e( 'Scan Modules', 'healthspark' ); ?></h2>
+            <p class="healthspark-settings-desc"><?php esc_html_e( 'Enable or disable individual scan modules.', 'healthspark' ); ?></p>
+
+            <div class="healthspark-settings-modules">
+                <?php foreach ( $healthspark_all_modules as $healthspark_mod ) :
+                    $healthspark_enabled = isset( $healthspark_mods[ $healthspark_mod ] ) ? $healthspark_mods[ $healthspark_mod ] : true;
+                    $healthspark_color = HealthSpark_Helpers::get_module_color( $healthspark_mod );
+                ?>
+                <label class="healthspark-settings-toggle">
+                    <input type="checkbox" name="module_<?php echo esc_attr( $healthspark_mod ); ?>" value="1" <?php checked( $healthspark_enabled ); ?>>
+                    <span class="healthspark-settings-toggle__slider"></span>
+                    <span class="healthspark-settings-toggle__icon" style="color: <?php echo esc_attr( $healthspark_color ); ?>">
+                        <?php echo wp_kses( HealthSpark_Helpers::get_module_icon( $healthspark_mod ), HealthSpark_Helpers::svg_kses_allowed() ); ?>
+                    </span>
+                    <span class="healthspark-settings-toggle__label"><?php echo esc_html( HealthSpark_Helpers::get_module_label( $healthspark_mod ) ); ?></span>
+                </label>
+                <?php endforeach; ?>
+            </div>
+        </div>
+
+        <div class="healthspark-settings-section">
+            <h2><?php esc_html_e( 'Email Reports', 'healthspark' ); ?> <span class="healthspark-pro-badge"><?php esc_html_e( 'Pro', 'healthspark' ); ?></span></h2>
+            <p class="healthspark-settings-desc"><?php esc_html_e( 'Receive scan reports by email after each scheduled scan.', 'healthspark' ); ?></p>
+
+            <label class="healthspark-settings-toggle" style="opacity: 0.5; pointer-events: none;">
+                <input type="checkbox" name="email_reports" value="1" disabled>
+                <span class="healthspark-settings-toggle__slider"></span>
+                <span class="healthspark-settings-toggle__label"><?php esc_html_e( 'Enable email reports', 'healthspark' ); ?></span>
+            </label>
+
+            <div class="healthspark-settings-field" style="opacity: 0.5;">
+                <label><?php esc_html_e( 'Report email address', 'healthspark' ); ?></label>
+                <input type="email" name="report_email" value="<?php echo esc_attr( $healthspark_settings['report_email'] ?? get_option( 'admin_email' ) ); ?>" disabled>
+            </div>
+
+            <a href="https://pluginjoy.com" target="_blank" class="healthspark-btn healthspark-btn--pro" style="margin-top: 8px;">
+                ⚡ <?php esc_html_e( 'Unlock with Pro', 'healthspark' ); ?>
+            </a>
+        </div>
+
+        <div class="healthspark-settings-actions">
+            <button type="submit" name="healthspark_save_settings" class="healthspark-btn healthspark-btn--primary">
+                <?php esc_html_e( 'Save Settings', 'healthspark' ); ?>
+            </button>
+        </div>
+    </form>
+</div>
