@@ -1,0 +1,1071 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: healthspark 1.1.1\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: Čeština <hello@sitebirds.com>\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n >= 2 && n <= 4) ? 1 : 2);\n"
+"X-Domain: healthspark\n"
+
+#: admin/class-healthspark-admin.php:28 admin/views/dashboard.php:23
+msgid "HealthSpark"
+msgstr "HealthSpark"
+
+#: admin/class-healthspark-admin.php:29 admin/class-healthspark-admin.php:70
+msgid "Dashboard"
+msgstr "Nástěnka"
+
+#: admin/class-healthspark-admin.php:30 admin/views/settings.php:17
+msgid "Settings"
+msgstr "Nastavení"
+
+#: admin/class-healthspark-admin.php:52 admin/views/dashboard.php:56
+msgid "Scanning your site..."
+msgstr "Skenuji váš web…"
+
+#: admin/class-healthspark-admin.php:53
+msgid "Scan complete!"
+msgstr "Sken dokončen!"
+
+#: admin/class-healthspark-admin.php:54
+msgid "An error occurred. Please try again."
+msgstr "Došlo k chybě. Zkuste to prosím znovu."
+
+#: admin/class-healthspark-admin.php:55
+msgid "Fixing..."
+msgstr "Opravuji…"
+
+#: admin/class-healthspark-admin.php:56
+msgid "Fixed"
+msgstr "Opraveno"
+
+#: admin/class-healthspark-admin.php:74
+msgid "Get Pro"
+msgstr "Získat Pro"
+
+#: admin/class-healthspark-admin.php:85 admin/class-healthspark-admin.php:98
+msgid "Unauthorized access."
+msgstr "Neoprávněný přístup."
+
+#: admin/class-healthspark-admin.php:115
+msgid "Settings saved."
+msgstr "Nastavení uloženo."
+
+#: admin/class-healthspark-ajax.php:29 admin/class-healthspark-ajax.php:63
+#: admin/class-healthspark-ajax.php:95
+#: includes/class-healthspark-review.php:127
+#: includes/class-healthspark-review.php:140
+msgid "Unauthorized"
+msgstr "Neoprávněný přístup"
+
+#: admin/class-healthspark-ajax.php:68
+msgid "No issue specified."
+msgstr "Nebyl zadán žádný problém."
+
+#: admin/class-healthspark-ajax.php:73 includes/class-healthspark-fixer.php:111
+msgid "This issue cannot be auto-fixed."
+msgstr "Tento problém nelze opravit automaticky."
+
+#: admin/class-healthspark-ajax.php:86
+msgid "Fix failed."
+msgstr "Oprava se nezdařila."
+
+#: admin/views/dashboard.php:33
+#, php-format
+msgid "Last scan: %s"
+msgstr "Poslední sken: %s"
+
+#: admin/views/dashboard.php:41
+msgid "Re-Scan Site"
+msgstr "Znovu naskenovat web"
+
+#: admin/views/dashboard.php:41
+msgid "Run First Scan"
+msgstr "Spustit první sken"
+
+#: admin/views/dashboard.php:45
+msgid "Upgrade to Pro"
+msgstr "Přejít na Pro"
+
+#: admin/views/dashboard.php:57
+msgid "Checking accessibility, performance, security, SEO, and compliance."
+msgstr "Kontroluji přístupnost, výkon, zabezpečení, SEO a soulad s předpisy."
+
+#: admin/views/dashboard.php:67
+msgid "Welcome to HealthSpark"
+msgstr "Vítejte v HealthSpark"
+
+#: admin/views/dashboard.php:68
+msgid "Your site's vital signs — all in one dashboard. Run your first scan to check accessibility, performance, security, SEO health, and EU compliance."
+msgstr "Životní funkce vašeho webu na jedné nástěnce. Spusťte první sken a zkontrolujte přístupnost, výkon, zabezpečení, stav SEO a soulad s předpisy EU."
+
+#: admin/views/dashboard.php:80
+msgid "Run Your First Scan"
+msgstr "Spustit první sken"
+
+#: admin/views/dashboard.php:108
+msgid "Total Issues"
+msgstr "Celkem problémů"
+
+#: admin/views/dashboard.php:112
+msgid "Critical"
+msgstr "Kritické"
+
+#: admin/views/dashboard.php:116
+msgid "Modules Active"
+msgstr "Aktivní moduly"
+
+#: admin/views/dashboard.php:179
+msgid "View details"
+msgstr "Zobrazit podrobnosti"
+
+#: admin/views/dashboard.php:195
+#, php-format
+msgid "%d checks passed"
+msgstr "%d kontrol úspěšně prošlo"
+
+#: admin/views/dashboard.php:229
+msgid "Unlock Full Power with HealthSpark Pro"
+msgstr "Odemkněte plný výkon s HealthSpark Pro"
+
+#: admin/views/dashboard.php:231
+msgid "Unlimited page scans (free: 5 recent pages)"
+msgstr "Neomezené skenování stránek (zdarma: 5 posledních stránek)"
+
+#: admin/views/dashboard.php:232
+msgid "AI-powered fix recommendations & priority action plans"
+msgstr "AI doporučení oprav a prioritizované akční plány"
+
+#: admin/views/dashboard.php:233
+msgid "PDF compliance & executive health reports"
+msgstr "PDF reporty shody a manažerské přehledy stavu webu"
+
+#: admin/views/dashboard.php:234
+msgid "Scheduled scans with score-drop email alerts"
+msgstr "Plánované skeny s e-mailovým upozorněním při poklesu skóre"
+
+#: admin/views/dashboard.php:235
+msgid "CRA & European Accessibility Act (EAA) readiness checks"
+msgstr "Kontroly připravenosti na CRA a Evropský akt o přístupnosti (EAA)"
+
+#: admin/views/dashboard.php:236
+msgid "White-label reporting for agencies"
+msgstr "White-label reporty pro agentury"
+
+#: admin/views/dashboard.php:239
+msgid "Get HealthSpark Pro"
+msgstr "Získat HealthSpark Pro"
+
+#: admin/views/settings.php:22
+msgid "Back to Dashboard"
+msgstr "Zpět na Nástěnku"
+
+#: admin/views/settings.php:31
+msgid "Scan Modules"
+msgstr "Moduly skenování"
+
+#: admin/views/settings.php:32
+msgid "Enable or disable individual scan modules."
+msgstr "Zapněte nebo vypněte jednotlivé moduly skenování."
+
+#: admin/views/settings.php:53 admin/views/settings.php:79
+msgid "Email Reports"
+msgstr "E-mailové reporty"
+
+#: admin/views/settings.php:54
+msgid "Receive scan reports by email after each scheduled scan."
+msgstr "Dostávejte e-mailem reporty po každém naplánovaném skenu."
+
+#: admin/views/settings.php:59 admin/views/settings.php:85
+msgid "Enable email reports"
+msgstr "Zapnout e-mailové reporty"
+
+#: admin/views/settings.php:63 admin/views/settings.php:89
+msgid "Report email address"
+msgstr "E-mailová adresa pro reporty"
+
+#: admin/views/settings.php:79
+msgid "Pro"
+msgstr "Pro"
+
+#: admin/views/settings.php:80
+msgid "Receive scan reports and score-drop alerts by email after each scheduled scan."
+msgstr "Dostávejte e-mailem reporty ze skenů a upozornění při poklesu skóre po každém naplánovaném skenu."
+
+#: admin/views/settings.php:94
+msgid "Unlock with HealthSpark Pro"
+msgstr "Odemknout s HealthSpark Pro"
+
+#: admin/views/settings.php:101
+msgid "Save Settings"
+msgstr "Uložit nastavení"
+
+#: includes/class-healthspark-fixer.php:46
+msgid "Auto-generate alt text"
+msgstr "Automaticky vygenerovat alt text"
+
+#: includes/class-healthspark-fixer.php:47
+msgid "Generates alt text from image filenames for all images missing alt text."
+msgstr "Vygeneruje alt text z názvů souborů u všech obrázků, kterým alt text chybí."
+
+#: includes/class-healthspark-fixer.php:51
+msgid "Enable search engine visibility"
+msgstr "Povolit viditelnost pro vyhledávače"
+
+#: includes/class-healthspark-fixer.php:52
+msgid "Allows search engines to index your site."
+msgstr "Umožní vyhledávačům indexovat váš web."
+
+#: includes/class-healthspark-fixer.php:56
+msgid "Disable debug display"
+msgstr "Vypnout zobrazování ladicích chyb"
+
+#: includes/class-healthspark-fixer.php:57
+msgid "Hides PHP errors from visitors by adding WP_DEBUG_DISPLAY = false to wp-config.php."
+msgstr "Skryje PHP chyby před návštěvníky přidáním WP_DEBUG_DISPLAY = false do wp-config.php."
+
+#: includes/class-healthspark-fixer.php:61
+msgid "Enable comment cookie consent"
+msgstr "Zapnout souhlas s cookies u komentářů"
+
+#: includes/class-healthspark-fixer.php:62
+msgid "Shows cookie consent checkbox on comment forms."
+msgstr "Zobrazí zaškrtávací pole pro souhlas s cookies ve formulářích komentářů."
+
+#: includes/class-healthspark-fixer.php:66
+msgid "Clean up spam & trash comments"
+msgstr "Vyčistit spamové a smazané komentáře"
+
+#: includes/class-healthspark-fixer.php:67
+msgid "Permanently deletes old spam and trashed comments to reduce stored personal data."
+msgstr "Trvale odstraní starý spam a komentáře v koši za účelem omezení uchovávaných osobních údajů."
+
+#: includes/class-healthspark-fixer.php:71
+msgid "Clean up post revisions"
+msgstr "Vyčistit revize příspěvků"
+
+#: includes/class-healthspark-fixer.php:72
+msgid "Removes old post revisions to optimize database size. Keeps the latest 5 per post."
+msgstr "Odstraní staré revize příspěvků pro optimalizaci velikosti databáze. Ponechá posledních 5 u každého příspěvku."
+
+#: includes/class-healthspark-fixer.php:76
+msgid "Set SEO-friendly permalinks"
+msgstr "Nastavit SEO-přátelské trvalé odkazy"
+
+#: includes/class-healthspark-fixer.php:77
+msgid "Changes permalink structure to \"Post name\" for better SEO."
+msgstr "Změní strukturu trvalých odkazů na „Název příspěvku“ pro lepší SEO."
+
+#: includes/class-healthspark-fixer.php:81
+msgid "Disable XML-RPC"
+msgstr "Zakázat XML-RPC"
+
+#: includes/class-healthspark-fixer.php:82
+msgid "Disables XML-RPC safely via WordPress filter (reversible anytime by deactivating HealthSpark)."
+msgstr "Bezpečně zakáže XML-RPC přes WordPress filtr (kdykoli vratné deaktivací pluginu HealthSpark)."
+
+#: includes/class-healthspark-fixer.php:86
+msgid "Disable file editor"
+msgstr "Zakázat editor souborů"
+
+#: includes/class-healthspark-fixer.php:87
+msgid "Adds DISALLOW_FILE_EDIT constant to wp-config.php."
+msgstr "Přidá konstantu DISALLOW_FILE_EDIT do wp-config.php."
+
+#: includes/class-healthspark-fixer.php:91
+msgid "Create privacy policy page"
+msgstr "Vytvořit stránku Zásady ochrany osobních údajů"
+
+#: includes/class-healthspark-fixer.php:92
+msgid "Creates a draft privacy policy page using the WordPress default template."
+msgstr "Vytvoří koncept stránky se zásadami ochrany osobních údajů pomocí výchozí šablony WordPressu."
+
+#: includes/class-healthspark-fixer.php:96
+#: includes/class-healthspark-scanner-security.php:158
+msgid "Manage users"
+msgstr "Spravovat uživatele"
+
+#: includes/class-healthspark-fixer.php:97
+msgid "The \"admin\" username cannot be auto-renamed. Please create a new admin and delete the old one."
+msgstr "Uživatelské jméno „admin“ nelze přejmenovat automaticky. Vytvořte prosím nového správce a původní účet smažte."
+
+#: includes/class-healthspark-fixer.php:117
+msgid "Fix method not found."
+msgstr "Metoda opravy nebyla nalezena."
+
+#: includes/class-healthspark-fixer.php:174
+#, php-format
+msgid "Added alt text to %d images."
+msgstr "Alt text byl přidán k %d obrázkům."
+
+#: includes/class-healthspark-fixer.php:189
+msgid "Search engine visibility has been enabled. Search engines can now index your site."
+msgstr "Viditelnost pro vyhledávače byla povolena. Vyhledávače nyní mohou váš web indexovat."
+
+#: includes/class-healthspark-fixer.php:219
+msgid "wp-config.php is not writable. Please add this line manually: define( 'WP_DEBUG_DISPLAY', false );"
+msgstr "Soubor wp-config.php není zapisovatelný. Přidejte prosím ručně tento řádek: define( 'WP_DEBUG_DISPLAY', false );"
+
+#: includes/class-healthspark-fixer.php:228
+msgid "Could not read wp-config.php."
+msgstr "Soubor wp-config.php nelze přečíst."
+
+#: includes/class-healthspark-fixer.php:250
+msgid "Could not safely locate WP_DEBUG in wp-config.php. Please set define( 'WP_DEBUG_DISPLAY', false ); manually."
+msgstr "Ve wp-config.php se nepodařilo bezpečně najít WP_DEBUG. Nastavte prosím ručně define( 'WP_DEBUG_DISPLAY', false );."
+
+#: includes/class-healthspark-fixer.php:258
+msgid "Failed to write wp-config.php. Please update it manually."
+msgstr "Zápis do souboru wp-config.php selhal. Upravte jej prosím ručně."
+
+#: includes/class-healthspark-fixer.php:264
+msgid "WP_DEBUG_DISPLAY has been set to false. Error messages are now hidden from visitors."
+msgstr "WP_DEBUG_DISPLAY bylo nastaveno na false. Chybové hlášky jsou nyní před návštěvníky skryty."
+
+#: includes/class-healthspark-fixer.php:276
+msgid "Comment cookie consent checkbox is now enabled on comment forms."
+msgstr "Zaškrtávací pole souhlasu s cookies je nyní ve formulářích komentářů zapnuto."
+
+#: includes/class-healthspark-fixer.php:305
+#, php-format
+msgid "Deleted %d old spam and trash comments and cleaned up orphaned data."
+msgstr "Smazáno %d starých spamových a smazaných komentářů a vyčištěna osiřelá data."
+
+#: includes/class-healthspark-fixer.php:361
+#, php-format
+msgid "Cleaned up %d old post revisions. Kept the latest 5 revisions per post."
+msgstr "Vyčištěno %d starých revizí příspěvků. U každého příspěvku bylo zachováno posledních 5 revizí."
+
+#: includes/class-healthspark-fixer.php:380
+msgid "Permalink structure set to \"Post name\" (/%postname%/). This is the most SEO-friendly option."
+msgstr "Struktura trvalých odkazů byla nastavena na „Název příspěvku“ (/%postname%/). Jedná se o nejvhodnější volbu pro SEO."
+
+#: includes/class-healthspark-fixer.php:393
+msgid "XML-RPC has been disabled via WordPress filter. This protects against brute-force and amplification attacks."
+msgstr "XML-RPC bylo zakázáno prostřednictvím filtru WordPressu. Chrání tak web před útoky hrubou silou a amplifikačními útoky."
+
+#: includes/class-healthspark-fixer.php:407
+msgid "wp-config.php is not writable. Please add this line manually: define( 'DISALLOW_FILE_EDIT', true );"
+msgstr "Soubor wp-config.php není zapisovatelný. Přidejte prosím ručně tento řádek: define( 'DISALLOW_FILE_EDIT', true );"
+
+#: includes/class-healthspark-fixer.php:417
+msgid "DISALLOW_FILE_EDIT is already defined in wp-config.php."
+msgstr "DISALLOW_FILE_EDIT je ve wp-config.php již definováno."
+
+#: includes/class-healthspark-fixer.php:445
+msgid "Could not find a safe insertion point in wp-config.php. Please add manually: define( 'DISALLOW_FILE_EDIT', true );"
+msgstr "Ve wp-config.php se nepodařilo najít bezpečné místo pro vložení. Přidejte prosím ručně: define( 'DISALLOW_FILE_EDIT', true );"
+
+#: includes/class-healthspark-fixer.php:454
+msgid "File editor has been disabled. The built-in code editor in Appearance and Plugins is now blocked."
+msgstr "Editor souborů byl zakázán. Vestavěný editor kódu v sekcích Vzhled a Pluginy je nyní zablokován."
+
+#: includes/class-healthspark-fixer.php:467
+msgid "A privacy policy page already exists."
+msgstr "Stránka se zásadami ochrany osobních údajů již existuje."
+
+#: includes/class-healthspark-fixer.php:475
+msgid "This is your privacy policy page. Please review and customize it to reflect your actual data handling practices."
+msgstr "Toto je vaše stránka se zásadami ochrany osobních údajů. Zkontrolujte ji prosím a upravte podle vašeho skutečného zpracování dat."
+
+#: includes/class-healthspark-fixer.php:479
+msgid "Privacy Policy"
+msgstr "Zásady ochrany osobních údajů"
+
+#: includes/class-healthspark-fixer.php:489
+msgid "Could not create the privacy policy page."
+msgstr "Stránku se zásadami ochrany osobních údajů se nepodařilo vytvořit."
+
+#: includes/class-healthspark-fixer.php:497
+msgid "Privacy policy page created as a draft. Please review and publish it:"
+msgstr "Stránka se zásadami ochrany osobních údajů byla vytvořena jako koncept. Zkontrolujte ji prosím a publikujte:"
+
+#: includes/class-healthspark-fixer.php:499
+msgid "Edit page"
+msgstr "Upravit stránku"
+
+#: includes/class-healthspark-helpers.php:52
+msgid "Good"
+msgstr "Dobrý"
+
+#: includes/class-healthspark-helpers.php:54
+msgid "Fair"
+msgstr "Průměrný"
+
+#: includes/class-healthspark-helpers.php:56
+msgid "Poor"
+msgstr "Špatný"
+
+#: includes/class-healthspark-helpers.php:106
+msgid "Never"
+msgstr "Nikdy"
+
+#: includes/class-healthspark-helpers.php:111
+msgid "Recently"
+msgstr "Nedávno"
+
+#: includes/class-healthspark-helpers.php:115
+#, php-format
+msgid "%s ago"
+msgstr "před %s"
+
+#: includes/class-healthspark-helpers.php:196
+msgid "Accessibility"
+msgstr "Přístupnost"
+
+#: includes/class-healthspark-helpers.php:197
+msgid "Performance"
+msgstr "Výkon"
+
+#: includes/class-healthspark-helpers.php:198
+msgid "Security"
+msgstr "Zabezpečení"
+
+#: includes/class-healthspark-helpers.php:199
+msgid "SEO Health"
+msgstr "Stav SEO"
+
+#: includes/class-healthspark-helpers.php:200
+msgid "Compliance"
+msgstr "Soulad s předpisy"
+
+#: includes/class-healthspark-review.php:93
+msgid "Your site scored great! HealthSpark helped you get there."
+msgstr "Váš web získal skvělé skóre! HealthSpark vám pomohl se tam dostat."
+
+#: includes/class-healthspark-review.php:95
+msgid "HealthSpark found important issues to fix. Is it helping you?"
+msgstr "HealthSpark našel důležité problémy k opravě. Pomáhá vám?"
+
+#: includes/class-healthspark-review.php:97
+msgid "HealthSpark is working to protect your site!"
+msgstr "HealthSpark chrání váš web!"
+
+#: includes/class-healthspark-review.php:102
+msgid "If HealthSpark is useful for you, a quick review on WordPress.org helps other site owners discover the plugin too."
+msgstr "Pokud je pro vás HealthSpark užitečný, krátká recenze na WordPress.org pomůže tento plugin objevit i dalším správcům webů."
+
+#: includes/class-healthspark-review.php:106
+msgid "Leave a Review"
+msgstr "Napsat recenzi"
+
+#: includes/class-healthspark-review.php:109
+msgid "Maybe Later"
+msgstr "Možná později"
+
+#: includes/class-healthspark-review.php:112
+msgid "Don't Show Again"
+msgstr "Znovu nezobrazovat"
+
+#: includes/class-healthspark-scanner-accessibility.php:47
+#: includes/class-healthspark-scanner-compliance.php:37
+#: includes/class-healthspark-scanner-performance.php:39
+#: includes/class-healthspark-scanner-security.php:41
+#: includes/class-healthspark-scanner-seo.php:118
+#, php-format
+msgid "%1$d of %2$d checks passed"
+msgstr "Prošlo %1$d z %2$d kontrol"
+
+#: includes/class-healthspark-scanner-accessibility.php:90
+msgid "Images Missing Alt Text"
+msgstr "Obrázky bez alt textu"
+
+#: includes/class-healthspark-scanner-accessibility.php:93
+#, php-format
+msgid "%1$d of %2$d images are missing alt text. Alt text is essential for screen readers and SEO."
+msgstr "%1$d z %2$d obrázků nemá alt text. Alternativní text je klíčový pro čtečky obrazovky a SEO."
+
+#: includes/class-healthspark-scanner-accessibility.php:98
+msgid "Improve with SiteFix"
+msgstr "Vylepšit pomocí SiteFix"
+
+#: includes/class-healthspark-scanner-accessibility.php:105
+msgid "All images have alt text"
+msgstr "Všechny obrázky mají alt text"
+
+#: includes/class-healthspark-scanner-accessibility.php:135
+msgid "Accessibility support is active"
+msgstr "Podpora přístupnosti je aktivní"
+
+#: includes/class-healthspark-scanner-accessibility.php:140
+msgid "Theme Not Accessibility-Ready"
+msgstr "Šablona není označena jako přístupná"
+
+#: includes/class-healthspark-scanner-accessibility.php:143
+#, php-format
+msgid "Your theme \"%s\" is not tagged as accessibility-ready. Add the SiteFix plugin to apply reversible WCAG 2.2 AA fixes automatically."
+msgstr "Vaše šablona „%s“ není označena jako připravená pro přístupnost (accessibility-ready). Přidejte plugin SiteFix pro automatické a vratné opravy WCAG 2.2 AA."
+
+#: includes/class-healthspark-scanner-accessibility.php:147
+msgid "Get SiteFix by PluginJoy"
+msgstr "Získat SiteFix od PluginJoy"
+
+#: includes/class-healthspark-scanner-accessibility.php:186
+msgid "Skip navigation links detected"
+msgstr "Odkazy pro přeskočení navigace nalezeny"
+
+#: includes/class-healthspark-scanner-accessibility.php:191
+msgid "No Skip Navigation Links"
+msgstr "Chybí odkazy pro přeskočení navigace"
+
+#: includes/class-healthspark-scanner-accessibility.php:192
+msgid "Skip links help keyboard users navigate past repetitive content. The SiteFix plugin adds skip navigation links automatically."
+msgstr "Odkazy pro přeskočení pomáhají uživatelům klávesnice přeskočit opakující se obsah. Plugin SiteFix tyto odkazy přidává automaticky."
+
+#: includes/class-healthspark-scanner-accessibility.php:194
+#: includes/class-healthspark-scanner-accessibility.php:286
+#: includes/class-healthspark-scanner-accessibility.php:338
+msgid "Fix with SiteFix"
+msgstr "Opravit pomocí SiteFix"
+
+#: includes/class-healthspark-scanner-accessibility.php:233
+msgid "Heading Hierarchy Issues"
+msgstr "Problémy v hierarchii nadpisů"
+
+#: includes/class-healthspark-scanner-accessibility.php:236
+#, php-format
+msgid "%d posts have heading level skips (e.g., jumping from H2 to H4). Use sequential heading levels."
+msgstr "%d příspěvků má přeskočené úrovně nadpisů (např. skok z H2 na H4). Používejte nadpisy postupně."
+
+#: includes/class-healthspark-scanner-accessibility.php:240
+#: includes/class-healthspark-scanner-seo.php:314
+#: includes/class-healthspark-scanner-seo.php:353
+#: includes/class-healthspark-scanner-seo.php:392
+msgid "Edit posts"
+msgstr "Upravit příspěvky"
+
+#: includes/class-healthspark-scanner-accessibility.php:247
+msgid "Heading structure is properly organized"
+msgstr "Struktura nadpisů je správně uspořádána"
+
+#: includes/class-healthspark-scanner-accessibility.php:278
+msgid "Form inputs have associated labels"
+msgstr "Formulářová pole mají přiřazené popisky"
+
+#: includes/class-healthspark-scanner-accessibility.php:283
+msgid "Forms Missing Labels"
+msgstr "Formulářům chybí popisky (labels)"
+
+#: includes/class-healthspark-scanner-accessibility.php:284
+msgid "Some form inputs may be missing associated label elements. Labels are essential for screen readers."
+msgstr "Některým vstupním polím formulářů mohou chybět přiřazené prvky label. Popisky jsou nezbytné pro čtečky obrazovky."
+
+#: includes/class-healthspark-scanner-accessibility.php:305
+msgid "HTML language attribute is set"
+msgstr "HTML atribut jazyka je nastaven"
+
+#: includes/class-healthspark-scanner-accessibility.php:310
+msgid "Language Attribute Not Set"
+msgstr "Atribut jazyka není nastaven"
+
+#: includes/class-healthspark-scanner-accessibility.php:311
+msgid "Set your site language in Settings > General for proper screen reader pronunciation."
+msgstr "Nastavte jazyk webu v Nastavení → Obecné pro správnou výslovnost čteček obrazovky."
+
+#: includes/class-healthspark-scanner-accessibility.php:313
+msgid "General Settings"
+msgstr "Obecné nastavení"
+
+#: includes/class-healthspark-scanner-accessibility.php:335
+msgid "Zoom Disabled in Viewport"
+msgstr "Přiblížení zakázáno v meta tagu viewport"
+
+#: includes/class-healthspark-scanner-accessibility.php:336
+msgid "maximum-scale=1 prevents users from zooming. Remove this restriction for better accessibility."
+msgstr "Atribut maximum-scale=1 brání uživatelům přiblížit stránku. Odstraňte toto omezení pro lepší přístupnost."
+
+#: includes/class-healthspark-scanner-accessibility.php:348
+msgid "Viewport meta tag is properly configured"
+msgstr "Meta tag viewport je správně nastaven"
+
+#: includes/class-healthspark-scanner-compliance.php:55
+msgid "Privacy policy page is published"
+msgstr "Stránka se zásadami ochrany osobních údajů je publikována"
+
+#: includes/class-healthspark-scanner-compliance.php:60
+msgid "Privacy Policy May Be Incomplete"
+msgstr "Zásady ochrany osobních údajů mohou být neúplné"
+
+#: includes/class-healthspark-scanner-compliance.php:61
+msgid "Your privacy policy page exists but seems very short. A comprehensive privacy policy is required under GDPR and other privacy laws."
+msgstr "Vaše stránka se zásadami ochrany osobních údajů existuje, ale zdá se velmi krátká. GDPR a další předpisy vyžadují ucelené zásady ochrany soukromí."
+
+#: includes/class-healthspark-scanner-compliance.php:63
+msgid "Edit privacy policy"
+msgstr "Upravit zásady ochrany soukromí"
+
+#: includes/class-healthspark-scanner-compliance.php:71
+msgid "No Privacy Policy Page"
+msgstr "Chybí stránka se zásadami ochrany osobních údajů"
+
+#: includes/class-healthspark-scanner-compliance.php:72
+msgid "No published privacy policy page was found. This is required under GDPR, CCPA, and other privacy regulations."
+msgstr "Nebyla nalezena publikovaná stránka se zásadami ochrany osobních údajů. Je povinná podle GDPR, CCPA a dalších předpisů na ochranu soukromí."
+
+#: includes/class-healthspark-scanner-compliance.php:74
+msgid "Create privacy policy"
+msgstr "Vytvořit zásady ochrany soukromí"
+
+#: includes/class-healthspark-scanner-compliance.php:140
+msgid "Cookie consent plugin is active"
+msgstr "Plugin pro souhlas s cookies je aktivní"
+
+#: includes/class-healthspark-scanner-compliance.php:145
+msgid "No Cookie Consent Mechanism"
+msgstr "Chybí mechanismus souhlasu s cookies"
+
+#: includes/class-healthspark-scanner-compliance.php:146
+msgid "No cookie consent plugin was detected. EU ePrivacy Directive and GDPR require explicit cookie consent for non-essential cookies."
+msgstr "Nebyl zjištěn žádný plugin pro souhlas s cookies. Směrnice EU ePrivacy a GDPR vyžadují výslovný souhlas pro volitelné (nikoli technicky nezbytné) cookies."
+
+#: includes/class-healthspark-scanner-compliance.php:148
+msgid "Browse consent plugins"
+msgstr "Procházet pluginy pro souhlas"
+
+#: includes/class-healthspark-scanner-compliance.php:165
+msgid "WordPress data export tools are available"
+msgstr "Nástroje WordPressu pro export dat jsou dostupné"
+
+#: includes/class-healthspark-scanner-compliance.php:170
+msgid "Data Export Tools Not Available"
+msgstr "Nástroje pro export dat nejsou dostupné"
+
+#: includes/class-healthspark-scanner-compliance.php:171
+msgid "Update WordPress to access built-in personal data export and erasure tools required for GDPR compliance."
+msgstr "Aktualizujte WordPress pro přístup k vestavěným nástrojům pro export a výmaz osobních údajů vyžadovaným podle GDPR."
+
+#: includes/class-healthspark-scanner-compliance.php:173
+#: includes/class-healthspark-scanner-security.php:67
+msgid "Update WordPress"
+msgstr "Aktualizovat WordPress"
+
+#: includes/class-healthspark-scanner-compliance.php:187
+msgid "Comment cookie consent checkbox is enabled"
+msgstr "Souhlas s cookies u komentářů je zapnut"
+
+#: includes/class-healthspark-scanner-compliance.php:193
+msgid "Comment Cookie Consent Missing"
+msgstr "Chybí souhlas s cookies u komentářů"
+
+#: includes/class-healthspark-scanner-compliance.php:194
+msgid "Enable the comment cookies consent checkbox in Settings → Discussion to comply with GDPR when storing commenter data."
+msgstr "Zapněte zaškrtávací pole souhlasu s cookies v Nastavení → Komentáře pro soulad s GDPR při ukládání údajů autorů komentářů."
+
+#: includes/class-healthspark-scanner-compliance.php:196
+msgid "Fix in Discussion Settings"
+msgstr "Opravit v Nastavení komentářů"
+
+#: includes/class-healthspark-scanner-compliance.php:203
+msgid "Comments are closed (no consent checkbox needed)"
+msgstr "Komentáře jsou uzavřeny (souhlas není potřeba)"
+
+#: includes/class-healthspark-scanner-compliance.php:218
+msgid "Privacy policy page is configured in Settings"
+msgstr "Stránka ochrany osobních údajů je přiřazena v Nastavení"
+
+#: includes/class-healthspark-scanner-compliance.php:223
+msgid "Privacy Policy Not Set in Settings"
+msgstr "Stránka ochrany osobních údajů není vybrána v Nastavení"
+
+#: includes/class-healthspark-scanner-compliance.php:224
+msgid "Assign a privacy policy page in Settings → Privacy. WordPress uses this for login and registration forms."
+msgstr "Přiřaďte stránku se zásadami ochrany osobních údajů v Nastavení → Soukromí. WordPress ji používá u přihlašovacích a registračních formulářů."
+
+#: includes/class-healthspark-scanner-compliance.php:226
+msgid "Set privacy page"
+msgstr "Nastavit stránku soukromí"
+
+#: includes/class-healthspark-scanner-compliance.php:250
+msgid "Old Spam/Trash Data Detected"
+msgstr "Nalezena stará data ve spamu/koši"
+
+#: includes/class-healthspark-scanner-compliance.php:253
+#, php-format
+msgid "%d old spam/trash comments are still in your database. GDPR requires minimizing stored personal data. Consider cleaning them up."
+msgstr "V databázi je stále %d starých spamových/smazaných komentářů. GDPR vyžaduje minimalizaci uchovávaných osobních údajů. Zvažte jejich vyčištění."
+
+#: includes/class-healthspark-scanner-compliance.php:257
+msgid "Clean up comments"
+msgstr "Vyčistit komentáře"
+
+#: includes/class-healthspark-scanner-compliance.php:264
+msgid "No excessive old spam/trash data found"
+msgstr "Nebylo nalezeno nadměrné množství starého spamu/koše"
+
+#: includes/class-healthspark-scanner-performance.php:87
+#, php-format
+msgid "%1$d images are larger than 500KB: %2$s. Compress or resize them to improve page load times."
+msgstr "%1$d obrázků je větších než 500 KB: %2$s. Zkomprimujte je nebo zmenšete pro rychlejší načítání stránek."
+
+#: includes/class-healthspark-scanner-performance.php:94
+msgid "Oversized Images Detected"
+msgstr "Nalezeny příliš velké obrázky"
+
+#: includes/class-healthspark-scanner-performance.php:97
+msgid "View Media Library"
+msgstr "Zobrazit Knihovnu médií"
+
+#: includes/class-healthspark-scanner-performance.php:104
+msgid "Images are properly optimized"
+msgstr "Obrázky jsou správně optimalizovány"
+
+#: includes/class-healthspark-scanner-performance.php:146
+msgid "Page caching is active"
+msgstr "Cachování stránek je aktivní"
+
+#: includes/class-healthspark-scanner-performance.php:151
+msgid "No Page Caching Detected"
+msgstr "Nebylo zjištěno cachování stránek"
+
+#: includes/class-healthspark-scanner-performance.php:152
+msgid "Page caching dramatically improves load times. Install a caching plugin for better performance."
+msgstr "Cachování stránek výrazně zrychluje načítání. Nainstalujte cachovací plugin pro lepší výkon."
+
+#: includes/class-healthspark-scanner-performance.php:154
+msgid "Install a caching plugin"
+msgstr "Nainstalovat cachovací plugin"
+
+#: includes/class-healthspark-scanner-performance.php:168
+msgid "Gzip compression is available"
+msgstr "Komprese Gzip je dostupná"
+
+#: includes/class-healthspark-scanner-performance.php:173
+msgid "Gzip Compression Not Available"
+msgstr "Komprese Gzip není dostupná"
+
+#: includes/class-healthspark-scanner-performance.php:174
+msgid "Enable Gzip compression on your server to reduce file sizes and improve load times."
+msgstr "Zapněte na serveru kompresi Gzip pro zmenšení velikosti souborů a rychlejší načítání."
+
+#: includes/class-healthspark-scanner-performance.php:176
+msgid "Install a performance plugin"
+msgstr "Nainstalovat plugin pro výkon"
+
+#: includes/class-healthspark-scanner-performance.php:192
+msgid "Too Many Active Plugins"
+msgstr "Příliš mnoho aktivních pluginů"
+
+#: includes/class-healthspark-scanner-performance.php:195
+#, php-format
+msgid "You have %d active plugins. Consider deactivating unused plugins to improve performance."
+msgstr "Máte %d aktivních pluginů. Zvažte deaktivaci nepoužívaných pluginů pro lepší výkon."
+
+#: includes/class-healthspark-scanner-performance.php:199
+msgid "Manage plugins"
+msgstr "Spravovat pluginy"
+
+#: includes/class-healthspark-scanner-performance.php:207
+#, php-format
+msgid "Active plugin count is reasonable (%d)"
+msgstr "Počet aktivních pluginů je přiměřený (%d)"
+
+#: includes/class-healthspark-scanner-performance.php:226
+msgid "Excessive Post Revisions"
+msgstr "Nadměrný počet revizí příspěvků"
+
+#: includes/class-healthspark-scanner-performance.php:229
+#, php-format
+msgid "%s post revisions are stored in your database. Consider limiting or cleaning revisions to keep your database lean."
+msgstr "V databázi je uloženo %s revizí příspěvků. Zvažte omezení nebo vyčištění revizí, aby databáze zůstala štíhlá."
+
+#: includes/class-healthspark-scanner-performance.php:233
+msgid "View posts"
+msgstr "Zobrazit příspěvky"
+
+#: includes/class-healthspark-scanner-performance.php:240
+msgid "Post revision count is under control"
+msgstr "Počet revizí příspěvků je pod kontrolou"
+
+#: includes/class-healthspark-scanner-performance.php:252
+msgid "Heartbeat API is running (default behavior)"
+msgstr "Heartbeat API běží (výchozí chování)"
+
+#: includes/class-healthspark-scanner-performance.php:266
+#, php-format
+msgid "PHP version is up to date (%s)"
+msgstr "Verze PHP je aktuální (%s)"
+
+#: includes/class-healthspark-scanner-performance.php:271
+msgid "PHP Version Could Be Newer"
+msgstr "Verze PHP by mohla být novější"
+
+#: includes/class-healthspark-scanner-performance.php:274
+#, php-format
+msgid "You are running PHP %s. Upgrading to PHP 8.0+ can improve performance by up to 30%%."
+msgstr "Používáte PHP %s. Přechod na PHP 8.0+ může zvýšit výkon až o 30 %%."
+
+#: includes/class-healthspark-scanner-performance.php:278
+msgid "About PHP updates"
+msgstr "O aktualizacích PHP"
+
+#: includes/class-healthspark-scanner-performance.php:285
+msgid "PHP Version Is Outdated"
+msgstr "Verze PHP je zastaralá"
+
+#: includes/class-healthspark-scanner-performance.php:288
+#, php-format
+msgid "You are running PHP %s which is no longer supported. Upgrade to PHP 8.0+ for security and performance."
+msgstr "Používáte PHP %s, které již není podporováno. Přejděte na PHP 8.0+ kvůli zabezpečení a výkonu."
+
+#: includes/class-healthspark-scanner-performance.php:292
+#: includes/class-healthspark-scanner-security.php:95
+#: includes/class-healthspark-scanner-security.php:112
+#: includes/class-healthspark-scanner-security.php:139
+#: includes/class-healthspark-scanner-security.php:182
+#: includes/class-healthspark-scanner-security.php:204
+#: includes/class-healthspark-scanner-security.php:267
+msgid "View Site Health"
+msgstr "Zobrazit Stav webu"
+
+#: includes/class-healthspark-scanner-performance.php:306
+msgid "Persistent object cache is active"
+msgstr "Trvalá objektová mezipaměť je aktivní"
+
+#: includes/class-healthspark-scanner-performance.php:311
+msgid "No Persistent Object Cache"
+msgstr "Chybí trvalá objektová mezipaměť"
+
+#: includes/class-healthspark-scanner-performance.php:312
+msgid "A persistent object cache (Redis/Memcached) can significantly reduce database queries and improve performance."
+msgstr "Trvalá objektová mezipaměť (Redis/Memcached) dokáže výrazně snížit počet databázových dotazů a zlepšit výkon."
+
+#: includes/class-healthspark-scanner-performance.php:314
+msgid "Browse caching plugins"
+msgstr "Procházet cachovací pluginy"
+
+#: includes/class-healthspark-scanner-security.php:59
+msgid "WordPress Update Available"
+msgstr "Je k dispozici aktualizace WordPressu"
+
+#: includes/class-healthspark-scanner-security.php:62
+#, php-format
+msgid "You are running WordPress %1$s. Version %2$s is available. Keep WordPress updated for security."
+msgstr "Používáte WordPress %1$s. K dispozici je verze %2$s. Udržujte WordPress aktuální kvůli zabezpečení."
+
+#: includes/class-healthspark-scanner-security.php:75
+#, php-format
+msgid "WordPress is up to date (%s)"
+msgstr "WordPress je aktuální (%s)"
+
+#: includes/class-healthspark-scanner-security.php:87
+msgid "SSL/HTTPS is active"
+msgstr "SSL/HTTPS je aktivní"
+
+#: includes/class-healthspark-scanner-security.php:92
+msgid "SSL/HTTPS Not Active"
+msgstr "SSL/HTTPS není aktivní"
+
+#: includes/class-healthspark-scanner-security.php:93
+msgid "Your site is not using HTTPS. SSL encrypts data between your site and visitors. Most hosts offer free SSL."
+msgstr "Váš web nepoužívá HTTPS. SSL šifruje data mezi webem a návštěvníky. Většina hostingů nabízí SSL zdarma."
+
+#: includes/class-healthspark-scanner-security.php:109
+msgid "Debug Mode Visible to Public"
+msgstr "Režim ladění je viditelný veřejnosti"
+
+#: includes/class-healthspark-scanner-security.php:110
+msgid "WP_DEBUG_DISPLAY is enabled. Error messages may reveal sensitive information to visitors. Disable it in wp-config.php."
+msgstr "WP_DEBUG_DISPLAY je zapnuto. Chybové hlášky mohou návštěvníkům prozradit citlivé údaje. Vypněte jej ve wp-config.php."
+
+#: includes/class-healthspark-scanner-security.php:119
+msgid "Debug display is disabled for visitors"
+msgstr "Zobrazování ladicích chyb pro návštěvníky je vypnuto"
+
+#: includes/class-healthspark-scanner-security.php:131
+msgid "File editor is disabled"
+msgstr "Editor souborů je zakázán"
+
+#: includes/class-healthspark-scanner-security.php:136
+msgid "File Editor Is Enabled"
+msgstr "Editor souborů je povolen"
+
+#: includes/class-healthspark-scanner-security.php:137
+msgid "The built-in file editor allows anyone with admin access to modify plugin/theme code. Disable it by adding DISALLOW_FILE_EDIT to wp-config.php."
+msgstr "Vestavěný editor souborů umožňuje komukoli s přístupem správce upravovat kód pluginů a šablon. Zakažte jej přidáním DISALLOW_FILE_EDIT do wp-config.php."
+
+#: includes/class-healthspark-scanner-security.php:155
+msgid "Default \"admin\" Username Exists"
+msgstr "Existuje výchozí uživatelské jméno „admin“"
+
+#: includes/class-healthspark-scanner-security.php:156
+msgid "The username \"admin\" is the first target for brute-force attacks. Create a new admin user with a unique username and delete this one."
+msgstr "Uživatelské jméno „admin“ je prvním cílem útoků hrubou silou. Vytvořte nového správce s jedinečným uživatelským jménem a tento účet smažte."
+
+#: includes/class-healthspark-scanner-security.php:165
+msgid "No default \"admin\" username found"
+msgstr "Výchozí uživatelské jméno „admin“ nebylo nalezeno"
+
+#: includes/class-healthspark-scanner-security.php:179
+msgid "Default Database Prefix"
+msgstr "Výchozí předpona databáze"
+
+#: includes/class-healthspark-scanner-security.php:180
+msgid "You are using the default \"wp_\" database prefix. A custom prefix adds an extra layer of protection against SQL injection attacks."
+msgstr "Používáte výchozí předponu databáze „wp_“. Vlastní předpona přidává další vrstvu ochrany před SQL injection útoky."
+
+#: includes/class-healthspark-scanner-security.php:189
+msgid "Custom database prefix is set"
+msgstr "Je nastavena vlastní předpona databáze"
+
+#: includes/class-healthspark-scanner-security.php:201
+msgid "XML-RPC Is Enabled"
+msgstr "XML-RPC je povoleno"
+
+#: includes/class-healthspark-scanner-security.php:202
+msgid "XML-RPC can be exploited for brute-force and DDoS attacks. If you don't use external apps to manage your site, consider disabling it."
+msgstr "XML-RPC lze zneužít k útokům hrubou silou a DDoS útokům. Pokud nepoužíváte externí aplikace pro správu webu, zvažte jeho zakázání."
+
+#: includes/class-healthspark-scanner-security.php:211
+msgid "XML-RPC is disabled"
+msgstr "XML-RPC je zakázáno"
+
+#: includes/class-healthspark-scanner-security.php:230
+msgid "Plugin Updates Available"
+msgstr "K dispozici jsou aktualizace pluginů"
+
+#: includes/class-healthspark-scanner-security.php:233
+#, php-format
+msgid "%d plugins have updates available. Outdated plugins are a major security risk."
+msgstr "Pro %d pluginů jsou k dispozici aktualizace. Zastaralé pluginy představují zásadní bezpečnostní riziko."
+
+#: includes/class-healthspark-scanner-security.php:237
+msgid "Update plugins"
+msgstr "Aktualizovat pluginy"
+
+#: includes/class-healthspark-scanner-security.php:244
+msgid "All plugins are up to date"
+msgstr "Všechny pluginy jsou aktuální"
+
+#: includes/class-healthspark-scanner-security.php:260
+msgid "wp-config.php Permissions Too Loose"
+msgstr "Příliš volná oprávnění souboru wp-config.php"
+
+#: includes/class-healthspark-scanner-security.php:263
+#, php-format
+msgid "wp-config.php has permissions %s. Recommended: 644 or stricter."
+msgstr "Soubor wp-config.php má oprávnění %s. Doporučeno: 644 nebo přísnější."
+
+#: includes/class-healthspark-scanner-security.php:274
+msgid "wp-config.php file permissions are secure"
+msgstr "Oprávnění souboru wp-config.php jsou bezpečná"
+
+#: includes/class-healthspark-scanner-security.php:305
+msgid "Security plugin is active"
+msgstr "Bezpečnostní plugin je aktivní"
+
+#: includes/class-healthspark-scanner-security.php:310
+msgid "No Security Plugin Detected"
+msgstr "Nebyl zjištěn žádný bezpečnostní plugin"
+
+#: includes/class-healthspark-scanner-security.php:311
+msgid "Consider installing a security plugin like Wordfence, Sucuri, or Solid Security for comprehensive protection."
+msgstr "Zvažte instalaci bezpečnostního pluginu, jako je Wordfence, Sucuri nebo Solid Security, pro komplexní ochranu."
+
+#: includes/class-healthspark-scanner-security.php:313
+msgid "Browse security plugins"
+msgstr "Procházet bezpečnostní pluginy"
+
+#: includes/class-healthspark-scanner-seo.php:135
+msgid "Search Engines Are Blocked!"
+msgstr "Vyhledávače jsou zablokovány!"
+
+#: includes/class-healthspark-scanner-seo.php:136
+msgid "Your site is set to discourage search engines from indexing. It will not appear in search results."
+msgstr "Váš web má nastaveno zakázat vyhledávačům indexování. Nebude se zobrazovat ve výsledcích vyhledávání."
+
+#: includes/class-healthspark-scanner-seo.php:138
+#: includes/class-healthspark-scanner-seo.php:254
+msgid "Fix in Settings"
+msgstr "Opravit v Nastavení"
+
+#: includes/class-healthspark-scanner-seo.php:145
+msgid "Search engines can index your site"
+msgstr "Vyhledávače mohou váš web indexovat"
+
+#: includes/class-healthspark-scanner-seo.php:201
+msgid "SEO plugin is active"
+msgstr "SEO plugin je aktivní"
+
+#: includes/class-healthspark-scanner-seo.php:206
+msgid "No SEO Plugin Detected"
+msgstr "Nebyl zjištěn žádný SEO plugin"
+
+#: includes/class-healthspark-scanner-seo.php:207
+msgid "An SEO plugin helps optimize meta tags, sitemaps, and structured data. Install one to improve your rankings."
+msgstr "SEO plugin pomáhá optimalizovat meta tagy, sitemapy a strukturovaná data. Nainstalujte jej pro lepší pozice ve vyhledávání."
+
+#: includes/class-healthspark-scanner-seo.php:209
+#: includes/class-healthspark-scanner-seo.php:234
+msgid "Browse SEO plugins"
+msgstr "Procházet SEO pluginy"
+
+#: includes/class-healthspark-scanner-seo.php:226
+msgid "XML sitemap is available"
+msgstr "XML sitemap je dostupná"
+
+#: includes/class-healthspark-scanner-seo.php:231
+msgid "No XML Sitemap Found"
+msgstr "Nebyla nalezena žádná XML sitemap"
+
+#: includes/class-healthspark-scanner-seo.php:232
+msgid "A sitemap helps search engines discover and index your content."
+msgstr "Mapa stránek (sitemap) pomáhá vyhledávačům objevit a indexovat váš obsah."
+
+#: includes/class-healthspark-scanner-seo.php:251
+msgid "Using Plain Permalinks"
+msgstr "Používáte základní trvalé odkazy"
+
+#: includes/class-healthspark-scanner-seo.php:252
+msgid "Use a descriptive structure like \"Post name\" for better SEO."
+msgstr "Pro lepší SEO použijte popisnou strukturu, například „Název příspěvku“."
+
+#: includes/class-healthspark-scanner-seo.php:261
+msgid "SEO-friendly permalink structure is active"
+msgstr "SEO-přátelská struktura trvalých odkazů je aktivní"
+
+#: includes/class-healthspark-scanner-seo.php:307
+msgid "Posts Missing Meta Descriptions"
+msgstr "Příspěvky bez meta popisu"
+
+#: includes/class-healthspark-scanner-seo.php:310
+#, php-format
+msgid "%d of your recent posts have no meta description or excerpt."
+msgstr "%d z vašich posledních příspěvků nemá meta popis ani výpis."
+
+#: includes/class-healthspark-scanner-seo.php:321
+msgid "Recent posts have meta descriptions"
+msgstr "Nedávné příspěvky mají meta popisy"
+
+#: includes/class-healthspark-scanner-seo.php:346
+msgid "Published Posts Without Titles"
+msgstr "Publikované příspěvky bez názvu"
+
+#: includes/class-healthspark-scanner-seo.php:349
+#, php-format
+msgid "%d published posts/pages have no title."
+msgstr "%d publikovaných příspěvků/stránek nemá název."
+
+#: includes/class-healthspark-scanner-seo.php:360
+msgid "All published content has titles"
+msgstr "Veškerý publikovaný obsah má názvy"
+
+#: includes/class-healthspark-scanner-seo.php:385
+msgid "Thin Content Detected"
+msgstr "Zjištěn řídký obsah (thin content)"
+
+#: includes/class-healthspark-scanner-seo.php:388
+#, php-format
+msgid "%d published posts/pages have very little content."
+msgstr "%d publikovaných příspěvků/stránek má velmi málo obsahu."
+
+#: includes/class-healthspark-scanner-seo.php:399
+msgid "Content length is generally adequate"
+msgstr "Délka obsahu je obecně dostatečná"

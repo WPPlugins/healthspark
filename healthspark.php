@@ -3,7 +3,7 @@
  * Plugin Name:       HealthSpark – Site Health Dashboard
  * Plugin URI:        https://wordpress.org/plugins/healthspark/
  * Description:       Complete WordPress site health overview in one dashboard. Monitor accessibility, performance, security, SEO health, and EU compliance with one-click fixes.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Author:            PluginJoy
  * Author URI:        https://pluginjoy.com
  * License:           GPL-2.0-or-later
@@ -12,7 +12,7 @@
  * Domain Path:       /languages
  * Requires at least: 6.0
  * Requires PHP:      7.4
- * Tested up to:      6.9
+ * Tested up to: 7.2
  *
  * @package HealthSpark
  */
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'HEALTHSPARK_VERSION', '1.1.0' );
+define( 'HEALTHSPARK_VERSION', '1.1.1' );
 define( 'HEALTHSPARK_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'HEALTHSPARK_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'HEALTHSPARK_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );
@@ -148,10 +148,10 @@ final class HealthSpark {
 	}
 
 	/**
-	 * Load text domain (WordPress.org auto-loads translations since WP 4.6).
+	 * Load bundled translations from /languages (WP.org language packs take precedence when available).
 	 */
 	public function load_textdomain() {
-		// Handled automatically by WordPress.org since WordPress 4.6.
+		load_plugin_textdomain( 'healthspark', false, dirname( plugin_basename( HEALTHSPARK_PLUGIN_FILE ) ) . '/languages' ); // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- fallback until WP.org language packs are generated.
 	}
 
 	/**

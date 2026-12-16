@@ -1,0 +1,1071 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: healthspark 1.1.1\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: Română <hello@sitebirds.com>\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n == 0 || (n % 100 > 0 && n % 100 < 20)) ? 1 : 2);\n"
+"X-Domain: healthspark\n"
+
+#: admin/class-healthspark-admin.php:28 admin/views/dashboard.php:23
+msgid "HealthSpark"
+msgstr "HealthSpark"
+
+#: admin/class-healthspark-admin.php:29 admin/class-healthspark-admin.php:70
+msgid "Dashboard"
+msgstr "Panou de control"
+
+#: admin/class-healthspark-admin.php:30 admin/views/settings.php:17
+msgid "Settings"
+msgstr "Setări"
+
+#: admin/class-healthspark-admin.php:52 admin/views/dashboard.php:56
+msgid "Scanning your site..."
+msgstr "Se scanează site-ul..."
+
+#: admin/class-healthspark-admin.php:53
+msgid "Scan complete!"
+msgstr "Scanare finalizată!"
+
+#: admin/class-healthspark-admin.php:54
+msgid "An error occurred. Please try again."
+msgstr "A apărut o eroare. Te rugăm să încerci din nou."
+
+#: admin/class-healthspark-admin.php:55
+msgid "Fixing..."
+msgstr "Se remediază..."
+
+#: admin/class-healthspark-admin.php:56
+msgid "Fixed"
+msgstr "Remediat"
+
+#: admin/class-healthspark-admin.php:74
+msgid "Get Pro"
+msgstr "Obține Pro"
+
+#: admin/class-healthspark-admin.php:85 admin/class-healthspark-admin.php:98
+msgid "Unauthorized access."
+msgstr "Acces neautorizat."
+
+#: admin/class-healthspark-admin.php:115
+msgid "Settings saved."
+msgstr "Setările au fost salvate."
+
+#: admin/class-healthspark-ajax.php:29 admin/class-healthspark-ajax.php:63
+#: admin/class-healthspark-ajax.php:95
+#: includes/class-healthspark-review.php:127
+#: includes/class-healthspark-review.php:140
+msgid "Unauthorized"
+msgstr "Neautorizat"
+
+#: admin/class-healthspark-ajax.php:68
+msgid "No issue specified."
+msgstr "Nu a fost specificată nicio problemă."
+
+#: admin/class-healthspark-ajax.php:73 includes/class-healthspark-fixer.php:111
+msgid "This issue cannot be auto-fixed."
+msgstr "Această problemă nu poate fi remediată automat."
+
+#: admin/class-healthspark-ajax.php:86
+msgid "Fix failed."
+msgstr "Remedierea a eșuat."
+
+#: admin/views/dashboard.php:33
+#, php-format
+msgid "Last scan: %s"
+msgstr "Ultima scanare: %s"
+
+#: admin/views/dashboard.php:41
+msgid "Re-Scan Site"
+msgstr "Rescanează site-ul"
+
+#: admin/views/dashboard.php:41
+msgid "Run First Scan"
+msgstr "Rulează prima scanare"
+
+#: admin/views/dashboard.php:45
+msgid "Upgrade to Pro"
+msgstr "Treci la Pro"
+
+#: admin/views/dashboard.php:57
+msgid "Checking accessibility, performance, security, SEO, and compliance."
+msgstr "Se verifică accesibilitatea, performanța, securitatea, SEO și conformitatea."
+
+#: admin/views/dashboard.php:67
+msgid "Welcome to HealthSpark"
+msgstr "Bun venit la HealthSpark"
+
+#: admin/views/dashboard.php:68
+msgid "Your site's vital signs — all in one dashboard. Run your first scan to check accessibility, performance, security, SEO health, and EU compliance."
+msgstr "Semnele vitale ale site-ului tău — toate într-un singur panou de control. Rulează prima scanare pentru a verifica accesibilitatea, performanța, securitatea, starea SEO și conformitatea UE."
+
+#: admin/views/dashboard.php:80
+msgid "Run Your First Scan"
+msgstr "Rulează prima scanare"
+
+#: admin/views/dashboard.php:108
+msgid "Total Issues"
+msgstr "Total probleme"
+
+#: admin/views/dashboard.php:112
+msgid "Critical"
+msgstr "Critice"
+
+#: admin/views/dashboard.php:116
+msgid "Modules Active"
+msgstr "Module active"
+
+#: admin/views/dashboard.php:179
+msgid "View details"
+msgstr "Vezi detalii"
+
+#: admin/views/dashboard.php:195
+#, php-format
+msgid "%d checks passed"
+msgstr "%d verificări trecute"
+
+#: admin/views/dashboard.php:229
+msgid "Unlock Full Power with HealthSpark Pro"
+msgstr "Deblochează puterea completă cu HealthSpark Pro"
+
+#: admin/views/dashboard.php:231
+msgid "Unlimited page scans (free: 5 recent pages)"
+msgstr "Scanări nelimitate de pagini (gratuit: 5 pagini recente)"
+
+#: admin/views/dashboard.php:232
+msgid "AI-powered fix recommendations & priority action plans"
+msgstr "Recomandări de remediere cu AI și planuri prioritizate de acțiune"
+
+#: admin/views/dashboard.php:233
+msgid "PDF compliance & executive health reports"
+msgstr "Rapoarte PDF de conformitate și executive privind starea site-ului"
+
+#: admin/views/dashboard.php:234
+msgid "Scheduled scans with score-drop email alerts"
+msgstr "Scanări programate cu alerte pe e-mail la scăderea scorului"
+
+#: admin/views/dashboard.php:235
+msgid "CRA & European Accessibility Act (EAA) readiness checks"
+msgstr "Verificări de conformitate CRA și European Accessibility Act (EAA)"
+
+#: admin/views/dashboard.php:236
+msgid "White-label reporting for agencies"
+msgstr "Raportare white-label pentru agenții"
+
+#: admin/views/dashboard.php:239
+msgid "Get HealthSpark Pro"
+msgstr "Obține HealthSpark Pro"
+
+#: admin/views/settings.php:22
+msgid "Back to Dashboard"
+msgstr "Înapoi la Panoul de control"
+
+#: admin/views/settings.php:31
+msgid "Scan Modules"
+msgstr "Module de scanare"
+
+#: admin/views/settings.php:32
+msgid "Enable or disable individual scan modules."
+msgstr "Activează sau dezactivează modulele individuale de scanare."
+
+#: admin/views/settings.php:53 admin/views/settings.php:79
+msgid "Email Reports"
+msgstr "Rapoarte pe e-mail"
+
+#: admin/views/settings.php:54
+msgid "Receive scan reports by email after each scheduled scan."
+msgstr "Primește rapoarte de scanare pe e-mail după fiecare scanare programată."
+
+#: admin/views/settings.php:59 admin/views/settings.php:85
+msgid "Enable email reports"
+msgstr "Activează rapoartele pe e-mail"
+
+#: admin/views/settings.php:63 admin/views/settings.php:89
+msgid "Report email address"
+msgstr "Adresă de e-mail pentru rapoarte"
+
+#: admin/views/settings.php:79
+msgid "Pro"
+msgstr "Pro"
+
+#: admin/views/settings.php:80
+msgid "Receive scan reports and score-drop alerts by email after each scheduled scan."
+msgstr "Primește rapoarte de scanare și alerte la scăderea scorului pe e-mail după fiecare scanare programată."
+
+#: admin/views/settings.php:94
+msgid "Unlock with HealthSpark Pro"
+msgstr "Deblochează cu HealthSpark Pro"
+
+#: admin/views/settings.php:101
+msgid "Save Settings"
+msgstr "Salvează setările"
+
+#: includes/class-healthspark-fixer.php:46
+msgid "Auto-generate alt text"
+msgstr "Generează automat text alt"
+
+#: includes/class-healthspark-fixer.php:47
+msgid "Generates alt text from image filenames for all images missing alt text."
+msgstr "Generează text alt din numele fișierelor de imagine pentru toate imaginile fără text alt."
+
+#: includes/class-healthspark-fixer.php:51
+msgid "Enable search engine visibility"
+msgstr "Activează vizibilitatea pentru motoarele de căutare"
+
+#: includes/class-healthspark-fixer.php:52
+msgid "Allows search engines to index your site."
+msgstr "Permite motoarelor de căutare să îți indexeze site-ul."
+
+#: includes/class-healthspark-fixer.php:56
+msgid "Disable debug display"
+msgstr "Dezactivează afișarea erorilor debug"
+
+#: includes/class-healthspark-fixer.php:57
+msgid "Hides PHP errors from visitors by adding WP_DEBUG_DISPLAY = false to wp-config.php."
+msgstr "Ascunde erorile PHP față de vizitatori adăugând WP_DEBUG_DISPLAY = false în wp-config.php."
+
+#: includes/class-healthspark-fixer.php:61
+msgid "Enable comment cookie consent"
+msgstr "Activează consimțământul pentru cookie-uri la comentarii"
+
+#: includes/class-healthspark-fixer.php:62
+msgid "Shows cookie consent checkbox on comment forms."
+msgstr "Afișează caseta de consimțământ pentru cookie-uri în formularele de comentarii."
+
+#: includes/class-healthspark-fixer.php:66
+msgid "Clean up spam & trash comments"
+msgstr "Curăță comentariile spam și din coșul de gunoi"
+
+#: includes/class-healthspark-fixer.php:67
+msgid "Permanently deletes old spam and trashed comments to reduce stored personal data."
+msgstr "Șterge permanent comentariile vechi de tip spam și din coșul de gunoi pentru a reduce datele personale stocate."
+
+#: includes/class-healthspark-fixer.php:71
+msgid "Clean up post revisions"
+msgstr "Curăță reviziile articolelor"
+
+#: includes/class-healthspark-fixer.php:72
+msgid "Removes old post revisions to optimize database size. Keeps the latest 5 per post."
+msgstr "Elimină reviziile vechi ale articolelor pentru a optimiza dimensiunea bazei de date. Păstrează ultimele 5 per articol."
+
+#: includes/class-healthspark-fixer.php:76
+msgid "Set SEO-friendly permalinks"
+msgstr "Setează legături permanente prietenoase SEO"
+
+#: includes/class-healthspark-fixer.php:77
+msgid "Changes permalink structure to \"Post name\" for better SEO."
+msgstr "Schimbă structura legăturilor permanente la „Nume articol” pentru un SEO mai bun."
+
+#: includes/class-healthspark-fixer.php:81
+msgid "Disable XML-RPC"
+msgstr "Dezactivează XML-RPC"
+
+#: includes/class-healthspark-fixer.php:82
+msgid "Disables XML-RPC safely via WordPress filter (reversible anytime by deactivating HealthSpark)."
+msgstr "Dezactivează XML-RPC în siguranță printr-un filtru WordPress (reversibil oricând prin dezactivarea HealthSpark)."
+
+#: includes/class-healthspark-fixer.php:86
+msgid "Disable file editor"
+msgstr "Dezactivează editorul de fișiere"
+
+#: includes/class-healthspark-fixer.php:87
+msgid "Adds DISALLOW_FILE_EDIT constant to wp-config.php."
+msgstr "Adaugă constanta DISALLOW_FILE_EDIT în wp-config.php."
+
+#: includes/class-healthspark-fixer.php:91
+msgid "Create privacy policy page"
+msgstr "Creează pagina de Politică de confidențialitate"
+
+#: includes/class-healthspark-fixer.php:92
+msgid "Creates a draft privacy policy page using the WordPress default template."
+msgstr "Creează o ciornă pentru pagina de Politică de confidențialitate folosind șablonul implicit WordPress."
+
+#: includes/class-healthspark-fixer.php:96
+#: includes/class-healthspark-scanner-security.php:158
+msgid "Manage users"
+msgstr "Gestionează utilizatorii"
+
+#: includes/class-healthspark-fixer.php:97
+msgid "The \"admin\" username cannot be auto-renamed. Please create a new admin and delete the old one."
+msgstr "Numele de utilizator „admin” nu poate fi redenumit automat. Te rugăm să creezi un administrator nou și să îl ștergi pe cel vechi."
+
+#: includes/class-healthspark-fixer.php:117
+msgid "Fix method not found."
+msgstr "Metoda de remediere nu a fost găsită."
+
+#: includes/class-healthspark-fixer.php:174
+#, php-format
+msgid "Added alt text to %d images."
+msgstr "A fost adăugat text alt la %d imagini."
+
+#: includes/class-healthspark-fixer.php:189
+msgid "Search engine visibility has been enabled. Search engines can now index your site."
+msgstr "Vizibilitatea pentru motoarele de căutare a fost activată. Motoarele de căutare pot acum să îți indexeze site-ul."
+
+#: includes/class-healthspark-fixer.php:219
+msgid "wp-config.php is not writable. Please add this line manually: define( 'WP_DEBUG_DISPLAY', false );"
+msgstr "wp-config.php nu are permisiuni de scriere. Te rugăm să adaugi manual această linie: define( 'WP_DEBUG_DISPLAY', false );"
+
+#: includes/class-healthspark-fixer.php:228
+msgid "Could not read wp-config.php."
+msgstr "Nu s-a putut citi wp-config.php."
+
+#: includes/class-healthspark-fixer.php:250
+msgid "Could not safely locate WP_DEBUG in wp-config.php. Please set define( 'WP_DEBUG_DISPLAY', false ); manually."
+msgstr "Nu s-a putut localiza în siguranță WP_DEBUG în wp-config.php. Te rugăm să setezi manual define( 'WP_DEBUG_DISPLAY', false );."
+
+#: includes/class-healthspark-fixer.php:258
+msgid "Failed to write wp-config.php. Please update it manually."
+msgstr "Scrierea în wp-config.php a eșuat. Te rugăm să îl actualizezi manual."
+
+#: includes/class-healthspark-fixer.php:264
+msgid "WP_DEBUG_DISPLAY has been set to false. Error messages are now hidden from visitors."
+msgstr "WP_DEBUG_DISPLAY a fost setat pe false. Mesajele de eroare sunt acum ascunse față de vizitatori."
+
+#: includes/class-healthspark-fixer.php:276
+msgid "Comment cookie consent checkbox is now enabled on comment forms."
+msgstr "Caseta de consimțământ pentru cookie-uri la comentarii este acum activată în formularele de comentarii."
+
+#: includes/class-healthspark-fixer.php:305
+#, php-format
+msgid "Deleted %d old spam and trash comments and cleaned up orphaned data."
+msgstr "Au fost șterse %d comentarii vechi de tip spam și din coșul de gunoi și au fost curățate datele orfane."
+
+#: includes/class-healthspark-fixer.php:361
+#, php-format
+msgid "Cleaned up %d old post revisions. Kept the latest 5 revisions per post."
+msgstr "Au fost curățate %d revizii vechi de articole. Au fost păstrate ultimele 5 revizii per articol."
+
+#: includes/class-healthspark-fixer.php:380
+msgid "Permalink structure set to \"Post name\" (/%postname%/). This is the most SEO-friendly option."
+msgstr "Structura legăturilor permanente a fost setată la „Nume articol” (/%postname%/). Aceasta este opțiunea cea mai prietenoasă pentru SEO."
+
+#: includes/class-healthspark-fixer.php:393
+msgid "XML-RPC has been disabled via WordPress filter. This protects against brute-force and amplification attacks."
+msgstr "XML-RPC a fost dezactivat printr-un filtru WordPress. Aceasta protejează împotriva atacurilor de tip brute-force și de amplificare."
+
+#: includes/class-healthspark-fixer.php:407
+msgid "wp-config.php is not writable. Please add this line manually: define( 'DISALLOW_FILE_EDIT', true );"
+msgstr "wp-config.php nu are permisiuni de scriere. Te rugăm să adaugi manual această linie: define( 'DISALLOW_FILE_EDIT', true );"
+
+#: includes/class-healthspark-fixer.php:417
+msgid "DISALLOW_FILE_EDIT is already defined in wp-config.php."
+msgstr "DISALLOW_FILE_EDIT este deja definit în wp-config.php."
+
+#: includes/class-healthspark-fixer.php:445
+msgid "Could not find a safe insertion point in wp-config.php. Please add manually: define( 'DISALLOW_FILE_EDIT', true );"
+msgstr "Nu s-a putut găsi un punct sigur de inserare în wp-config.php. Te rugăm să adaugi manual: define( 'DISALLOW_FILE_EDIT', true );"
+
+#: includes/class-healthspark-fixer.php:454
+msgid "File editor has been disabled. The built-in code editor in Appearance and Plugins is now blocked."
+msgstr "Editorul de fișiere a fost dezactivat. Editorul de cod integrat din Aspect și Module este acum blocat."
+
+#: includes/class-healthspark-fixer.php:467
+msgid "A privacy policy page already exists."
+msgstr "Există deja o pagină de Politică de confidențialitate."
+
+#: includes/class-healthspark-fixer.php:475
+msgid "This is your privacy policy page. Please review and customize it to reflect your actual data handling practices."
+msgstr "Aceasta este pagina ta de Politică de confidențialitate. Te rugăm să o revizuiești și să o personalizezi astfel încât să reflecte practicile tale reale de prelucrare a datelor."
+
+#: includes/class-healthspark-fixer.php:479
+msgid "Privacy Policy"
+msgstr "Politică de confidențialitate"
+
+#: includes/class-healthspark-fixer.php:489
+msgid "Could not create the privacy policy page."
+msgstr "Nu s-a putut crea pagina de Politică de confidențialitate."
+
+#: includes/class-healthspark-fixer.php:497
+msgid "Privacy policy page created as a draft. Please review and publish it:"
+msgstr "Pagina de Politică de confidențialitate a fost creată ca ciornă. Te rugăm să o revizuiești și să o publici:"
+
+#: includes/class-healthspark-fixer.php:499
+msgid "Edit page"
+msgstr "Editează pagina"
+
+#: includes/class-healthspark-helpers.php:52
+msgid "Good"
+msgstr "Bun"
+
+#: includes/class-healthspark-helpers.php:54
+msgid "Fair"
+msgstr "Satisfăcător"
+
+#: includes/class-healthspark-helpers.php:56
+msgid "Poor"
+msgstr "Slab"
+
+#: includes/class-healthspark-helpers.php:106
+msgid "Never"
+msgstr "Niciodată"
+
+#: includes/class-healthspark-helpers.php:111
+msgid "Recently"
+msgstr "Recent"
+
+#: includes/class-healthspark-helpers.php:115
+#, php-format
+msgid "%s ago"
+msgstr "acum %s"
+
+#: includes/class-healthspark-helpers.php:196
+msgid "Accessibility"
+msgstr "Accesibilitate"
+
+#: includes/class-healthspark-helpers.php:197
+msgid "Performance"
+msgstr "Performanță"
+
+#: includes/class-healthspark-helpers.php:198
+msgid "Security"
+msgstr "Securitate"
+
+#: includes/class-healthspark-helpers.php:199
+msgid "SEO Health"
+msgstr "Stare SEO"
+
+#: includes/class-healthspark-helpers.php:200
+msgid "Compliance"
+msgstr "Conformitate"
+
+#: includes/class-healthspark-review.php:93
+msgid "Your site scored great! HealthSpark helped you get there."
+msgstr "Site-ul tău a obținut un scor excelent! HealthSpark te-a ajutat să ajungi aici."
+
+#: includes/class-healthspark-review.php:95
+msgid "HealthSpark found important issues to fix. Is it helping you?"
+msgstr "HealthSpark a găsit probleme importante de remediat. Îți este de ajutor?"
+
+#: includes/class-healthspark-review.php:97
+msgid "HealthSpark is working to protect your site!"
+msgstr "HealthSpark lucrează pentru a-ți proteja site-ul!"
+
+#: includes/class-healthspark-review.php:102
+msgid "If HealthSpark is useful for you, a quick review on WordPress.org helps other site owners discover the plugin too."
+msgstr "Dacă HealthSpark îți este util, o recenzie rapidă pe WordPress.org îi ajută și pe alți proprietari de site-uri să descopere pluginul."
+
+#: includes/class-healthspark-review.php:106
+msgid "Leave a Review"
+msgstr "Lasă o recenzie"
+
+#: includes/class-healthspark-review.php:109
+msgid "Maybe Later"
+msgstr "Poate mai târziu"
+
+#: includes/class-healthspark-review.php:112
+msgid "Don't Show Again"
+msgstr "Nu mai arăta"
+
+#: includes/class-healthspark-scanner-accessibility.php:47
+#: includes/class-healthspark-scanner-compliance.php:37
+#: includes/class-healthspark-scanner-performance.php:39
+#: includes/class-healthspark-scanner-security.php:41
+#: includes/class-healthspark-scanner-seo.php:118
+#, php-format
+msgid "%1$d of %2$d checks passed"
+msgstr "%1$d din %2$d verificări trecute"
+
+#: includes/class-healthspark-scanner-accessibility.php:90
+msgid "Images Missing Alt Text"
+msgstr "Imagini fără text alt"
+
+#: includes/class-healthspark-scanner-accessibility.php:93
+#, php-format
+msgid "%1$d of %2$d images are missing alt text. Alt text is essential for screen readers and SEO."
+msgstr "%1$d din %2$d imagini nu au text alt. Textul alt este esențial pentru cititoarele de ecran și pentru SEO."
+
+#: includes/class-healthspark-scanner-accessibility.php:98
+msgid "Improve with SiteFix"
+msgstr "Îmbunătățește cu SiteFix"
+
+#: includes/class-healthspark-scanner-accessibility.php:105
+msgid "All images have alt text"
+msgstr "Toate imaginile au text alt"
+
+#: includes/class-healthspark-scanner-accessibility.php:135
+msgid "Accessibility support is active"
+msgstr "Suportul pentru accesibilitate este activ"
+
+#: includes/class-healthspark-scanner-accessibility.php:140
+msgid "Theme Not Accessibility-Ready"
+msgstr "Tema nu este pregătită pentru accesibilitate"
+
+#: includes/class-healthspark-scanner-accessibility.php:143
+#, php-format
+msgid "Your theme \"%s\" is not tagged as accessibility-ready. Add the SiteFix plugin to apply reversible WCAG 2.2 AA fixes automatically."
+msgstr "Tema ta „%s” nu este etichetată ca fiind pregătită pentru accesibilitate. Adaugă pluginul SiteFix pentru a aplica automat remedieri reversibile WCAG 2.2 AA."
+
+#: includes/class-healthspark-scanner-accessibility.php:147
+msgid "Get SiteFix by PluginJoy"
+msgstr "Obține SiteFix de la PluginJoy"
+
+#: includes/class-healthspark-scanner-accessibility.php:186
+msgid "Skip navigation links detected"
+msgstr "Linkuri „Sari la conținut” detectate"
+
+#: includes/class-healthspark-scanner-accessibility.php:191
+msgid "No Skip Navigation Links"
+msgstr "Lipsesc linkurile de omitere a navigării"
+
+#: includes/class-healthspark-scanner-accessibility.php:192
+msgid "Skip links help keyboard users navigate past repetitive content. The SiteFix plugin adds skip navigation links automatically."
+msgstr "Linkurile de omitere a navigării ajută utilizatorii de tastatură să sară peste conținutul repetitiv. Pluginul SiteFix adaugă automat aceste linkuri."
+
+#: includes/class-healthspark-scanner-accessibility.php:194
+#: includes/class-healthspark-scanner-accessibility.php:286
+#: includes/class-healthspark-scanner-accessibility.php:338
+msgid "Fix with SiteFix"
+msgstr "Remediază cu SiteFix"
+
+#: includes/class-healthspark-scanner-accessibility.php:233
+msgid "Heading Hierarchy Issues"
+msgstr "Probleme în ierarhia titlurilor"
+
+#: includes/class-healthspark-scanner-accessibility.php:236
+#, php-format
+msgid "%d posts have heading level skips (e.g., jumping from H2 to H4). Use sequential heading levels."
+msgstr "%d articole au niveluri de titlu sărite (de ex. salt de la H2 la H4). Folosește niveluri de titlu secvențiale."
+
+#: includes/class-healthspark-scanner-accessibility.php:240
+#: includes/class-healthspark-scanner-seo.php:314
+#: includes/class-healthspark-scanner-seo.php:353
+#: includes/class-healthspark-scanner-seo.php:392
+msgid "Edit posts"
+msgstr "Editează articolele"
+
+#: includes/class-healthspark-scanner-accessibility.php:247
+msgid "Heading structure is properly organized"
+msgstr "Structura titlurilor este organizată corect"
+
+#: includes/class-healthspark-scanner-accessibility.php:278
+msgid "Form inputs have associated labels"
+msgstr "Câmpurile de formular au etichete asociate"
+
+#: includes/class-healthspark-scanner-accessibility.php:283
+msgid "Forms Missing Labels"
+msgstr "Formulare fără etichete"
+
+#: includes/class-healthspark-scanner-accessibility.php:284
+msgid "Some form inputs may be missing associated label elements. Labels are essential for screen readers."
+msgstr "Unele câmpuri de formular pot lipsi de elemente label asociate. Etichetele sunt esențiale pentru cititoarele de ecran."
+
+#: includes/class-healthspark-scanner-accessibility.php:305
+msgid "HTML language attribute is set"
+msgstr "Atributul HTML de limbă este setat"
+
+#: includes/class-healthspark-scanner-accessibility.php:310
+msgid "Language Attribute Not Set"
+msgstr "Atributul de limbă nu este setat"
+
+#: includes/class-healthspark-scanner-accessibility.php:311
+msgid "Set your site language in Settings > General for proper screen reader pronunciation."
+msgstr "Setează limba site-ului în Setări > Generale pentru o pronunție corectă în cititoarele de ecran."
+
+#: includes/class-healthspark-scanner-accessibility.php:313
+msgid "General Settings"
+msgstr "Setări generale"
+
+#: includes/class-healthspark-scanner-accessibility.php:335
+msgid "Zoom Disabled in Viewport"
+msgstr "Zoom dezactivat în Viewport"
+
+#: includes/class-healthspark-scanner-accessibility.php:336
+msgid "maximum-scale=1 prevents users from zooming. Remove this restriction for better accessibility."
+msgstr "maximum-scale=1 împiedică utilizatorii să facă zoom. Elimină această restricție pentru o accesibilitate mai bună."
+
+#: includes/class-healthspark-scanner-accessibility.php:348
+msgid "Viewport meta tag is properly configured"
+msgstr "Eticheta meta viewport este configurată corect"
+
+#: includes/class-healthspark-scanner-compliance.php:55
+msgid "Privacy policy page is published"
+msgstr "Pagina de Politică de confidențialitate este publicată"
+
+#: includes/class-healthspark-scanner-compliance.php:60
+msgid "Privacy Policy May Be Incomplete"
+msgstr "Politica de confidențialitate poate fi incompletă"
+
+#: includes/class-healthspark-scanner-compliance.php:61
+msgid "Your privacy policy page exists but seems very short. A comprehensive privacy policy is required under GDPR and other privacy laws."
+msgstr "Pagina ta de Politică de confidențialitate există, dar pare foarte scurtă. O politică de confidențialitate cuprinzătoare este necesară conform GDPR și altor legi privind confidențialitatea."
+
+#: includes/class-healthspark-scanner-compliance.php:63
+msgid "Edit privacy policy"
+msgstr "Editează politica de confidențialitate"
+
+#: includes/class-healthspark-scanner-compliance.php:71
+msgid "No Privacy Policy Page"
+msgstr "Nicio pagină de Politică de confidențialitate"
+
+#: includes/class-healthspark-scanner-compliance.php:72
+msgid "No published privacy policy page was found. This is required under GDPR, CCPA, and other privacy regulations."
+msgstr "Nu a fost găsită nicio pagină publicată de Politică de confidențialitate. Aceasta este obligatorie conform GDPR, CCPA și altor reglementări privind confidențialitatea."
+
+#: includes/class-healthspark-scanner-compliance.php:74
+msgid "Create privacy policy"
+msgstr "Creează politica de confidențialitate"
+
+#: includes/class-healthspark-scanner-compliance.php:140
+msgid "Cookie consent plugin is active"
+msgstr "Pluginul de consimțământ pentru cookie-uri este activ"
+
+#: includes/class-healthspark-scanner-compliance.php:145
+msgid "No Cookie Consent Mechanism"
+msgstr "Niciun mecanism de consimțământ pentru cookie-uri"
+
+#: includes/class-healthspark-scanner-compliance.php:146
+msgid "No cookie consent plugin was detected. EU ePrivacy Directive and GDPR require explicit cookie consent for non-essential cookies."
+msgstr "Nu a fost detectat niciun plugin de consimțământ pentru cookie-uri. Directiva UE ePrivacy și GDPR impun consimțământul explicit pentru cookie-urile neesențiale."
+
+#: includes/class-healthspark-scanner-compliance.php:148
+msgid "Browse consent plugins"
+msgstr "Răsfoiește pluginuri de consimțământ"
+
+#: includes/class-healthspark-scanner-compliance.php:165
+msgid "WordPress data export tools are available"
+msgstr "Uneltele WordPress de export al datelor sunt disponibile"
+
+#: includes/class-healthspark-scanner-compliance.php:170
+msgid "Data Export Tools Not Available"
+msgstr "Uneltele de export al datelor nu sunt disponibile"
+
+#: includes/class-healthspark-scanner-compliance.php:171
+msgid "Update WordPress to access built-in personal data export and erasure tools required for GDPR compliance."
+msgstr "Actualizează WordPress pentru a accesa uneltele integrate de export și ștergere a datelor personale necesare pentru conformitatea GDPR."
+
+#: includes/class-healthspark-scanner-compliance.php:173
+#: includes/class-healthspark-scanner-security.php:67
+msgid "Update WordPress"
+msgstr "Actualizează WordPress"
+
+#: includes/class-healthspark-scanner-compliance.php:187
+msgid "Comment cookie consent checkbox is enabled"
+msgstr "Caseta de consimțământ pentru cookie-uri la comentarii este activată"
+
+#: includes/class-healthspark-scanner-compliance.php:193
+msgid "Comment Cookie Consent Missing"
+msgstr "Lipsește consimțământul pentru cookie-uri la comentarii"
+
+#: includes/class-healthspark-scanner-compliance.php:194
+msgid "Enable the comment cookies consent checkbox in Settings → Discussion to comply with GDPR when storing commenter data."
+msgstr "Activează caseta de consimțământ pentru cookie-uri la comentarii în Setări → Discuții pentru a respecta GDPR la stocarea datelor comentatorilor."
+
+#: includes/class-healthspark-scanner-compliance.php:196
+msgid "Fix in Discussion Settings"
+msgstr "Remediază în Setări discuții"
+
+#: includes/class-healthspark-scanner-compliance.php:203
+msgid "Comments are closed (no consent checkbox needed)"
+msgstr "Comentariile sunt închise (nu este necesară caseta de consimțământ)"
+
+#: includes/class-healthspark-scanner-compliance.php:218
+msgid "Privacy policy page is configured in Settings"
+msgstr "Pagina de Politică de confidențialitate este configurată în Setări"
+
+#: includes/class-healthspark-scanner-compliance.php:223
+msgid "Privacy Policy Not Set in Settings"
+msgstr "Politica de confidențialitate nu este setată în Setări"
+
+#: includes/class-healthspark-scanner-compliance.php:224
+msgid "Assign a privacy policy page in Settings → Privacy. WordPress uses this for login and registration forms."
+msgstr "Atribuie o pagină de Politică de confidențialitate în Setări → Confidențialitate. WordPress o folosește pentru formularele de autentificare și înregistrare."
+
+#: includes/class-healthspark-scanner-compliance.php:226
+msgid "Set privacy page"
+msgstr "Setează pagina de confidențialitate"
+
+#: includes/class-healthspark-scanner-compliance.php:250
+msgid "Old Spam/Trash Data Detected"
+msgstr "Date vechi din Spam/Gunoi detectate"
+
+#: includes/class-healthspark-scanner-compliance.php:253
+#, php-format
+msgid "%d old spam/trash comments are still in your database. GDPR requires minimizing stored personal data. Consider cleaning them up."
+msgstr "%d comentarii vechi de tip spam/gunoi sunt încă în baza ta de date. GDPR impune minimizarea datelor personale stocate. Ia în calcul ștergerea lor."
+
+#: includes/class-healthspark-scanner-compliance.php:257
+msgid "Clean up comments"
+msgstr "Curăță comentariile"
+
+#: includes/class-healthspark-scanner-compliance.php:264
+msgid "No excessive old spam/trash data found"
+msgstr "Nu au fost găsite date vechi excesive în spam/gunoi"
+
+#: includes/class-healthspark-scanner-performance.php:87
+#, php-format
+msgid "%1$d images are larger than 500KB: %2$s. Compress or resize them to improve page load times."
+msgstr "%1$d imagini sunt mai mari de 500 KB: %2$s. Comprimă-le sau redimensionează-le pentru a îmbunătăți timpii de încărcare ai paginii."
+
+#: includes/class-healthspark-scanner-performance.php:94
+msgid "Oversized Images Detected"
+msgstr "Imagini supradimensionate detectate"
+
+#: includes/class-healthspark-scanner-performance.php:97
+msgid "View Media Library"
+msgstr "Vezi Biblioteca media"
+
+#: includes/class-healthspark-scanner-performance.php:104
+msgid "Images are properly optimized"
+msgstr "Imaginile sunt optimizate corespunzător"
+
+#: includes/class-healthspark-scanner-performance.php:146
+msgid "Page caching is active"
+msgstr "Cache-ul de pagină este activ"
+
+#: includes/class-healthspark-scanner-performance.php:151
+msgid "No Page Caching Detected"
+msgstr "Nu a fost detectat cache de pagină"
+
+#: includes/class-healthspark-scanner-performance.php:152
+msgid "Page caching dramatically improves load times. Install a caching plugin for better performance."
+msgstr "Caching-ul de pagină îmbunătățește dramatic timpii de încărcare. Instalează un plugin de caching pentru performanță mai bună."
+
+#: includes/class-healthspark-scanner-performance.php:154
+msgid "Install a caching plugin"
+msgstr "Instalează un plugin de caching"
+
+#: includes/class-healthspark-scanner-performance.php:168
+msgid "Gzip compression is available"
+msgstr "Compresia Gzip este disponibilă"
+
+#: includes/class-healthspark-scanner-performance.php:173
+msgid "Gzip Compression Not Available"
+msgstr "Compresia Gzip nu este disponibilă"
+
+#: includes/class-healthspark-scanner-performance.php:174
+msgid "Enable Gzip compression on your server to reduce file sizes and improve load times."
+msgstr "Activează compresia Gzip pe server pentru a reduce dimensiunea fișierelor și a îmbunătăți timpii de încărcare."
+
+#: includes/class-healthspark-scanner-performance.php:176
+msgid "Install a performance plugin"
+msgstr "Instalează un plugin de performanță"
+
+#: includes/class-healthspark-scanner-performance.php:192
+msgid "Too Many Active Plugins"
+msgstr "Prea multe pluginuri active"
+
+#: includes/class-healthspark-scanner-performance.php:195
+#, php-format
+msgid "You have %d active plugins. Consider deactivating unused plugins to improve performance."
+msgstr "Ai %d pluginuri active. Ia în calcul dezactivarea pluginurilor nefolosite pentru a îmbunătăți performanța."
+
+#: includes/class-healthspark-scanner-performance.php:199
+msgid "Manage plugins"
+msgstr "Gestionează pluginurile"
+
+#: includes/class-healthspark-scanner-performance.php:207
+#, php-format
+msgid "Active plugin count is reasonable (%d)"
+msgstr "Numărul de pluginuri active este rezonabil (%d)"
+
+#: includes/class-healthspark-scanner-performance.php:226
+msgid "Excessive Post Revisions"
+msgstr "Revizii excesive ale articolelor"
+
+#: includes/class-healthspark-scanner-performance.php:229
+#, php-format
+msgid "%s post revisions are stored in your database. Consider limiting or cleaning revisions to keep your database lean."
+msgstr "%s revizii de articole sunt stocate în baza ta de date. Ia în calcul limitarea sau curățarea reviziilor pentru a menține baza de date suplă."
+
+#: includes/class-healthspark-scanner-performance.php:233
+msgid "View posts"
+msgstr "Vezi articolele"
+
+#: includes/class-healthspark-scanner-performance.php:240
+msgid "Post revision count is under control"
+msgstr "Numărul de revizii ale articolelor este sub control"
+
+#: includes/class-healthspark-scanner-performance.php:252
+msgid "Heartbeat API is running (default behavior)"
+msgstr "API-ul Heartbeat rulează (comportament implicit)"
+
+#: includes/class-healthspark-scanner-performance.php:266
+#, php-format
+msgid "PHP version is up to date (%s)"
+msgstr "Versiunea PHP este la zi (%s)"
+
+#: includes/class-healthspark-scanner-performance.php:271
+msgid "PHP Version Could Be Newer"
+msgstr "Versiunea PHP ar putea fi mai nouă"
+
+#: includes/class-healthspark-scanner-performance.php:274
+#, php-format
+msgid "You are running PHP %s. Upgrading to PHP 8.0+ can improve performance by up to 30%%."
+msgstr "Rulezi PHP %s. Actualizarea la PHP 8.0+ poate îmbunătăți performanța cu până la 30%%."
+
+#: includes/class-healthspark-scanner-performance.php:278
+msgid "About PHP updates"
+msgstr "Despre actualizările PHP"
+
+#: includes/class-healthspark-scanner-performance.php:285
+msgid "PHP Version Is Outdated"
+msgstr "Versiunea PHP este depășită"
+
+#: includes/class-healthspark-scanner-performance.php:288
+#, php-format
+msgid "You are running PHP %s which is no longer supported. Upgrade to PHP 8.0+ for security and performance."
+msgstr "Rulezi PHP %s, care nu mai primește suport. Actualizează la PHP 8.0+ pentru securitate și performanță."
+
+#: includes/class-healthspark-scanner-performance.php:292
+#: includes/class-healthspark-scanner-security.php:95
+#: includes/class-healthspark-scanner-security.php:112
+#: includes/class-healthspark-scanner-security.php:139
+#: includes/class-healthspark-scanner-security.php:182
+#: includes/class-healthspark-scanner-security.php:204
+#: includes/class-healthspark-scanner-security.php:267
+msgid "View Site Health"
+msgstr "Vezi Starea site-ului"
+
+#: includes/class-healthspark-scanner-performance.php:306
+msgid "Persistent object cache is active"
+msgstr "Cache-ul persistent de obiecte este activ"
+
+#: includes/class-healthspark-scanner-performance.php:311
+msgid "No Persistent Object Cache"
+msgstr "Lipsește cache-ul persistent de obiecte"
+
+#: includes/class-healthspark-scanner-performance.php:312
+msgid "A persistent object cache (Redis/Memcached) can significantly reduce database queries and improve performance."
+msgstr "Un cache persistent de obiecte (Redis/Memcached) poate reduce semnificativ interogările bazei de date și poate îmbunătăți performanța."
+
+#: includes/class-healthspark-scanner-performance.php:314
+msgid "Browse caching plugins"
+msgstr "Răsfoiește pluginuri de caching"
+
+#: includes/class-healthspark-scanner-security.php:59
+msgid "WordPress Update Available"
+msgstr "Actualizare WordPress disponibilă"
+
+#: includes/class-healthspark-scanner-security.php:62
+#, php-format
+msgid "You are running WordPress %1$s. Version %2$s is available. Keep WordPress updated for security."
+msgstr "Rulezi WordPress %1$s. Versiunea %2$s este disponibilă. Păstrează WordPress actualizat pentru securitate."
+
+#: includes/class-healthspark-scanner-security.php:75
+#, php-format
+msgid "WordPress is up to date (%s)"
+msgstr "WordPress este la zi (%s)"
+
+#: includes/class-healthspark-scanner-security.php:87
+msgid "SSL/HTTPS is active"
+msgstr "SSL/HTTPS este activ"
+
+#: includes/class-healthspark-scanner-security.php:92
+msgid "SSL/HTTPS Not Active"
+msgstr "SSL/HTTPS nu este activ"
+
+#: includes/class-healthspark-scanner-security.php:93
+msgid "Your site is not using HTTPS. SSL encrypts data between your site and visitors. Most hosts offer free SSL."
+msgstr "Site-ul tău nu folosește HTTPS. SSL criptează datele dintre site și vizitatori. Majoritatea furnizorilor de găzduire oferă SSL gratuit."
+
+#: includes/class-healthspark-scanner-security.php:109
+msgid "Debug Mode Visible to Public"
+msgstr "Modul Debug vizibil public"
+
+#: includes/class-healthspark-scanner-security.php:110
+msgid "WP_DEBUG_DISPLAY is enabled. Error messages may reveal sensitive information to visitors. Disable it in wp-config.php."
+msgstr "WP_DEBUG_DISPLAY este activat. Mesajele de eroare pot dezvălui informații sensibile vizitatorilor. Dezactivează-l în wp-config.php."
+
+#: includes/class-healthspark-scanner-security.php:119
+msgid "Debug display is disabled for visitors"
+msgstr "Afișarea erorilor debug este dezactivată pentru vizitatori"
+
+#: includes/class-healthspark-scanner-security.php:131
+msgid "File editor is disabled"
+msgstr "Editorul de fișiere este dezactivat"
+
+#: includes/class-healthspark-scanner-security.php:136
+msgid "File Editor Is Enabled"
+msgstr "Editorul de fișiere este activat"
+
+#: includes/class-healthspark-scanner-security.php:137
+msgid "The built-in file editor allows anyone with admin access to modify plugin/theme code. Disable it by adding DISALLOW_FILE_EDIT to wp-config.php."
+msgstr "Editorul de fișiere integrat permite oricărui administrator să modifice codul pluginurilor/temelor. Dezactivează-l adăugând DISALLOW_FILE_EDIT în wp-config.php."
+
+#: includes/class-healthspark-scanner-security.php:155
+msgid "Default \"admin\" Username Exists"
+msgstr "Există numele de utilizator implicit „admin”"
+
+#: includes/class-healthspark-scanner-security.php:156
+msgid "The username \"admin\" is the first target for brute-force attacks. Create a new admin user with a unique username and delete this one."
+msgstr "Numele de utilizator „admin” este prima țintă pentru atacurile de tip brute-force. Creează un utilizator administrator nou cu un nume unic și șterge-l pe acesta."
+
+#: includes/class-healthspark-scanner-security.php:165
+msgid "No default \"admin\" username found"
+msgstr "Nu a fost găsit niciun utilizator implicit „admin”"
+
+#: includes/class-healthspark-scanner-security.php:179
+msgid "Default Database Prefix"
+msgstr "Prefix implicit al bazei de date"
+
+#: includes/class-healthspark-scanner-security.php:180
+msgid "You are using the default \"wp_\" database prefix. A custom prefix adds an extra layer of protection against SQL injection attacks."
+msgstr "Folosești prefixul implicit „wp_” al bazei de date. Un prefix personalizat adaugă un strat suplimentar de protecție împotriva atacurilor SQL injection."
+
+#: includes/class-healthspark-scanner-security.php:189
+msgid "Custom database prefix is set"
+msgstr "Este setat un prefix personalizat al bazei de date"
+
+#: includes/class-healthspark-scanner-security.php:201
+msgid "XML-RPC Is Enabled"
+msgstr "XML-RPC este activat"
+
+#: includes/class-healthspark-scanner-security.php:202
+msgid "XML-RPC can be exploited for brute-force and DDoS attacks. If you don't use external apps to manage your site, consider disabling it."
+msgstr "XML-RPC poate fi exploatat pentru atacuri brute-force și DDoS. Dacă nu folosești aplicații externe pentru a-ți gestiona site-ul, ia în calcul dezactivarea lui."
+
+#: includes/class-healthspark-scanner-security.php:211
+msgid "XML-RPC is disabled"
+msgstr "XML-RPC este dezactivat"
+
+#: includes/class-healthspark-scanner-security.php:230
+msgid "Plugin Updates Available"
+msgstr "Actualizări de pluginuri disponibile"
+
+#: includes/class-healthspark-scanner-security.php:233
+#, php-format
+msgid "%d plugins have updates available. Outdated plugins are a major security risk."
+msgstr "%d pluginuri au actualizări disponibile. Pluginurile neactualizate reprezintă un risc major de securitate."
+
+#: includes/class-healthspark-scanner-security.php:237
+msgid "Update plugins"
+msgstr "Actualizează pluginurile"
+
+#: includes/class-healthspark-scanner-security.php:244
+msgid "All plugins are up to date"
+msgstr "Toate pluginurile sunt la zi"
+
+#: includes/class-healthspark-scanner-security.php:260
+msgid "wp-config.php Permissions Too Loose"
+msgstr "Permisiuni prea permisive pentru wp-config.php"
+
+#: includes/class-healthspark-scanner-security.php:263
+#, php-format
+msgid "wp-config.php has permissions %s. Recommended: 644 or stricter."
+msgstr "wp-config.php are permisiunile %s. Recomandat: 644 sau mai stricte."
+
+#: includes/class-healthspark-scanner-security.php:274
+msgid "wp-config.php file permissions are secure"
+msgstr "Permisiunile fișierului wp-config.php sunt sigure"
+
+#: includes/class-healthspark-scanner-security.php:305
+msgid "Security plugin is active"
+msgstr "Pluginul de securitate este activ"
+
+#: includes/class-healthspark-scanner-security.php:310
+msgid "No Security Plugin Detected"
+msgstr "Nu a fost detectat niciun plugin de securitate"
+
+#: includes/class-healthspark-scanner-security.php:311
+msgid "Consider installing a security plugin like Wordfence, Sucuri, or Solid Security for comprehensive protection."
+msgstr "Ia în calcul instalarea unui plugin de securitate precum Wordfence, Sucuri sau Solid Security pentru o protecție completă."
+
+#: includes/class-healthspark-scanner-security.php:313
+msgid "Browse security plugins"
+msgstr "Răsfoiește pluginuri de securitate"
+
+#: includes/class-healthspark-scanner-seo.php:135
+msgid "Search Engines Are Blocked!"
+msgstr "Motoarele de căutare sunt blocate!"
+
+#: includes/class-healthspark-scanner-seo.php:136
+msgid "Your site is set to discourage search engines from indexing. It will not appear in search results."
+msgstr "Site-ul tău este setat să descurajeze indexarea de către motoarele de căutare. Nu va apărea în rezultatele căutării."
+
+#: includes/class-healthspark-scanner-seo.php:138
+#: includes/class-healthspark-scanner-seo.php:254
+msgid "Fix in Settings"
+msgstr "Remediază în Setări"
+
+#: includes/class-healthspark-scanner-seo.php:145
+msgid "Search engines can index your site"
+msgstr "Motoarele de căutare pot indexa site-ul tău"
+
+#: includes/class-healthspark-scanner-seo.php:201
+msgid "SEO plugin is active"
+msgstr "Pluginul SEO este activ"
+
+#: includes/class-healthspark-scanner-seo.php:206
+msgid "No SEO Plugin Detected"
+msgstr "Nu a fost detectat niciun plugin SEO"
+
+#: includes/class-healthspark-scanner-seo.php:207
+msgid "An SEO plugin helps optimize meta tags, sitemaps, and structured data. Install one to improve your rankings."
+msgstr "Un plugin SEO ajută la optimizarea etichetelor meta, a sitemap-urilor și a datelor structurate. Instalează unul pentru a-ți îmbunătăți pozițiile."
+
+#: includes/class-healthspark-scanner-seo.php:209
+#: includes/class-healthspark-scanner-seo.php:234
+msgid "Browse SEO plugins"
+msgstr "Răsfoiește pluginuri SEO"
+
+#: includes/class-healthspark-scanner-seo.php:226
+msgid "XML sitemap is available"
+msgstr "Sitemap XML disponibil"
+
+#: includes/class-healthspark-scanner-seo.php:231
+msgid "No XML Sitemap Found"
+msgstr "Nu a fost găsit niciun Sitemap XML"
+
+#: includes/class-healthspark-scanner-seo.php:232
+msgid "A sitemap helps search engines discover and index your content."
+msgstr "Un sitemap ajută motoarele de căutare să descopere și să indexeze conținutul tău."
+
+#: includes/class-healthspark-scanner-seo.php:251
+msgid "Using Plain Permalinks"
+msgstr "Folosești legături permanente simple"
+
+#: includes/class-healthspark-scanner-seo.php:252
+msgid "Use a descriptive structure like \"Post name\" for better SEO."
+msgstr "Folosește o structură descriptivă precum „Nume articol” pentru un SEO mai bun."
+
+#: includes/class-healthspark-scanner-seo.php:261
+msgid "SEO-friendly permalink structure is active"
+msgstr "Structura legăturilor permanente prietenoasă SEO este activă"
+
+#: includes/class-healthspark-scanner-seo.php:307
+msgid "Posts Missing Meta Descriptions"
+msgstr "Articole fără descrieri meta"
+
+#: includes/class-healthspark-scanner-seo.php:310
+#, php-format
+msgid "%d of your recent posts have no meta description or excerpt."
+msgstr "%d dintre articolele tale recente nu au descriere meta sau rezumat."
+
+#: includes/class-healthspark-scanner-seo.php:321
+msgid "Recent posts have meta descriptions"
+msgstr "Articolele recente au descrieri meta"
+
+#: includes/class-healthspark-scanner-seo.php:346
+msgid "Published Posts Without Titles"
+msgstr "Articole publicate fără titluri"
+
+#: includes/class-healthspark-scanner-seo.php:349
+#, php-format
+msgid "%d published posts/pages have no title."
+msgstr "%d articole/pagini publicate nu au titlu."
+
+#: includes/class-healthspark-scanner-seo.php:360
+msgid "All published content has titles"
+msgstr "Tot conținutul publicat are titluri"
+
+#: includes/class-healthspark-scanner-seo.php:385
+msgid "Thin Content Detected"
+msgstr "Conținut subțire detectat"
+
+#: includes/class-healthspark-scanner-seo.php:388
+#, php-format
+msgid "%d published posts/pages have very little content."
+msgstr "%d articole/pagini publicate au foarte puțin conținut."
+
+#: includes/class-healthspark-scanner-seo.php:399
+msgid "Content length is generally adequate"
+msgstr "Lungimea conținutului este în general adecvată"

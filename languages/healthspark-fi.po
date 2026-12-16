@@ -1,0 +1,1071 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: healthspark 1.1.1\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: Suomi <hello@sitebirds.com>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: healthspark\n"
+
+#: admin/class-healthspark-admin.php:28 admin/views/dashboard.php:23
+msgid "HealthSpark"
+msgstr "HealthSpark"
+
+#: admin/class-healthspark-admin.php:29 admin/class-healthspark-admin.php:70
+msgid "Dashboard"
+msgstr "Ohjausnäkymä"
+
+#: admin/class-healthspark-admin.php:30 admin/views/settings.php:17
+msgid "Settings"
+msgstr "Asetukset"
+
+#: admin/class-healthspark-admin.php:52 admin/views/dashboard.php:56
+msgid "Scanning your site..."
+msgstr "Tarkistetaan sivustoasi..."
+
+#: admin/class-healthspark-admin.php:53
+msgid "Scan complete!"
+msgstr "Tarkistus valmis!"
+
+#: admin/class-healthspark-admin.php:54
+msgid "An error occurred. Please try again."
+msgstr "Tapahtui virhe. Yritä uudelleen."
+
+#: admin/class-healthspark-admin.php:55
+msgid "Fixing..."
+msgstr "Korjataan..."
+
+#: admin/class-healthspark-admin.php:56
+msgid "Fixed"
+msgstr "Korjattu"
+
+#: admin/class-healthspark-admin.php:74
+msgid "Get Pro"
+msgstr "Hanki Pro"
+
+#: admin/class-healthspark-admin.php:85 admin/class-healthspark-admin.php:98
+msgid "Unauthorized access."
+msgstr "Luvaton pääsy."
+
+#: admin/class-healthspark-admin.php:115
+msgid "Settings saved."
+msgstr "Asetukset tallennettu."
+
+#: admin/class-healthspark-ajax.php:29 admin/class-healthspark-ajax.php:63
+#: admin/class-healthspark-ajax.php:95
+#: includes/class-healthspark-review.php:127
+#: includes/class-healthspark-review.php:140
+msgid "Unauthorized"
+msgstr "Ei käyttöoikeutta"
+
+#: admin/class-healthspark-ajax.php:68
+msgid "No issue specified."
+msgstr "Ongelmaa ei määritetty."
+
+#: admin/class-healthspark-ajax.php:73 includes/class-healthspark-fixer.php:111
+msgid "This issue cannot be auto-fixed."
+msgstr "Tätä ongelmaa ei voi korjata automaattisesti."
+
+#: admin/class-healthspark-ajax.php:86
+msgid "Fix failed."
+msgstr "Korjaus epäonnistui."
+
+#: admin/views/dashboard.php:33
+#, php-format
+msgid "Last scan: %s"
+msgstr "Viimeisin tarkistus: %s"
+
+#: admin/views/dashboard.php:41
+msgid "Re-Scan Site"
+msgstr "Tarkista sivusto uudelleen"
+
+#: admin/views/dashboard.php:41
+msgid "Run First Scan"
+msgstr "Suorita ensimmäinen tarkistus"
+
+#: admin/views/dashboard.php:45
+msgid "Upgrade to Pro"
+msgstr "Päivitä Pro-versioon"
+
+#: admin/views/dashboard.php:57
+msgid "Checking accessibility, performance, security, SEO, and compliance."
+msgstr "Tarkistetaan saavutettavuutta, suorituskykyä, tietoturvaa, hakukoneoptimointia ja vaatimustenmukaisuutta."
+
+#: admin/views/dashboard.php:67
+msgid "Welcome to HealthSpark"
+msgstr "Tervetuloa HealthSparkiin"
+
+#: admin/views/dashboard.php:68
+msgid "Your site's vital signs — all in one dashboard. Run your first scan to check accessibility, performance, security, SEO health, and EU compliance."
+msgstr "Sivustosi elintoiminnot yhdessä ohjausnäkymässä. Suorita ensimmäinen tarkistus tarkistaaksesi saavutettavuuden, suorituskyvyn, tietoturvan, SEO-tilan ja EU-vaatimustenmukaisuuden."
+
+#: admin/views/dashboard.php:80
+msgid "Run Your First Scan"
+msgstr "Suorita ensimmäinen tarkistus"
+
+#: admin/views/dashboard.php:108
+msgid "Total Issues"
+msgstr "Ongelmat yhteensä"
+
+#: admin/views/dashboard.php:112
+msgid "Critical"
+msgstr "Kriittiset"
+
+#: admin/views/dashboard.php:116
+msgid "Modules Active"
+msgstr "Aktiiviset moduulit"
+
+#: admin/views/dashboard.php:179
+msgid "View details"
+msgstr "Näytä tiedot"
+
+#: admin/views/dashboard.php:195
+#, php-format
+msgid "%d checks passed"
+msgstr "%d tarkistusta läpäisty"
+
+#: admin/views/dashboard.php:229
+msgid "Unlock Full Power with HealthSpark Pro"
+msgstr "Avaa täysi teho HealthSpark Prolla"
+
+#: admin/views/dashboard.php:231
+msgid "Unlimited page scans (free: 5 recent pages)"
+msgstr "Rajattomat sivutarkistukset (ilmainen: 5 uusinta sivua)"
+
+#: admin/views/dashboard.php:232
+msgid "AI-powered fix recommendations & priority action plans"
+msgstr "Tekoälypohjaiset korjaussuositukset ja priorisoidut toimintasuunnitelmat"
+
+#: admin/views/dashboard.php:233
+msgid "PDF compliance & executive health reports"
+msgstr "PDF-vaatimustenmukaisuus- ja johtotason kuntoraportit"
+
+#: admin/views/dashboard.php:234
+msgid "Scheduled scans with score-drop email alerts"
+msgstr "Ajastetut tarkistukset ja sähköpostihälytykset pisteiden laskiessa"
+
+#: admin/views/dashboard.php:235
+msgid "CRA & European Accessibility Act (EAA) readiness checks"
+msgstr "CRA- ja Euroopan esteettömyysdirektiivin (EAA) valmiustarkistukset"
+
+#: admin/views/dashboard.php:236
+msgid "White-label reporting for agencies"
+msgstr "White-label-raportointi toimistoille"
+
+#: admin/views/dashboard.php:239
+msgid "Get HealthSpark Pro"
+msgstr "Hanki HealthSpark Pro"
+
+#: admin/views/settings.php:22
+msgid "Back to Dashboard"
+msgstr "Takaisin ohjausnäkymään"
+
+#: admin/views/settings.php:31
+msgid "Scan Modules"
+msgstr "Tarkistusmoduulit"
+
+#: admin/views/settings.php:32
+msgid "Enable or disable individual scan modules."
+msgstr "Ota yksittäisiä tarkistusmoduuleja käyttöön tai pois käytöstä."
+
+#: admin/views/settings.php:53 admin/views/settings.php:79
+msgid "Email Reports"
+msgstr "Sähköpostiraportit"
+
+#: admin/views/settings.php:54
+msgid "Receive scan reports by email after each scheduled scan."
+msgstr "Vastaanota tarkistusraportit sähköpostitse jokaisen ajastetun tarkistuksen jälkeen."
+
+#: admin/views/settings.php:59 admin/views/settings.php:85
+msgid "Enable email reports"
+msgstr "Ota sähköpostiraportit käyttöön"
+
+#: admin/views/settings.php:63 admin/views/settings.php:89
+msgid "Report email address"
+msgstr "Raportin sähköpostiosoite"
+
+#: admin/views/settings.php:79
+msgid "Pro"
+msgstr "Pro"
+
+#: admin/views/settings.php:80
+msgid "Receive scan reports and score-drop alerts by email after each scheduled scan."
+msgstr "Vastaanota tarkistusraportit ja pistelaskuhälytykset sähköpostitse jokaisen ajastetun tarkistuksen jälkeen."
+
+#: admin/views/settings.php:94
+msgid "Unlock with HealthSpark Pro"
+msgstr "Avaa HealthSpark Prolla"
+
+#: admin/views/settings.php:101
+msgid "Save Settings"
+msgstr "Tallenna asetukset"
+
+#: includes/class-healthspark-fixer.php:46
+msgid "Auto-generate alt text"
+msgstr "Luo alt-teksti automaattisesti"
+
+#: includes/class-healthspark-fixer.php:47
+msgid "Generates alt text from image filenames for all images missing alt text."
+msgstr "Luo alt-tekstin kuvien tiedostonimistä kaikille kuville, joilta alt-teksti puuttuu."
+
+#: includes/class-healthspark-fixer.php:51
+msgid "Enable search engine visibility"
+msgstr "Ota hakukonenäkyvyys käyttöön"
+
+#: includes/class-healthspark-fixer.php:52
+msgid "Allows search engines to index your site."
+msgstr "Sallii hakukoneiden indeksoida sivustosi."
+
+#: includes/class-healthspark-fixer.php:56
+msgid "Disable debug display"
+msgstr "Poista virheiden näyttäminen käytöstä"
+
+#: includes/class-healthspark-fixer.php:57
+msgid "Hides PHP errors from visitors by adding WP_DEBUG_DISPLAY = false to wp-config.php."
+msgstr "Piilottaa PHP-virheet kävijöiltä lisäämällä WP_DEBUG_DISPLAY = false tiedostoon wp-config.php."
+
+#: includes/class-healthspark-fixer.php:61
+msgid "Enable comment cookie consent"
+msgstr "Ota kommenttien evästesuostumus käyttöön"
+
+#: includes/class-healthspark-fixer.php:62
+msgid "Shows cookie consent checkbox on comment forms."
+msgstr "Näyttää evästesuostumuksen valintaruudun kommenttilomakkeissa."
+
+#: includes/class-healthspark-fixer.php:66
+msgid "Clean up spam & trash comments"
+msgstr "Siivoa roskaposti- ja roskakorikommentit"
+
+#: includes/class-healthspark-fixer.php:67
+msgid "Permanently deletes old spam and trashed comments to reduce stored personal data."
+msgstr "Poistaa vanhat roskaposti- ja roskakorikommentit pysyvästi tallennettujen henkilötietojen minimoimiseksi."
+
+#: includes/class-healthspark-fixer.php:71
+msgid "Clean up post revisions"
+msgstr "Siivoa artikkeliversiot"
+
+#: includes/class-healthspark-fixer.php:72
+msgid "Removes old post revisions to optimize database size. Keeps the latest 5 per post."
+msgstr "Poistaa vanhat artikkeliversiot tietokannan koon optimoimiseksi. Säilyttää 5 uusinta versiota artikkelia kohden."
+
+#: includes/class-healthspark-fixer.php:76
+msgid "Set SEO-friendly permalinks"
+msgstr "Aseta SEO-ystävällinen osoiterakenne"
+
+#: includes/class-healthspark-fixer.php:77
+msgid "Changes permalink structure to \"Post name\" for better SEO."
+msgstr "Vaihtaa osoiterakenteeksi \"Artikkelin nimi\" paremman hakukoneoptimoinnin vuoksi."
+
+#: includes/class-healthspark-fixer.php:81
+msgid "Disable XML-RPC"
+msgstr "Poista XML-RPC käytöstä"
+
+#: includes/class-healthspark-fixer.php:82
+msgid "Disables XML-RPC safely via WordPress filter (reversible anytime by deactivating HealthSpark)."
+msgstr "Poistaa XML-RPC:n turvallisesti käytöstä WordPress-suodattimella (peruttavissa milloin tahansa poistamalla HealthSpark käytöstä)."
+
+#: includes/class-healthspark-fixer.php:86
+msgid "Disable file editor"
+msgstr "Poista tiedostoeditori käytöstä"
+
+#: includes/class-healthspark-fixer.php:87
+msgid "Adds DISALLOW_FILE_EDIT constant to wp-config.php."
+msgstr "Lisää DISALLOW_FILE_EDIT-vakion tiedostoon wp-config.php."
+
+#: includes/class-healthspark-fixer.php:91
+msgid "Create privacy policy page"
+msgstr "Luo tietosuojaselostesivu"
+
+#: includes/class-healthspark-fixer.php:92
+msgid "Creates a draft privacy policy page using the WordPress default template."
+msgstr "Luo tietosuojaselosteen luonnoksen WordPressin oletuspohjalla."
+
+#: includes/class-healthspark-fixer.php:96
+#: includes/class-healthspark-scanner-security.php:158
+msgid "Manage users"
+msgstr "Hallitse käyttäjiä"
+
+#: includes/class-healthspark-fixer.php:97
+msgid "The \"admin\" username cannot be auto-renamed. Please create a new admin and delete the old one."
+msgstr "Käyttäjätunnusta \"admin\" ei voi nimetä uudelleen automaattisesti. Luo uusi ylläpitäjä ja poista vanha."
+
+#: includes/class-healthspark-fixer.php:117
+msgid "Fix method not found."
+msgstr "Korjausmenetelmää ei löytynyt."
+
+#: includes/class-healthspark-fixer.php:174
+#, php-format
+msgid "Added alt text to %d images."
+msgstr "Lisättiin alt-teksti %d kuvalle."
+
+#: includes/class-healthspark-fixer.php:189
+msgid "Search engine visibility has been enabled. Search engines can now index your site."
+msgstr "Hakukonenäkyvyys on otettu käyttöön. Hakukoneet voivat nyt indeksoida sivustosi."
+
+#: includes/class-healthspark-fixer.php:219
+msgid "wp-config.php is not writable. Please add this line manually: define( 'WP_DEBUG_DISPLAY', false );"
+msgstr "wp-config.php ei ole kirjoitettavissa. Lisää tämä rivi käsin: define( 'WP_DEBUG_DISPLAY', false );"
+
+#: includes/class-healthspark-fixer.php:228
+msgid "Could not read wp-config.php."
+msgstr "Tiedostoa wp-config.php ei voitu lukea."
+
+#: includes/class-healthspark-fixer.php:250
+msgid "Could not safely locate WP_DEBUG in wp-config.php. Please set define( 'WP_DEBUG_DISPLAY', false ); manually."
+msgstr "WP_DEBUG-määritystä ei löydetty turvallisesti tiedostosta wp-config.php. Aseta define( 'WP_DEBUG_DISPLAY', false ); käsin."
+
+#: includes/class-healthspark-fixer.php:258
+msgid "Failed to write wp-config.php. Please update it manually."
+msgstr "Tiedoston wp-config.php kirjoittaminen epäonnistui. Päivitä se käsin."
+
+#: includes/class-healthspark-fixer.php:264
+msgid "WP_DEBUG_DISPLAY has been set to false. Error messages are now hidden from visitors."
+msgstr "WP_DEBUG_DISPLAY on asetettu arvoon false. Virheilmoitukset on nyt piilotettu kävijöiltä."
+
+#: includes/class-healthspark-fixer.php:276
+msgid "Comment cookie consent checkbox is now enabled on comment forms."
+msgstr "Kommenttien evästesuostumuksen valintaruutu on nyt käytössä kommenttilomakkeissa."
+
+#: includes/class-healthspark-fixer.php:305
+#, php-format
+msgid "Deleted %d old spam and trash comments and cleaned up orphaned data."
+msgstr "Poistettu %d vanhaa roskaposti- ja roskakorikommenttia sekä siivottu orvot metatiedot."
+
+#: includes/class-healthspark-fixer.php:361
+#, php-format
+msgid "Cleaned up %d old post revisions. Kept the latest 5 revisions per post."
+msgstr "Siivottu %d vanhaa artikkeliversiota. Säilytetty 5 uusinta versiota artikkelia kohden."
+
+#: includes/class-healthspark-fixer.php:380
+msgid "Permalink structure set to \"Post name\" (/%postname%/). This is the most SEO-friendly option."
+msgstr "Osoiterakenne asetettu muotoon \"Artikkelin nimi\" (/%postname%/). Tämä on hakukoneoptimoinnin kannalta paras vaihtoehto."
+
+#: includes/class-healthspark-fixer.php:393
+msgid "XML-RPC has been disabled via WordPress filter. This protects against brute-force and amplification attacks."
+msgstr "XML-RPC on poistettu käytöstä WordPress-suodattimella. Tämä suojaa raa'an voiman (brute-force) ja vahvistushyökkäyksiltä."
+
+#: includes/class-healthspark-fixer.php:407
+msgid "wp-config.php is not writable. Please add this line manually: define( 'DISALLOW_FILE_EDIT', true );"
+msgstr "wp-config.php ei ole kirjoitettavissa. Lisää tämä rivi käsin: define( 'DISALLOW_FILE_EDIT', true );"
+
+#: includes/class-healthspark-fixer.php:417
+msgid "DISALLOW_FILE_EDIT is already defined in wp-config.php."
+msgstr "DISALLOW_FILE_EDIT on jo määritetty tiedostossa wp-config.php."
+
+#: includes/class-healthspark-fixer.php:445
+msgid "Could not find a safe insertion point in wp-config.php. Please add manually: define( 'DISALLOW_FILE_EDIT', true );"
+msgstr "Turvallista lisäyskohtaa ei löytynyt tiedostosta wp-config.php. Lisää käsin: define( 'DISALLOW_FILE_EDIT', true );"
+
+#: includes/class-healthspark-fixer.php:454
+msgid "File editor has been disabled. The built-in code editor in Appearance and Plugins is now blocked."
+msgstr "Tiedostoeditori on poistettu käytöstä. Sisäänrakennettu koodieditori Ulkoasu- ja Lisäosat-valikoissa on nyt estetty."
+
+#: includes/class-healthspark-fixer.php:467
+msgid "A privacy policy page already exists."
+msgstr "Tietosuojaselostesivu on jo olemassa."
+
+#: includes/class-healthspark-fixer.php:475
+msgid "This is your privacy policy page. Please review and customize it to reflect your actual data handling practices."
+msgstr "Tämä on tietosuojaselostesivusi. Tarkista ja muokkaa se vastaamaan todellisia tietojenkäsittelykäytäntöjäsi."
+
+#: includes/class-healthspark-fixer.php:479
+msgid "Privacy Policy"
+msgstr "Tietosuojaseloste"
+
+#: includes/class-healthspark-fixer.php:489
+msgid "Could not create the privacy policy page."
+msgstr "Tietosuojaselostesivun luonti epäonnistui."
+
+#: includes/class-healthspark-fixer.php:497
+msgid "Privacy policy page created as a draft. Please review and publish it:"
+msgstr "Tietosuojaselostesivu luotiin luonnoksena. Tarkista ja julkaise se:"
+
+#: includes/class-healthspark-fixer.php:499
+msgid "Edit page"
+msgstr "Muokkaa sivua"
+
+#: includes/class-healthspark-helpers.php:52
+msgid "Good"
+msgstr "Hyvä"
+
+#: includes/class-healthspark-helpers.php:54
+msgid "Fair"
+msgstr "Kohtalainen"
+
+#: includes/class-healthspark-helpers.php:56
+msgid "Poor"
+msgstr "Heikko"
+
+#: includes/class-healthspark-helpers.php:106
+msgid "Never"
+msgstr "Ei koskaan"
+
+#: includes/class-healthspark-helpers.php:111
+msgid "Recently"
+msgstr "Äskettäin"
+
+#: includes/class-healthspark-helpers.php:115
+#, php-format
+msgid "%s ago"
+msgstr "%s sitten"
+
+#: includes/class-healthspark-helpers.php:196
+msgid "Accessibility"
+msgstr "Saavutettavuus"
+
+#: includes/class-healthspark-helpers.php:197
+msgid "Performance"
+msgstr "Suorituskyky"
+
+#: includes/class-healthspark-helpers.php:198
+msgid "Security"
+msgstr "Tietoturva"
+
+#: includes/class-healthspark-helpers.php:199
+msgid "SEO Health"
+msgstr "SEO-tila"
+
+#: includes/class-healthspark-helpers.php:200
+msgid "Compliance"
+msgstr "Vaatimustenmukaisuus"
+
+#: includes/class-healthspark-review.php:93
+msgid "Your site scored great! HealthSpark helped you get there."
+msgstr "Sivustosi sai loistavat pisteet! HealthSpark auttoi sinua pääsemään sinne."
+
+#: includes/class-healthspark-review.php:95
+msgid "HealthSpark found important issues to fix. Is it helping you?"
+msgstr "HealthSpark löysi tärkeitä korjattavia ongelmia. Onko siitä ollut sinulle apua?"
+
+#: includes/class-healthspark-review.php:97
+msgid "HealthSpark is working to protect your site!"
+msgstr "HealthSpark suojaa sivustoasi aktiivisesti!"
+
+#: includes/class-healthspark-review.php:102
+msgid "If HealthSpark is useful for you, a quick review on WordPress.org helps other site owners discover the plugin too."
+msgstr "Jos HealthSpark on sinulle hyödyllinen, nopea arvostelu WordPress.orgissa auttaa myös muita sivustojen omistajia löytämään lisäosan."
+
+#: includes/class-healthspark-review.php:106
+msgid "Leave a Review"
+msgstr "Jätä arvostelu"
+
+#: includes/class-healthspark-review.php:109
+msgid "Maybe Later"
+msgstr "Ehkä myöhemmin"
+
+#: includes/class-healthspark-review.php:112
+msgid "Don't Show Again"
+msgstr "Älä näytä uudelleen"
+
+#: includes/class-healthspark-scanner-accessibility.php:47
+#: includes/class-healthspark-scanner-compliance.php:37
+#: includes/class-healthspark-scanner-performance.php:39
+#: includes/class-healthspark-scanner-security.php:41
+#: includes/class-healthspark-scanner-seo.php:118
+#, php-format
+msgid "%1$d of %2$d checks passed"
+msgstr "%1$d / %2$d tarkistusta läpäisty"
+
+#: includes/class-healthspark-scanner-accessibility.php:90
+msgid "Images Missing Alt Text"
+msgstr "Kuvat ilman alt-tekstiä"
+
+#: includes/class-healthspark-scanner-accessibility.php:93
+#, php-format
+msgid "%1$d of %2$d images are missing alt text. Alt text is essential for screen readers and SEO."
+msgstr "%1$d / %2$d kuvalta puuttuu alt-teksti. Alt-teksti on välttämätön ruudunlukijoille ja hakukoneoptimoinnille."
+
+#: includes/class-healthspark-scanner-accessibility.php:98
+msgid "Improve with SiteFix"
+msgstr "Paranna SiteFixillä"
+
+#: includes/class-healthspark-scanner-accessibility.php:105
+msgid "All images have alt text"
+msgstr "Kaikilla kuvilla on alt-teksti"
+
+#: includes/class-healthspark-scanner-accessibility.php:135
+msgid "Accessibility support is active"
+msgstr "Saavutettavuustuki on aktiivinen"
+
+#: includes/class-healthspark-scanner-accessibility.php:140
+msgid "Theme Not Accessibility-Ready"
+msgstr "Teemaa ei ole merkitty saavutettavuusvalmiiksi"
+
+#: includes/class-healthspark-scanner-accessibility.php:143
+#, php-format
+msgid "Your theme \"%s\" is not tagged as accessibility-ready. Add the SiteFix plugin to apply reversible WCAG 2.2 AA fixes automatically."
+msgstr "Teemaasi \"%s\" ei ole merkitty saavutettavuusvalmiiksi (accessibility-ready). Lisää SiteFix-lisäosa ottaaksesi peruttavissa olevat WCAG 2.2 AA -korjaukset käyttöön automaattisesti."
+
+#: includes/class-healthspark-scanner-accessibility.php:147
+msgid "Get SiteFix by PluginJoy"
+msgstr "Hanki SiteFix PluginJoylta"
+
+#: includes/class-healthspark-scanner-accessibility.php:186
+msgid "Skip navigation links detected"
+msgstr "Siirry sisältöön -hyppylinkit havaittu"
+
+#: includes/class-healthspark-scanner-accessibility.php:191
+msgid "No Skip Navigation Links"
+msgstr "Ei hyppylinkkejä"
+
+#: includes/class-healthspark-scanner-accessibility.php:192
+msgid "Skip links help keyboard users navigate past repetitive content. The SiteFix plugin adds skip navigation links automatically."
+msgstr "Hyppylinkit auttavat näppäimistökäyttäjiä ohittamaan toistuvan sisällön. SiteFix-lisäosa lisää hyppylinkit automaattisesti."
+
+#: includes/class-healthspark-scanner-accessibility.php:194
+#: includes/class-healthspark-scanner-accessibility.php:286
+#: includes/class-healthspark-scanner-accessibility.php:338
+msgid "Fix with SiteFix"
+msgstr "Korjaa SiteFixillä"
+
+#: includes/class-healthspark-scanner-accessibility.php:233
+msgid "Heading Hierarchy Issues"
+msgstr "Otsikkohierarkian ongelmat"
+
+#: includes/class-healthspark-scanner-accessibility.php:236
+#, php-format
+msgid "%d posts have heading level skips (e.g., jumping from H2 to H4). Use sequential heading levels."
+msgstr "%d artikkelissa on ohitettuja otsikkotasoja (esim. hyppy H2:sta H4:ään). Käytä peräkkäisiä otsikkotasoja."
+
+#: includes/class-healthspark-scanner-accessibility.php:240
+#: includes/class-healthspark-scanner-seo.php:314
+#: includes/class-healthspark-scanner-seo.php:353
+#: includes/class-healthspark-scanner-seo.php:392
+msgid "Edit posts"
+msgstr "Muokkaa artikkeleita"
+
+#: includes/class-healthspark-scanner-accessibility.php:247
+msgid "Heading structure is properly organized"
+msgstr "Otsikkorakenne on asianmukaisesti järjestetty"
+
+#: includes/class-healthspark-scanner-accessibility.php:278
+msgid "Form inputs have associated labels"
+msgstr "Lomakekentillä on niihin liitetyt nimilaput"
+
+#: includes/class-healthspark-scanner-accessibility.php:283
+msgid "Forms Missing Labels"
+msgstr "Lomakkeilta puuttuu nimilappuja"
+
+#: includes/class-healthspark-scanner-accessibility.php:284
+msgid "Some form inputs may be missing associated label elements. Labels are essential for screen readers."
+msgstr "Joiltakin lomakekentiltä saattaa puuttua niihin liitetty label-elementti. Nimilaput ovat välttämättömiä ruudunlukijoille."
+
+#: includes/class-healthspark-scanner-accessibility.php:305
+msgid "HTML language attribute is set"
+msgstr "HTML-kieliattribuutti on asetettu"
+
+#: includes/class-healthspark-scanner-accessibility.php:310
+msgid "Language Attribute Not Set"
+msgstr "Kieliattribuuttia ei ole asetettu"
+
+#: includes/class-healthspark-scanner-accessibility.php:311
+msgid "Set your site language in Settings > General for proper screen reader pronunciation."
+msgstr "Aseta sivustosi kieli kohdassa Asetukset > Yleiset, jotta ruudunlukijat ääntävät sisällön oikein."
+
+#: includes/class-healthspark-scanner-accessibility.php:313
+msgid "General Settings"
+msgstr "Yleiset asetukset"
+
+#: includes/class-healthspark-scanner-accessibility.php:335
+msgid "Zoom Disabled in Viewport"
+msgstr "Zoomaus estetty viewport-tagissa"
+
+#: includes/class-healthspark-scanner-accessibility.php:336
+msgid "maximum-scale=1 prevents users from zooming. Remove this restriction for better accessibility."
+msgstr "maximum-scale=1 estää käyttäjiä zoomaamasta. Poista tämä rajoitus paremman saavutettavuuden vuoksi."
+
+#: includes/class-healthspark-scanner-accessibility.php:348
+msgid "Viewport meta tag is properly configured"
+msgstr "Viewport-metatagi on määritetty oikein"
+
+#: includes/class-healthspark-scanner-compliance.php:55
+msgid "Privacy policy page is published"
+msgstr "Tietosuojaselostesivu on julkaistu"
+
+#: includes/class-healthspark-scanner-compliance.php:60
+msgid "Privacy Policy May Be Incomplete"
+msgstr "Tietosuojaseloste saattaa olla puutteellinen"
+
+#: includes/class-healthspark-scanner-compliance.php:61
+msgid "Your privacy policy page exists but seems very short. A comprehensive privacy policy is required under GDPR and other privacy laws."
+msgstr "Tietosuojaselostesivusi on olemassa, mutta vaikuttaa hyvin lyhyeltä. GDPR ja muut tietosuojalait edellyttävät kattavaa tietosuojaselostetta."
+
+#: includes/class-healthspark-scanner-compliance.php:63
+msgid "Edit privacy policy"
+msgstr "Muokkaa tietosuojaselostetta"
+
+#: includes/class-healthspark-scanner-compliance.php:71
+msgid "No Privacy Policy Page"
+msgstr "Ei tietosuojaselostesivua"
+
+#: includes/class-healthspark-scanner-compliance.php:72
+msgid "No published privacy policy page was found. This is required under GDPR, CCPA, and other privacy regulations."
+msgstr "Julkaistua tietosuojaselostesivua ei löytynyt. Tämä vaaditaan GDPR:n, CCPA:n ja muiden tietosuojasäädösten mukaisesti."
+
+#: includes/class-healthspark-scanner-compliance.php:74
+msgid "Create privacy policy"
+msgstr "Luo tietosuojaseloste"
+
+#: includes/class-healthspark-scanner-compliance.php:140
+msgid "Cookie consent plugin is active"
+msgstr "Evästesuostumuslisäosa on käytössä"
+
+#: includes/class-healthspark-scanner-compliance.php:145
+msgid "No Cookie Consent Mechanism"
+msgstr "Ei evästesuostumusmekanismia"
+
+#: includes/class-healthspark-scanner-compliance.php:146
+msgid "No cookie consent plugin was detected. EU ePrivacy Directive and GDPR require explicit cookie consent for non-essential cookies."
+msgstr "Evästesuostumuslisäosaa ei havaittu. EU:n sähköisen viestinnän tietosuojadirektiivi ja GDPR edellyttävät nimenomaista suostumusta ei-välttämättömille evästeille."
+
+#: includes/class-healthspark-scanner-compliance.php:148
+msgid "Browse consent plugins"
+msgstr "Selaa suostumuslisäosia"
+
+#: includes/class-healthspark-scanner-compliance.php:165
+msgid "WordPress data export tools are available"
+msgstr "WordPressin tietojen vientityökalut ovat käytettävissä"
+
+#: includes/class-healthspark-scanner-compliance.php:170
+msgid "Data Export Tools Not Available"
+msgstr "Tietojen vientityökalut eivät ole käytettävissä"
+
+#: includes/class-healthspark-scanner-compliance.php:171
+msgid "Update WordPress to access built-in personal data export and erasure tools required for GDPR compliance."
+msgstr "Päivitä WordPress saadaksesi käyttöösi sisäänrakennetut henkilötietojen vienti- ja poistotyökalut GDPR-vaatimustenmukaisuutta varten."
+
+#: includes/class-healthspark-scanner-compliance.php:173
+#: includes/class-healthspark-scanner-security.php:67
+msgid "Update WordPress"
+msgstr "Päivitä WordPress"
+
+#: includes/class-healthspark-scanner-compliance.php:187
+msgid "Comment cookie consent checkbox is enabled"
+msgstr "Kommenttien evästesuostumuksen valintaruutu on käytössä"
+
+#: includes/class-healthspark-scanner-compliance.php:193
+msgid "Comment Cookie Consent Missing"
+msgstr "Kommenttien evästesuostumus puuttuu"
+
+#: includes/class-healthspark-scanner-compliance.php:194
+msgid "Enable the comment cookies consent checkbox in Settings → Discussion to comply with GDPR when storing commenter data."
+msgstr "Ota kommenttien evästesuostumuksen valintaruutu käyttöön kohdassa Asetukset → Keskustelu noudattaaksesi GDPR:ää kommentoijien tietojen tallennuksessa."
+
+#: includes/class-healthspark-scanner-compliance.php:196
+msgid "Fix in Discussion Settings"
+msgstr "Korjaa keskusteluasetuksissa"
+
+#: includes/class-healthspark-scanner-compliance.php:203
+msgid "Comments are closed (no consent checkbox needed)"
+msgstr "Kommentit on suljettu (suostumusruutua ei tarvita)"
+
+#: includes/class-healthspark-scanner-compliance.php:218
+msgid "Privacy policy page is configured in Settings"
+msgstr "Tietosuojaselostesivu on määritetty asetuksissa"
+
+#: includes/class-healthspark-scanner-compliance.php:223
+msgid "Privacy Policy Not Set in Settings"
+msgstr "Tietosuojaselostetta ei ole määritetty asetuksissa"
+
+#: includes/class-healthspark-scanner-compliance.php:224
+msgid "Assign a privacy policy page in Settings → Privacy. WordPress uses this for login and registration forms."
+msgstr "Määritä tietosuojaselostesivu kohdassa Asetukset → Tietosuoja. WordPress käyttää sitä kirjautumis- ja rekisteröitymislomakkeissa."
+
+#: includes/class-healthspark-scanner-compliance.php:226
+msgid "Set privacy page"
+msgstr "Aseta tietosuojasivu"
+
+#: includes/class-healthspark-scanner-compliance.php:250
+msgid "Old Spam/Trash Data Detected"
+msgstr "Vanhoja roskaposti-/roskakorikommentteja havaittu"
+
+#: includes/class-healthspark-scanner-compliance.php:253
+#, php-format
+msgid "%d old spam/trash comments are still in your database. GDPR requires minimizing stored personal data. Consider cleaning them up."
+msgstr "Tietokannassasi on yhä %d vanhaa roskaposti-/roskakorikommenttia. GDPR edellyttää tallennettujen henkilötietojen minimointia. Harkitse niiden siivoamista."
+
+#: includes/class-healthspark-scanner-compliance.php:257
+msgid "Clean up comments"
+msgstr "Siivoa kommentit"
+
+#: includes/class-healthspark-scanner-compliance.php:264
+msgid "No excessive old spam/trash data found"
+msgstr "Liiallisia vanhoja roskaposti-/roskakorikommentteja ei löytynyt"
+
+#: includes/class-healthspark-scanner-performance.php:87
+#, php-format
+msgid "%1$d images are larger than 500KB: %2$s. Compress or resize them to improve page load times."
+msgstr "%1$d kuvaa on suurempia kuin 500 kt: %2$s. Pakkaa tai pienennä ne nopeuttaaksesi sivun latausaikoja."
+
+#: includes/class-healthspark-scanner-performance.php:94
+msgid "Oversized Images Detected"
+msgstr "Liian suuria kuvia havaittu"
+
+#: includes/class-healthspark-scanner-performance.php:97
+msgid "View Media Library"
+msgstr "Näytä Mediakirjasto"
+
+#: includes/class-healthspark-scanner-performance.php:104
+msgid "Images are properly optimized"
+msgstr "Kuvat on optimoitu asianmukaisesti"
+
+#: includes/class-healthspark-scanner-performance.php:146
+msgid "Page caching is active"
+msgstr "Sivuvälimuisti on käytössä"
+
+#: includes/class-healthspark-scanner-performance.php:151
+msgid "No Page Caching Detected"
+msgstr "Sivuvälimuistia ei havaittu"
+
+#: includes/class-healthspark-scanner-performance.php:152
+msgid "Page caching dramatically improves load times. Install a caching plugin for better performance."
+msgstr "Sivuvälimuisti nopeuttaa latausaikoja merkittävästi. Asenna välimuistilisäosa parantaaksesi suorituskykyä."
+
+#: includes/class-healthspark-scanner-performance.php:154
+msgid "Install a caching plugin"
+msgstr "Asenna välimuistilisäosa"
+
+#: includes/class-healthspark-scanner-performance.php:168
+msgid "Gzip compression is available"
+msgstr "Gzip-pakkaus on käytettävissä"
+
+#: includes/class-healthspark-scanner-performance.php:173
+msgid "Gzip Compression Not Available"
+msgstr "Gzip-pakkaus ei ole käytettävissä"
+
+#: includes/class-healthspark-scanner-performance.php:174
+msgid "Enable Gzip compression on your server to reduce file sizes and improve load times."
+msgstr "Ota Gzip-pakkaus käyttöön palvelimellasi pienentääksesi tiedostokokoja ja nopeuttaaksesi latausaikoja."
+
+#: includes/class-healthspark-scanner-performance.php:176
+msgid "Install a performance plugin"
+msgstr "Asenna suorituskykylisäosa"
+
+#: includes/class-healthspark-scanner-performance.php:192
+msgid "Too Many Active Plugins"
+msgstr "Liian monta aktiivista lisäosaa"
+
+#: includes/class-healthspark-scanner-performance.php:195
+#, php-format
+msgid "You have %d active plugins. Consider deactivating unused plugins to improve performance."
+msgstr "Sinulla on %d aktiivista lisäosaa. Harkitse tarpeettomien lisäosien poistamista käytöstä suorituskyvyn parantamiseksi."
+
+#: includes/class-healthspark-scanner-performance.php:199
+msgid "Manage plugins"
+msgstr "Hallitse lisäosia"
+
+#: includes/class-healthspark-scanner-performance.php:207
+#, php-format
+msgid "Active plugin count is reasonable (%d)"
+msgstr "Aktiivisten lisäosien määrä on kohtuullinen (%d)"
+
+#: includes/class-healthspark-scanner-performance.php:226
+msgid "Excessive Post Revisions"
+msgstr "Liikaa artikkeliversioita"
+
+#: includes/class-healthspark-scanner-performance.php:229
+#, php-format
+msgid "%s post revisions are stored in your database. Consider limiting or cleaning revisions to keep your database lean."
+msgstr "Tietokantaasi on tallennettu %s artikkeliversiota. Harkitse versioiden rajoittamista tai siivoamista pitääksesi tietokannan kevyenä."
+
+#: includes/class-healthspark-scanner-performance.php:233
+msgid "View posts"
+msgstr "Näytä artikkelit"
+
+#: includes/class-healthspark-scanner-performance.php:240
+msgid "Post revision count is under control"
+msgstr "Artikkeliversioiden määrä on hallinnassa"
+
+#: includes/class-healthspark-scanner-performance.php:252
+msgid "Heartbeat API is running (default behavior)"
+msgstr "Heartbeat API on käynnissä (oletuskäyttäytyminen)"
+
+#: includes/class-healthspark-scanner-performance.php:266
+#, php-format
+msgid "PHP version is up to date (%s)"
+msgstr "PHP-versio on ajan tasalla (%s)"
+
+#: includes/class-healthspark-scanner-performance.php:271
+msgid "PHP Version Could Be Newer"
+msgstr "PHP-versio voisi olla uudempi"
+
+#: includes/class-healthspark-scanner-performance.php:274
+#, php-format
+msgid "You are running PHP %s. Upgrading to PHP 8.0+ can improve performance by up to 30%%."
+msgstr "Käytössäsi on PHP %s. Päivittäminen versioon PHP 8.0+ voi parantaa suorituskykyä jopa 30%%."
+
+#: includes/class-healthspark-scanner-performance.php:278
+msgid "About PHP updates"
+msgstr "Tietoa PHP-päivityksistä"
+
+#: includes/class-healthspark-scanner-performance.php:285
+msgid "PHP Version Is Outdated"
+msgstr "PHP-versio on vanhentunut"
+
+#: includes/class-healthspark-scanner-performance.php:288
+#, php-format
+msgid "You are running PHP %s which is no longer supported. Upgrade to PHP 8.0+ for security and performance."
+msgstr "Käytössäsi on PHP %s, jota ei enää tueta. Päivitä versioon PHP 8.0+ tietoturvan ja suorituskyvyn vuoksi."
+
+#: includes/class-healthspark-scanner-performance.php:292
+#: includes/class-healthspark-scanner-security.php:95
+#: includes/class-healthspark-scanner-security.php:112
+#: includes/class-healthspark-scanner-security.php:139
+#: includes/class-healthspark-scanner-security.php:182
+#: includes/class-healthspark-scanner-security.php:204
+#: includes/class-healthspark-scanner-security.php:267
+msgid "View Site Health"
+msgstr "Näytä Sivuston tila"
+
+#: includes/class-healthspark-scanner-performance.php:306
+msgid "Persistent object cache is active"
+msgstr "Pysyvä objektien välimuisti on käytössä"
+
+#: includes/class-healthspark-scanner-performance.php:311
+msgid "No Persistent Object Cache"
+msgstr "Ei pysyvää objektien välimuistia"
+
+#: includes/class-healthspark-scanner-performance.php:312
+msgid "A persistent object cache (Redis/Memcached) can significantly reduce database queries and improve performance."
+msgstr "Pysyvä objektien välimuisti (Redis/Memcached) voi vähentää tietokantakyselyitä merkittävästi ja parantaa suorituskykyä."
+
+#: includes/class-healthspark-scanner-performance.php:314
+msgid "Browse caching plugins"
+msgstr "Selaa välimuistilisäosia"
+
+#: includes/class-healthspark-scanner-security.php:59
+msgid "WordPress Update Available"
+msgstr "WordPress-päivitys saatavilla"
+
+#: includes/class-healthspark-scanner-security.php:62
+#, php-format
+msgid "You are running WordPress %1$s. Version %2$s is available. Keep WordPress updated for security."
+msgstr "Käytössäsi on WordPress %1$s. Versio %2$s on saatavilla. Pidä WordPress ajan tasalla tietoturvan vuoksi."
+
+#: includes/class-healthspark-scanner-security.php:75
+#, php-format
+msgid "WordPress is up to date (%s)"
+msgstr "WordPress on ajan tasalla (%s)"
+
+#: includes/class-healthspark-scanner-security.php:87
+msgid "SSL/HTTPS is active"
+msgstr "SSL/HTTPS on käytössä"
+
+#: includes/class-healthspark-scanner-security.php:92
+msgid "SSL/HTTPS Not Active"
+msgstr "SSL/HTTPS ei ole käytössä"
+
+#: includes/class-healthspark-scanner-security.php:93
+msgid "Your site is not using HTTPS. SSL encrypts data between your site and visitors. Most hosts offer free SSL."
+msgstr "Sivustosi ei käytä HTTPS-yhteyttä. SSL salaa liikenteen sivustosi ja kävijöiden välillä. Useimmat webhotellit tarjoavat ilmaisen SSL-sertifikaatin."
+
+#: includes/class-healthspark-scanner-security.php:109
+msgid "Debug Mode Visible to Public"
+msgstr "Virheenkorjaustila näkyy julkisesti"
+
+#: includes/class-healthspark-scanner-security.php:110
+msgid "WP_DEBUG_DISPLAY is enabled. Error messages may reveal sensitive information to visitors. Disable it in wp-config.php."
+msgstr "WP_DEBUG_DISPLAY on käytössä. Virheilmoitukset voivat paljastaa arkaluonteisia tietoja kävijöille. Poista se käytöstä tiedostossa wp-config.php."
+
+#: includes/class-healthspark-scanner-security.php:119
+msgid "Debug display is disabled for visitors"
+msgstr "Virheiden näyttäminen kävijöille on poistettu käytöstä"
+
+#: includes/class-healthspark-scanner-security.php:131
+msgid "File editor is disabled"
+msgstr "Tiedostoeditori on poistettu käytöstä"
+
+#: includes/class-healthspark-scanner-security.php:136
+msgid "File Editor Is Enabled"
+msgstr "Tiedostoeditori on käytössä"
+
+#: includes/class-healthspark-scanner-security.php:137
+msgid "The built-in file editor allows anyone with admin access to modify plugin/theme code. Disable it by adding DISALLOW_FILE_EDIT to wp-config.php."
+msgstr "Sisäänrakennettu tiedostoeditori sallii kenen tahansa ylläpitäjän muokata lisäosien ja teemojen koodia. Poista se käytöstä lisäämällä DISALLOW_FILE_EDIT tiedostoon wp-config.php."
+
+#: includes/class-healthspark-scanner-security.php:155
+msgid "Default \"admin\" Username Exists"
+msgstr "Oletuskäyttäjätunnus \"admin\" on olemassa"
+
+#: includes/class-healthspark-scanner-security.php:156
+msgid "The username \"admin\" is the first target for brute-force attacks. Create a new admin user with a unique username and delete this one."
+msgstr "Käyttäjätunnus \"admin\" on ensimmäinen kohde raa'an voiman (brute-force) hyökkäyksille. Luo uusi ylläpitäjä yksilöllisellä käyttäjätunnuksella ja poista tämä tunnus."
+
+#: includes/class-healthspark-scanner-security.php:165
+msgid "No default \"admin\" username found"
+msgstr "Oletuskäyttäjätunnusta \"admin\" ei löytynyt"
+
+#: includes/class-healthspark-scanner-security.php:179
+msgid "Default Database Prefix"
+msgstr "Tietokannan oletusetuliite"
+
+#: includes/class-healthspark-scanner-security.php:180
+msgid "You are using the default \"wp_\" database prefix. A custom prefix adds an extra layer of protection against SQL injection attacks."
+msgstr "Käytät tietokannan oletusetuliitettä \"wp_\". Mukautettu etuliite tuo lisäsuojaa SQL-injektiohyökkäyksiä vastaan."
+
+#: includes/class-healthspark-scanner-security.php:189
+msgid "Custom database prefix is set"
+msgstr "Mukautettu tietokannan etuliite on käytössä"
+
+#: includes/class-healthspark-scanner-security.php:201
+msgid "XML-RPC Is Enabled"
+msgstr "XML-RPC on käytössä"
+
+#: includes/class-healthspark-scanner-security.php:202
+msgid "XML-RPC can be exploited for brute-force and DDoS attacks. If you don't use external apps to manage your site, consider disabling it."
+msgstr "XML-RPC-rajapintaa voidaan hyödyntää brute-force- ja DDoS-hyökkäyksissä. Jos et käytä ulkoisia sovelluksia sivustosi hallintaan, harkitse sen poistamista käytöstä."
+
+#: includes/class-healthspark-scanner-security.php:211
+msgid "XML-RPC is disabled"
+msgstr "XML-RPC on poistettu käytöstä"
+
+#: includes/class-healthspark-scanner-security.php:230
+msgid "Plugin Updates Available"
+msgstr "Lisäosapäivityksiä saatavilla"
+
+#: includes/class-healthspark-scanner-security.php:233
+#, php-format
+msgid "%d plugins have updates available. Outdated plugins are a major security risk."
+msgstr "%d lisäosaan on saatavilla päivitys. Vanhentuneet lisäosat ovat merkittävä tietoturvariski."
+
+#: includes/class-healthspark-scanner-security.php:237
+msgid "Update plugins"
+msgstr "Päivitä lisäosat"
+
+#: includes/class-healthspark-scanner-security.php:244
+msgid "All plugins are up to date"
+msgstr "Kaikki lisäosat ovat ajan tasalla"
+
+#: includes/class-healthspark-scanner-security.php:260
+msgid "wp-config.php Permissions Too Loose"
+msgstr "wp-config.php-tiedoston käyttöoikeudet ovat liian väljät"
+
+#: includes/class-healthspark-scanner-security.php:263
+#, php-format
+msgid "wp-config.php has permissions %s. Recommended: 644 or stricter."
+msgstr "Tiedoston wp-config.php käyttöoikeudet ovat %s. Suositus: 644 tai tiukempi."
+
+#: includes/class-healthspark-scanner-security.php:274
+msgid "wp-config.php file permissions are secure"
+msgstr "wp-config.php-tiedoston käyttöoikeudet ovat turvalliset"
+
+#: includes/class-healthspark-scanner-security.php:305
+msgid "Security plugin is active"
+msgstr "Tietoturvalisäosa on käytössä"
+
+#: includes/class-healthspark-scanner-security.php:310
+msgid "No Security Plugin Detected"
+msgstr "Tietoturvalisäosaa ei havaittu"
+
+#: includes/class-healthspark-scanner-security.php:311
+msgid "Consider installing a security plugin like Wordfence, Sucuri, or Solid Security for comprehensive protection."
+msgstr "Harkitse tietoturvalisäosan, kuten Wordfence, Sucuri tai Solid Security, asentamista kattavan suojauksen saamiseksi."
+
+#: includes/class-healthspark-scanner-security.php:313
+msgid "Browse security plugins"
+msgstr "Selaa tietoturvalisäosia"
+
+#: includes/class-healthspark-scanner-seo.php:135
+msgid "Search Engines Are Blocked!"
+msgstr "Hakukoneet on estetty!"
+
+#: includes/class-healthspark-scanner-seo.php:136
+msgid "Your site is set to discourage search engines from indexing. It will not appear in search results."
+msgstr "Sivustosi on asetettu kieltämään hakukoneita indeksoimasta sitä. Se ei näy hakutuloksissa."
+
+#: includes/class-healthspark-scanner-seo.php:138
+#: includes/class-healthspark-scanner-seo.php:254
+msgid "Fix in Settings"
+msgstr "Korjaa asetuksissa"
+
+#: includes/class-healthspark-scanner-seo.php:145
+msgid "Search engines can index your site"
+msgstr "Hakukoneet voivat indeksoida sivustosi"
+
+#: includes/class-healthspark-scanner-seo.php:201
+msgid "SEO plugin is active"
+msgstr "SEO-lisäosa on käytössä"
+
+#: includes/class-healthspark-scanner-seo.php:206
+msgid "No SEO Plugin Detected"
+msgstr "SEO-lisäosaa ei havaittu"
+
+#: includes/class-healthspark-scanner-seo.php:207
+msgid "An SEO plugin helps optimize meta tags, sitemaps, and structured data. Install one to improve your rankings."
+msgstr "SEO-lisäosa auttaa optimoimaan metatagit, sivustokartat ja rakennetun datan. Asenna sellainen parantaaksesi hakusijoituksiasi."
+
+#: includes/class-healthspark-scanner-seo.php:209
+#: includes/class-healthspark-scanner-seo.php:234
+msgid "Browse SEO plugins"
+msgstr "Selaa SEO-lisäosia"
+
+#: includes/class-healthspark-scanner-seo.php:226
+msgid "XML sitemap is available"
+msgstr "XML-sivustokartta on käytettävissä"
+
+#: includes/class-healthspark-scanner-seo.php:231
+msgid "No XML Sitemap Found"
+msgstr "XML-sivustokarttaa ei löytynyt"
+
+#: includes/class-healthspark-scanner-seo.php:232
+msgid "A sitemap helps search engines discover and index your content."
+msgstr "Sivustokartta auttaa hakukoneita löytämään ja indeksoimaan sisältösi."
+
+#: includes/class-healthspark-scanner-seo.php:251
+msgid "Using Plain Permalinks"
+msgstr "Käytössä yksinkertainen osoiterakenne"
+
+#: includes/class-healthspark-scanner-seo.php:252
+msgid "Use a descriptive structure like \"Post name\" for better SEO."
+msgstr "Käytä kuvaavaa osoiterakennetta, kuten \"Artikkelin nimi\", paremman hakukoneoptimoinnin saamiseksi."
+
+#: includes/class-healthspark-scanner-seo.php:261
+msgid "SEO-friendly permalink structure is active"
+msgstr "SEO-ystävällinen osoiterakenne on käytössä"
+
+#: includes/class-healthspark-scanner-seo.php:307
+msgid "Posts Missing Meta Descriptions"
+msgstr "Artikkeleista puuttuu metakuvauksia"
+
+#: includes/class-healthspark-scanner-seo.php:310
+#, php-format
+msgid "%d of your recent posts have no meta description or excerpt."
+msgstr "%d uusimmasta artikkelistasi puuttuu metakuvaus tai ote."
+
+#: includes/class-healthspark-scanner-seo.php:321
+msgid "Recent posts have meta descriptions"
+msgstr "Uusimmilla artikkeleilla on metakuvaukset"
+
+#: includes/class-healthspark-scanner-seo.php:346
+msgid "Published Posts Without Titles"
+msgstr "Julkaistuja artikkeleita ilman otsikkoa"
+
+#: includes/class-healthspark-scanner-seo.php:349
+#, php-format
+msgid "%d published posts/pages have no title."
+msgstr "%d julkaistulta artikkelilta tai sivulta puuttuu otsikko."
+
+#: includes/class-healthspark-scanner-seo.php:360
+msgid "All published content has titles"
+msgstr "Kaikilla julkaistuilla sisällöillä on otsikot"
+
+#: includes/class-healthspark-scanner-seo.php:385
+msgid "Thin Content Detected"
+msgstr "Ohutta sisältöä havaittu"
+
+#: includes/class-healthspark-scanner-seo.php:388
+#, php-format
+msgid "%d published posts/pages have very little content."
+msgstr "%d julkaistussa artikkelissa tai sivussa on hyvin vähän sisältöä."
+
+#: includes/class-healthspark-scanner-seo.php:399
+msgid "Content length is generally adequate"
+msgstr "Sisällön pituus on pääosin riittävä"

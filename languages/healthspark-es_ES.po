@@ -1,0 +1,1071 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: healthspark 1.1.1\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: Español <hello@sitebirds.com>\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: healthspark\n"
+
+#: admin/class-healthspark-admin.php:28 admin/views/dashboard.php:23
+msgid "HealthSpark"
+msgstr "HealthSpark"
+
+#: admin/class-healthspark-admin.php:29 admin/class-healthspark-admin.php:70
+msgid "Dashboard"
+msgstr "Panel"
+
+#: admin/class-healthspark-admin.php:30 admin/views/settings.php:17
+msgid "Settings"
+msgstr "Ajustes"
+
+#: admin/class-healthspark-admin.php:52 admin/views/dashboard.php:56
+msgid "Scanning your site..."
+msgstr "Analizando tu sitio..."
+
+#: admin/class-healthspark-admin.php:53
+msgid "Scan complete!"
+msgstr "¡Análisis completado!"
+
+#: admin/class-healthspark-admin.php:54
+msgid "An error occurred. Please try again."
+msgstr "Se ha producido un error. Inténtalo de nuevo."
+
+#: admin/class-healthspark-admin.php:55
+msgid "Fixing..."
+msgstr "Corrigiendo..."
+
+#: admin/class-healthspark-admin.php:56
+msgid "Fixed"
+msgstr "Corregido"
+
+#: admin/class-healthspark-admin.php:74
+msgid "Get Pro"
+msgstr "Obtener Pro"
+
+#: admin/class-healthspark-admin.php:85 admin/class-healthspark-admin.php:98
+msgid "Unauthorized access."
+msgstr "Acceso no autorizado."
+
+#: admin/class-healthspark-admin.php:115
+msgid "Settings saved."
+msgstr "Ajustes guardados."
+
+#: admin/class-healthspark-ajax.php:29 admin/class-healthspark-ajax.php:63
+#: admin/class-healthspark-ajax.php:95
+#: includes/class-healthspark-review.php:127
+#: includes/class-healthspark-review.php:140
+msgid "Unauthorized"
+msgstr "No autorizado"
+
+#: admin/class-healthspark-ajax.php:68
+msgid "No issue specified."
+msgstr "No se ha especificado ningún problema."
+
+#: admin/class-healthspark-ajax.php:73 includes/class-healthspark-fixer.php:111
+msgid "This issue cannot be auto-fixed."
+msgstr "Este problema no puede corregirse automáticamente."
+
+#: admin/class-healthspark-ajax.php:86
+msgid "Fix failed."
+msgstr "No se pudo aplicar la corrección."
+
+#: admin/views/dashboard.php:33
+#, php-format
+msgid "Last scan: %s"
+msgstr "Último análisis: %s"
+
+#: admin/views/dashboard.php:41
+msgid "Re-Scan Site"
+msgstr "Volver a analizar el sitio"
+
+#: admin/views/dashboard.php:41
+msgid "Run First Scan"
+msgstr "Ejecutar primer análisis"
+
+#: admin/views/dashboard.php:45
+msgid "Upgrade to Pro"
+msgstr "Actualizar a Pro"
+
+#: admin/views/dashboard.php:57
+msgid "Checking accessibility, performance, security, SEO, and compliance."
+msgstr "Comprobando accesibilidad, rendimiento, seguridad, SEO y cumplimiento."
+
+#: admin/views/dashboard.php:67
+msgid "Welcome to HealthSpark"
+msgstr "Te damos la bienvenida a HealthSpark"
+
+#: admin/views/dashboard.php:68
+msgid "Your site's vital signs — all in one dashboard. Run your first scan to check accessibility, performance, security, SEO health, and EU compliance."
+msgstr "Los signos vitales de tu sitio, todo en un mismo panel. Ejecuta tu primer análisis para comprobar la accesibilidad, el rendimiento, la seguridad, la salud SEO y el cumplimiento en la UE."
+
+#: admin/views/dashboard.php:80
+msgid "Run Your First Scan"
+msgstr "Ejecuta tu primer análisis"
+
+#: admin/views/dashboard.php:108
+msgid "Total Issues"
+msgstr "Total de problemas"
+
+#: admin/views/dashboard.php:112
+msgid "Critical"
+msgstr "Críticos"
+
+#: admin/views/dashboard.php:116
+msgid "Modules Active"
+msgstr "Módulos activos"
+
+#: admin/views/dashboard.php:179
+msgid "View details"
+msgstr "Ver detalles"
+
+#: admin/views/dashboard.php:195
+#, php-format
+msgid "%d checks passed"
+msgstr "%d comprobaciones superadas"
+
+#: admin/views/dashboard.php:229
+msgid "Unlock Full Power with HealthSpark Pro"
+msgstr "Desbloquea todo el potencial con HealthSpark Pro"
+
+#: admin/views/dashboard.php:231
+msgid "Unlimited page scans (free: 5 recent pages)"
+msgstr "Análisis ilimitados de páginas (gratis: 5 páginas recientes)"
+
+#: admin/views/dashboard.php:232
+msgid "AI-powered fix recommendations & priority action plans"
+msgstr "Recomendaciones de corrección con IA y planes de acción priorizados"
+
+#: admin/views/dashboard.php:233
+msgid "PDF compliance & executive health reports"
+msgstr "Informes PDF ejecutivos y de cumplimiento"
+
+#: admin/views/dashboard.php:234
+msgid "Scheduled scans with score-drop email alerts"
+msgstr "Análisis programados con alertas por correo si baja la puntuación"
+
+#: admin/views/dashboard.php:235
+msgid "CRA & European Accessibility Act (EAA) readiness checks"
+msgstr "Comprobaciones de preparación para la CRA y la Ley Europea de Accesibilidad (EAA)"
+
+#: admin/views/dashboard.php:236
+msgid "White-label reporting for agencies"
+msgstr "Informes de marca blanca para agencias"
+
+#: admin/views/dashboard.php:239
+msgid "Get HealthSpark Pro"
+msgstr "Obtener HealthSpark Pro"
+
+#: admin/views/settings.php:22
+msgid "Back to Dashboard"
+msgstr "Volver al panel"
+
+#: admin/views/settings.php:31
+msgid "Scan Modules"
+msgstr "Módulos de análisis"
+
+#: admin/views/settings.php:32
+msgid "Enable or disable individual scan modules."
+msgstr "Activa o desactiva módulos de análisis individuales."
+
+#: admin/views/settings.php:53 admin/views/settings.php:79
+msgid "Email Reports"
+msgstr "Informes por correo electrónico"
+
+#: admin/views/settings.php:54
+msgid "Receive scan reports by email after each scheduled scan."
+msgstr "Recibe informes de análisis por correo electrónico tras cada análisis programado."
+
+#: admin/views/settings.php:59 admin/views/settings.php:85
+msgid "Enable email reports"
+msgstr "Activar informes por correo electrónico"
+
+#: admin/views/settings.php:63 admin/views/settings.php:89
+msgid "Report email address"
+msgstr "Dirección de correo para informes"
+
+#: admin/views/settings.php:79
+msgid "Pro"
+msgstr "Pro"
+
+#: admin/views/settings.php:80
+msgid "Receive scan reports and score-drop alerts by email after each scheduled scan."
+msgstr "Recibe informes de análisis y alertas por caída de puntuación por correo tras cada análisis programado."
+
+#: admin/views/settings.php:94
+msgid "Unlock with HealthSpark Pro"
+msgstr "Desbloquear con HealthSpark Pro"
+
+#: admin/views/settings.php:101
+msgid "Save Settings"
+msgstr "Guardar ajustes"
+
+#: includes/class-healthspark-fixer.php:46
+msgid "Auto-generate alt text"
+msgstr "Generar texto alternativo automáticamente"
+
+#: includes/class-healthspark-fixer.php:47
+msgid "Generates alt text from image filenames for all images missing alt text."
+msgstr "Genera texto alternativo a partir del nombre de archivo en todas las imágenes que carecen de él."
+
+#: includes/class-healthspark-fixer.php:51
+msgid "Enable search engine visibility"
+msgstr "Activar la visibilidad para buscadores"
+
+#: includes/class-healthspark-fixer.php:52
+msgid "Allows search engines to index your site."
+msgstr "Permite que los motores de búsqueda indexen tu sitio."
+
+#: includes/class-healthspark-fixer.php:56
+msgid "Disable debug display"
+msgstr "Desactivar la visualización de errores de depuración"
+
+#: includes/class-healthspark-fixer.php:57
+msgid "Hides PHP errors from visitors by adding WP_DEBUG_DISPLAY = false to wp-config.php."
+msgstr "Oculta los errores de PHP a los visitantes añadiendo WP_DEBUG_DISPLAY = false en wp-config.php."
+
+#: includes/class-healthspark-fixer.php:61
+msgid "Enable comment cookie consent"
+msgstr "Activar el consentimiento de cookies en comentarios"
+
+#: includes/class-healthspark-fixer.php:62
+msgid "Shows cookie consent checkbox on comment forms."
+msgstr "Muestra la casilla de consentimiento de cookies en los formularios de comentarios."
+
+#: includes/class-healthspark-fixer.php:66
+msgid "Clean up spam & trash comments"
+msgstr "Limpiar comentarios de spam y papelera"
+
+#: includes/class-healthspark-fixer.php:67
+msgid "Permanently deletes old spam and trashed comments to reduce stored personal data."
+msgstr "Elimina permanentemente los comentarios antiguos en spam y papelera para reducir los datos personales almacenados."
+
+#: includes/class-healthspark-fixer.php:71
+msgid "Clean up post revisions"
+msgstr "Limpiar revisiones de entradas"
+
+#: includes/class-healthspark-fixer.php:72
+msgid "Removes old post revisions to optimize database size. Keeps the latest 5 per post."
+msgstr "Elimina revisiones antiguas de entradas para optimizar el tamaño de la base de datos. Conserva las 5 más recientes por entrada."
+
+#: includes/class-healthspark-fixer.php:76
+msgid "Set SEO-friendly permalinks"
+msgstr "Configurar enlaces permanentes amigables para SEO"
+
+#: includes/class-healthspark-fixer.php:77
+msgid "Changes permalink structure to \"Post name\" for better SEO."
+msgstr "Cambia la estructura de enlaces permanentes a «Nombre de la entrada» para mejorar el SEO."
+
+#: includes/class-healthspark-fixer.php:81
+msgid "Disable XML-RPC"
+msgstr "Desactivar XML-RPC"
+
+#: includes/class-healthspark-fixer.php:82
+msgid "Disables XML-RPC safely via WordPress filter (reversible anytime by deactivating HealthSpark)."
+msgstr "Desactiva XML-RPC de forma segura mediante un filtro de WordPress (reversible en cualquier momento desactivando HealthSpark)."
+
+#: includes/class-healthspark-fixer.php:86
+msgid "Disable file editor"
+msgstr "Desactivar el editor de archivos"
+
+#: includes/class-healthspark-fixer.php:87
+msgid "Adds DISALLOW_FILE_EDIT constant to wp-config.php."
+msgstr "Añade la constante DISALLOW_FILE_EDIT a wp-config.php."
+
+#: includes/class-healthspark-fixer.php:91
+msgid "Create privacy policy page"
+msgstr "Crear página de política de privacidad"
+
+#: includes/class-healthspark-fixer.php:92
+msgid "Creates a draft privacy policy page using the WordPress default template."
+msgstr "Crea un borrador de página de política de privacidad usando la plantilla predeterminada de WordPress."
+
+#: includes/class-healthspark-fixer.php:96
+#: includes/class-healthspark-scanner-security.php:158
+msgid "Manage users"
+msgstr "Gestionar usuarios"
+
+#: includes/class-healthspark-fixer.php:97
+msgid "The \"admin\" username cannot be auto-renamed. Please create a new admin and delete the old one."
+msgstr "El nombre de usuario «admin» no puede renombrarse automáticamente. Crea un nuevo administrador y elimina el antiguo."
+
+#: includes/class-healthspark-fixer.php:117
+msgid "Fix method not found."
+msgstr "No se encontró el método de corrección."
+
+#: includes/class-healthspark-fixer.php:174
+#, php-format
+msgid "Added alt text to %d images."
+msgstr "Se ha añadido texto alternativo a %d imágenes."
+
+#: includes/class-healthspark-fixer.php:189
+msgid "Search engine visibility has been enabled. Search engines can now index your site."
+msgstr "Se ha activado la visibilidad para los motores de búsqueda. Ahora pueden indexar tu sitio."
+
+#: includes/class-healthspark-fixer.php:219
+msgid "wp-config.php is not writable. Please add this line manually: define( 'WP_DEBUG_DISPLAY', false );"
+msgstr "wp-config.php no tiene permisos de escritura. Añade esta línea manualmente: define( 'WP_DEBUG_DISPLAY', false );"
+
+#: includes/class-healthspark-fixer.php:228
+msgid "Could not read wp-config.php."
+msgstr "No se ha podido leer wp-config.php."
+
+#: includes/class-healthspark-fixer.php:250
+msgid "Could not safely locate WP_DEBUG in wp-config.php. Please set define( 'WP_DEBUG_DISPLAY', false ); manually."
+msgstr "No se ha podido localizar WP_DEBUG de forma segura en wp-config.php. Define manualmente: define( 'WP_DEBUG_DISPLAY', false );"
+
+#: includes/class-healthspark-fixer.php:258
+msgid "Failed to write wp-config.php. Please update it manually."
+msgstr "Error al escribir en wp-config.php. Actualízalo manualmente."
+
+#: includes/class-healthspark-fixer.php:264
+msgid "WP_DEBUG_DISPLAY has been set to false. Error messages are now hidden from visitors."
+msgstr "WP_DEBUG_DISPLAY se ha establecido en false. Los mensajes de error ahora permanecen ocultos a los visitantes."
+
+#: includes/class-healthspark-fixer.php:276
+msgid "Comment cookie consent checkbox is now enabled on comment forms."
+msgstr "La casilla de consentimiento de cookies en comentarios ya está activada en los formularios de comentarios."
+
+#: includes/class-healthspark-fixer.php:305
+#, php-format
+msgid "Deleted %d old spam and trash comments and cleaned up orphaned data."
+msgstr "Se han eliminado %d comentarios antiguos de spam y papelera y se han limpiado los datos huérfanos."
+
+#: includes/class-healthspark-fixer.php:361
+#, php-format
+msgid "Cleaned up %d old post revisions. Kept the latest 5 revisions per post."
+msgstr "Se han limpiado %d revisiones antiguas de entradas. Se han conservado las últimas 5 revisiones por entrada."
+
+#: includes/class-healthspark-fixer.php:380
+msgid "Permalink structure set to \"Post name\" (/%postname%/). This is the most SEO-friendly option."
+msgstr "Estructura de enlaces permanentes configurada como «Nombre de la entrada» (/%postname%/). Es la opción más favorable para el SEO."
+
+#: includes/class-healthspark-fixer.php:393
+msgid "XML-RPC has been disabled via WordPress filter. This protects against brute-force and amplification attacks."
+msgstr "XML-RPC se ha desactivado mediante un filtro de WordPress. Esto protege frente a ataques de fuerza bruta y amplificación."
+
+#: includes/class-healthspark-fixer.php:407
+msgid "wp-config.php is not writable. Please add this line manually: define( 'DISALLOW_FILE_EDIT', true );"
+msgstr "wp-config.php no tiene permisos de escritura. Añade esta línea manualmente: define( 'DISALLOW_FILE_EDIT', true );"
+
+#: includes/class-healthspark-fixer.php:417
+msgid "DISALLOW_FILE_EDIT is already defined in wp-config.php."
+msgstr "DISALLOW_FILE_EDIT ya está definido en wp-config.php."
+
+#: includes/class-healthspark-fixer.php:445
+msgid "Could not find a safe insertion point in wp-config.php. Please add manually: define( 'DISALLOW_FILE_EDIT', true );"
+msgstr "No se ha encontrado un punto de inserción seguro en wp-config.php. Añádelo manualmente: define( 'DISALLOW_FILE_EDIT', true );"
+
+#: includes/class-healthspark-fixer.php:454
+msgid "File editor has been disabled. The built-in code editor in Appearance and Plugins is now blocked."
+msgstr "Se ha desactivado el editor de archivos. El editor de código integrado en Apariencia y Plugins queda bloqueado."
+
+#: includes/class-healthspark-fixer.php:467
+msgid "A privacy policy page already exists."
+msgstr "Ya existe una página de política de privacidad."
+
+#: includes/class-healthspark-fixer.php:475
+msgid "This is your privacy policy page. Please review and customize it to reflect your actual data handling practices."
+msgstr "Esta es tu página de política de privacidad. Revísala y personalízala para reflejar tus prácticas reales de tratamiento de datos."
+
+#: includes/class-healthspark-fixer.php:479
+msgid "Privacy Policy"
+msgstr "Política de privacidad"
+
+#: includes/class-healthspark-fixer.php:489
+msgid "Could not create the privacy policy page."
+msgstr "No se ha podido crear la página de política de privacidad."
+
+#: includes/class-healthspark-fixer.php:497
+msgid "Privacy policy page created as a draft. Please review and publish it:"
+msgstr "Se ha creado la página de política de privacidad como borrador. Revísala y publícala:"
+
+#: includes/class-healthspark-fixer.php:499
+msgid "Edit page"
+msgstr "Editar página"
+
+#: includes/class-healthspark-helpers.php:52
+msgid "Good"
+msgstr "Buena"
+
+#: includes/class-healthspark-helpers.php:54
+msgid "Fair"
+msgstr "Aceptable"
+
+#: includes/class-healthspark-helpers.php:56
+msgid "Poor"
+msgstr "Deficiente"
+
+#: includes/class-healthspark-helpers.php:106
+msgid "Never"
+msgstr "Nunca"
+
+#: includes/class-healthspark-helpers.php:111
+msgid "Recently"
+msgstr "Recientemente"
+
+#: includes/class-healthspark-helpers.php:115
+#, php-format
+msgid "%s ago"
+msgstr "hace %s"
+
+#: includes/class-healthspark-helpers.php:196
+msgid "Accessibility"
+msgstr "Accesibilidad"
+
+#: includes/class-healthspark-helpers.php:197
+msgid "Performance"
+msgstr "Rendimiento"
+
+#: includes/class-healthspark-helpers.php:198
+msgid "Security"
+msgstr "Seguridad"
+
+#: includes/class-healthspark-helpers.php:199
+msgid "SEO Health"
+msgstr "Salud SEO"
+
+#: includes/class-healthspark-helpers.php:200
+msgid "Compliance"
+msgstr "Cumplimiento"
+
+#: includes/class-healthspark-review.php:93
+msgid "Your site scored great! HealthSpark helped you get there."
+msgstr "¡Tu sitio obtuvo una gran puntuación! HealthSpark te ayudó a conseguirlo."
+
+#: includes/class-healthspark-review.php:95
+msgid "HealthSpark found important issues to fix. Is it helping you?"
+msgstr "HealthSpark encontró problemas importantes que corregir. ¿Te está resultando útil?"
+
+#: includes/class-healthspark-review.php:97
+msgid "HealthSpark is working to protect your site!"
+msgstr "¡HealthSpark está trabajando para proteger tu sitio!"
+
+#: includes/class-healthspark-review.php:102
+msgid "If HealthSpark is useful for you, a quick review on WordPress.org helps other site owners discover the plugin too."
+msgstr "Si HealthSpark te resulta útil, una breve reseña en WordPress.org ayuda a otros propietarios de sitios a descubrir también el plugin."
+
+#: includes/class-healthspark-review.php:106
+msgid "Leave a Review"
+msgstr "Dejar una reseña"
+
+#: includes/class-healthspark-review.php:109
+msgid "Maybe Later"
+msgstr "Quizá más tarde"
+
+#: includes/class-healthspark-review.php:112
+msgid "Don't Show Again"
+msgstr "No volver a mostrar"
+
+#: includes/class-healthspark-scanner-accessibility.php:47
+#: includes/class-healthspark-scanner-compliance.php:37
+#: includes/class-healthspark-scanner-performance.php:39
+#: includes/class-healthspark-scanner-security.php:41
+#: includes/class-healthspark-scanner-seo.php:118
+#, php-format
+msgid "%1$d of %2$d checks passed"
+msgstr "%1$d de %2$d comprobaciones superadas"
+
+#: includes/class-healthspark-scanner-accessibility.php:90
+msgid "Images Missing Alt Text"
+msgstr "Imágenes sin texto alternativo"
+
+#: includes/class-healthspark-scanner-accessibility.php:93
+#, php-format
+msgid "%1$d of %2$d images are missing alt text. Alt text is essential for screen readers and SEO."
+msgstr "%1$d de %2$d imágenes no tienen texto alternativo. El texto alternativo es esencial para los lectores de pantalla y el SEO."
+
+#: includes/class-healthspark-scanner-accessibility.php:98
+msgid "Improve with SiteFix"
+msgstr "Mejorar con SiteFix"
+
+#: includes/class-healthspark-scanner-accessibility.php:105
+msgid "All images have alt text"
+msgstr "Todas las imágenes tienen texto alternativo"
+
+#: includes/class-healthspark-scanner-accessibility.php:135
+msgid "Accessibility support is active"
+msgstr "El soporte de accesibilidad está activo"
+
+#: includes/class-healthspark-scanner-accessibility.php:140
+msgid "Theme Not Accessibility-Ready"
+msgstr "Tema no preparado para accesibilidad"
+
+#: includes/class-healthspark-scanner-accessibility.php:143
+#, php-format
+msgid "Your theme \"%s\" is not tagged as accessibility-ready. Add the SiteFix plugin to apply reversible WCAG 2.2 AA fixes automatically."
+msgstr "Tu tema «%s» no está etiquetado como preparado para accesibilidad. Añade el plugin SiteFix para aplicar correcciones WCAG 2.2 AA reversibles automáticamente."
+
+#: includes/class-healthspark-scanner-accessibility.php:147
+msgid "Get SiteFix by PluginJoy"
+msgstr "Obtener SiteFix de PluginJoy"
+
+#: includes/class-healthspark-scanner-accessibility.php:186
+msgid "Skip navigation links detected"
+msgstr "Enlaces de salto de navegación detectados"
+
+#: includes/class-healthspark-scanner-accessibility.php:191
+msgid "No Skip Navigation Links"
+msgstr "Sin enlaces de salto de navegación"
+
+#: includes/class-healthspark-scanner-accessibility.php:192
+msgid "Skip links help keyboard users navigate past repetitive content. The SiteFix plugin adds skip navigation links automatically."
+msgstr "Los enlaces de salto ayudan a los usuarios de teclado a evitar contenido repetitivo. El plugin SiteFix añade enlaces de salto de navegación automáticamente."
+
+#: includes/class-healthspark-scanner-accessibility.php:194
+#: includes/class-healthspark-scanner-accessibility.php:286
+#: includes/class-healthspark-scanner-accessibility.php:338
+msgid "Fix with SiteFix"
+msgstr "Corregir con SiteFix"
+
+#: includes/class-healthspark-scanner-accessibility.php:233
+msgid "Heading Hierarchy Issues"
+msgstr "Problemas en la jerarquía de encabezados"
+
+#: includes/class-healthspark-scanner-accessibility.php:236
+#, php-format
+msgid "%d posts have heading level skips (e.g., jumping from H2 to H4). Use sequential heading levels."
+msgstr "%d entradas tienen saltos de nivel en los encabezados (p. ej., pasar de H2 a H4). Utiliza niveles de encabezado secuenciales."
+
+#: includes/class-healthspark-scanner-accessibility.php:240
+#: includes/class-healthspark-scanner-seo.php:314
+#: includes/class-healthspark-scanner-seo.php:353
+#: includes/class-healthspark-scanner-seo.php:392
+msgid "Edit posts"
+msgstr "Editar entradas"
+
+#: includes/class-healthspark-scanner-accessibility.php:247
+msgid "Heading structure is properly organized"
+msgstr "La estructura de encabezados está bien organizada"
+
+#: includes/class-healthspark-scanner-accessibility.php:278
+msgid "Form inputs have associated labels"
+msgstr "Los campos de formulario tienen etiquetas asociadas"
+
+#: includes/class-healthspark-scanner-accessibility.php:283
+msgid "Forms Missing Labels"
+msgstr "Formularios sin etiquetas"
+
+#: includes/class-healthspark-scanner-accessibility.php:284
+msgid "Some form inputs may be missing associated label elements. Labels are essential for screen readers."
+msgstr "Algunos campos de formulario pueden carecer de elementos label asociados. Las etiquetas son esenciales para los lectores de pantalla."
+
+#: includes/class-healthspark-scanner-accessibility.php:305
+msgid "HTML language attribute is set"
+msgstr "El atributo de idioma HTML está definido"
+
+#: includes/class-healthspark-scanner-accessibility.php:310
+msgid "Language Attribute Not Set"
+msgstr "Atributo de idioma no definido"
+
+#: includes/class-healthspark-scanner-accessibility.php:311
+msgid "Set your site language in Settings > General for proper screen reader pronunciation."
+msgstr "Establece el idioma de tu sitio en Ajustes > Generales para una pronunciación adecuada en los lectores de pantalla."
+
+#: includes/class-healthspark-scanner-accessibility.php:313
+msgid "General Settings"
+msgstr "Ajustes generales"
+
+#: includes/class-healthspark-scanner-accessibility.php:335
+msgid "Zoom Disabled in Viewport"
+msgstr "Zoom desactivado en el viewport"
+
+#: includes/class-healthspark-scanner-accessibility.php:336
+msgid "maximum-scale=1 prevents users from zooming. Remove this restriction for better accessibility."
+msgstr "maximum-scale=1 impide a los usuarios hacer zoom. Elimina esta restricción para mejorar la accesibilidad."
+
+#: includes/class-healthspark-scanner-accessibility.php:348
+msgid "Viewport meta tag is properly configured"
+msgstr "La metaetiqueta viewport está bien configurada"
+
+#: includes/class-healthspark-scanner-compliance.php:55
+msgid "Privacy policy page is published"
+msgstr "La página de política de privacidad está publicada"
+
+#: includes/class-healthspark-scanner-compliance.php:60
+msgid "Privacy Policy May Be Incomplete"
+msgstr "La política de privacidad puede estar incompleta"
+
+#: includes/class-healthspark-scanner-compliance.php:61
+msgid "Your privacy policy page exists but seems very short. A comprehensive privacy policy is required under GDPR and other privacy laws."
+msgstr "Tu página de política de privacidad existe, pero parece muy corta. El RGPD y otras leyes de privacidad exigen una política de privacidad completa."
+
+#: includes/class-healthspark-scanner-compliance.php:63
+msgid "Edit privacy policy"
+msgstr "Editar política de privacidad"
+
+#: includes/class-healthspark-scanner-compliance.php:71
+msgid "No Privacy Policy Page"
+msgstr "Sin página de política de privacidad"
+
+#: includes/class-healthspark-scanner-compliance.php:72
+msgid "No published privacy policy page was found. This is required under GDPR, CCPA, and other privacy regulations."
+msgstr "No se ha encontrado ninguna página de política de privacidad publicada. Es obligatoria según el RGPD, la CCPA y otras normativas de privacidad."
+
+#: includes/class-healthspark-scanner-compliance.php:74
+msgid "Create privacy policy"
+msgstr "Crear política de privacidad"
+
+#: includes/class-healthspark-scanner-compliance.php:140
+msgid "Cookie consent plugin is active"
+msgstr "Plugin de consentimiento de cookies activo"
+
+#: includes/class-healthspark-scanner-compliance.php:145
+msgid "No Cookie Consent Mechanism"
+msgstr "Sin mecanismo de consentimiento de cookies"
+
+#: includes/class-healthspark-scanner-compliance.php:146
+msgid "No cookie consent plugin was detected. EU ePrivacy Directive and GDPR require explicit cookie consent for non-essential cookies."
+msgstr "No se ha detectado ningún plugin de consentimiento de cookies. La Directiva ePrivacy de la UE y el RGPD exigen consentimiento explícito para las cookies no esenciales."
+
+#: includes/class-healthspark-scanner-compliance.php:148
+msgid "Browse consent plugins"
+msgstr "Explorar plugins de consentimiento"
+
+#: includes/class-healthspark-scanner-compliance.php:165
+msgid "WordPress data export tools are available"
+msgstr "Las herramientas de exportación de datos de WordPress están disponibles"
+
+#: includes/class-healthspark-scanner-compliance.php:170
+msgid "Data Export Tools Not Available"
+msgstr "Herramientas de exportación de datos no disponibles"
+
+#: includes/class-healthspark-scanner-compliance.php:171
+msgid "Update WordPress to access built-in personal data export and erasure tools required for GDPR compliance."
+msgstr "Actualiza WordPress para acceder a las herramientas integradas de exportación y borrado de datos personales exigidas por el RGPD."
+
+#: includes/class-healthspark-scanner-compliance.php:173
+#: includes/class-healthspark-scanner-security.php:67
+msgid "Update WordPress"
+msgstr "Actualizar WordPress"
+
+#: includes/class-healthspark-scanner-compliance.php:187
+msgid "Comment cookie consent checkbox is enabled"
+msgstr "La casilla de consentimiento de cookies en comentarios está activada"
+
+#: includes/class-healthspark-scanner-compliance.php:193
+msgid "Comment Cookie Consent Missing"
+msgstr "Falta el consentimiento de cookies en comentarios"
+
+#: includes/class-healthspark-scanner-compliance.php:194
+msgid "Enable the comment cookies consent checkbox in Settings → Discussion to comply with GDPR when storing commenter data."
+msgstr "Activa la casilla de consentimiento de cookies en comentarios en Ajustes → Comentarios para cumplir con el RGPD al almacenar datos de comentaristas."
+
+#: includes/class-healthspark-scanner-compliance.php:196
+msgid "Fix in Discussion Settings"
+msgstr "Corregir en Ajustes de comentarios"
+
+#: includes/class-healthspark-scanner-compliance.php:203
+msgid "Comments are closed (no consent checkbox needed)"
+msgstr "Los comentarios están cerrados (no hace falta casilla de consentimiento)"
+
+#: includes/class-healthspark-scanner-compliance.php:218
+msgid "Privacy policy page is configured in Settings"
+msgstr "La página de política de privacidad está configurada en Ajustes"
+
+#: includes/class-healthspark-scanner-compliance.php:223
+msgid "Privacy Policy Not Set in Settings"
+msgstr "Política de privacidad no asignada en Ajustes"
+
+#: includes/class-healthspark-scanner-compliance.php:224
+msgid "Assign a privacy policy page in Settings → Privacy. WordPress uses this for login and registration forms."
+msgstr "Asigna una página de política de privacidad en Ajustes → Privacidad. WordPress la utiliza en los formularios de acceso y registro."
+
+#: includes/class-healthspark-scanner-compliance.php:226
+msgid "Set privacy page"
+msgstr "Asignar página de privacidad"
+
+#: includes/class-healthspark-scanner-compliance.php:250
+msgid "Old Spam/Trash Data Detected"
+msgstr "Datos antiguos de spam/papelera detectados"
+
+#: includes/class-healthspark-scanner-compliance.php:253
+#, php-format
+msgid "%d old spam/trash comments are still in your database. GDPR requires minimizing stored personal data. Consider cleaning them up."
+msgstr "Aún quedan %d comentarios antiguos de spam o papelera en tu base de datos. El RGPD exige minimizar los datos personales almacenados. Considera limpiarlos."
+
+#: includes/class-healthspark-scanner-compliance.php:257
+msgid "Clean up comments"
+msgstr "Limpiar comentarios"
+
+#: includes/class-healthspark-scanner-compliance.php:264
+msgid "No excessive old spam/trash data found"
+msgstr "No se han encontrado datos antiguos excesivos en spam/papelera"
+
+#: includes/class-healthspark-scanner-performance.php:87
+#, php-format
+msgid "%1$d images are larger than 500KB: %2$s. Compress or resize them to improve page load times."
+msgstr "%1$d imágenes superan los 500 KB: %2$s. Comprímelas o redimensiónalas para mejorar los tiempos de carga."
+
+#: includes/class-healthspark-scanner-performance.php:94
+msgid "Oversized Images Detected"
+msgstr "Imágenes demasiado pesadas detectadas"
+
+#: includes/class-healthspark-scanner-performance.php:97
+msgid "View Media Library"
+msgstr "Ver Biblioteca de medios"
+
+#: includes/class-healthspark-scanner-performance.php:104
+msgid "Images are properly optimized"
+msgstr "Las imágenes están correctamente optimizadas"
+
+#: includes/class-healthspark-scanner-performance.php:146
+msgid "Page caching is active"
+msgstr "La caché de páginas está activa"
+
+#: includes/class-healthspark-scanner-performance.php:151
+msgid "No Page Caching Detected"
+msgstr "No se ha detectado caché de páginas"
+
+#: includes/class-healthspark-scanner-performance.php:152
+msgid "Page caching dramatically improves load times. Install a caching plugin for better performance."
+msgstr "La caché de páginas mejora drásticamente los tiempos de carga. Instala un plugin de caché para mejorar el rendimiento."
+
+#: includes/class-healthspark-scanner-performance.php:154
+msgid "Install a caching plugin"
+msgstr "Instalar un plugin de caché"
+
+#: includes/class-healthspark-scanner-performance.php:168
+msgid "Gzip compression is available"
+msgstr "La compresión Gzip está disponible"
+
+#: includes/class-healthspark-scanner-performance.php:173
+msgid "Gzip Compression Not Available"
+msgstr "Compresión Gzip no disponible"
+
+#: includes/class-healthspark-scanner-performance.php:174
+msgid "Enable Gzip compression on your server to reduce file sizes and improve load times."
+msgstr "Activa la compresión Gzip en tu servidor para reducir el tamaño de los archivos y mejorar los tiempos de carga."
+
+#: includes/class-healthspark-scanner-performance.php:176
+msgid "Install a performance plugin"
+msgstr "Instalar un plugin de rendimiento"
+
+#: includes/class-healthspark-scanner-performance.php:192
+msgid "Too Many Active Plugins"
+msgstr "Demasiados plugins activos"
+
+#: includes/class-healthspark-scanner-performance.php:195
+#, php-format
+msgid "You have %d active plugins. Consider deactivating unused plugins to improve performance."
+msgstr "Tienes %d plugins activos. Considera desactivar los plugins que no utilices para mejorar el rendimiento."
+
+#: includes/class-healthspark-scanner-performance.php:199
+msgid "Manage plugins"
+msgstr "Gestionar plugins"
+
+#: includes/class-healthspark-scanner-performance.php:207
+#, php-format
+msgid "Active plugin count is reasonable (%d)"
+msgstr "El número de plugins activos es razonable (%d)"
+
+#: includes/class-healthspark-scanner-performance.php:226
+msgid "Excessive Post Revisions"
+msgstr "Demasiadas revisiones de entradas"
+
+#: includes/class-healthspark-scanner-performance.php:229
+#, php-format
+msgid "%s post revisions are stored in your database. Consider limiting or cleaning revisions to keep your database lean."
+msgstr "Hay %s revisiones de entradas almacenadas en tu base de datos. Considera limitar o limpiar las revisiones para mantener tu base de datos ligera."
+
+#: includes/class-healthspark-scanner-performance.php:233
+msgid "View posts"
+msgstr "Ver entradas"
+
+#: includes/class-healthspark-scanner-performance.php:240
+msgid "Post revision count is under control"
+msgstr "El número de revisiones de entradas está bajo control"
+
+#: includes/class-healthspark-scanner-performance.php:252
+msgid "Heartbeat API is running (default behavior)"
+msgstr "La API Heartbeat está en funcionamiento (comportamiento predeterminado)"
+
+#: includes/class-healthspark-scanner-performance.php:266
+#, php-format
+msgid "PHP version is up to date (%s)"
+msgstr "La versión de PHP está actualizada (%s)"
+
+#: includes/class-healthspark-scanner-performance.php:271
+msgid "PHP Version Could Be Newer"
+msgstr "La versión de PHP podría ser más reciente"
+
+#: includes/class-healthspark-scanner-performance.php:274
+#, php-format
+msgid "You are running PHP %s. Upgrading to PHP 8.0+ can improve performance by up to 30%%."
+msgstr "Estás usando PHP %s. Actualizar a PHP 8.0 o superior puede mejorar el rendimiento hasta en un 30%%."
+
+#: includes/class-healthspark-scanner-performance.php:278
+msgid "About PHP updates"
+msgstr "Sobre las actualizaciones de PHP"
+
+#: includes/class-healthspark-scanner-performance.php:285
+msgid "PHP Version Is Outdated"
+msgstr "La versión de PHP está obsoleta"
+
+#: includes/class-healthspark-scanner-performance.php:288
+#, php-format
+msgid "You are running PHP %s which is no longer supported. Upgrade to PHP 8.0+ for security and performance."
+msgstr "Estás usando PHP %s, que ya no tiene soporte. Actualiza a PHP 8.0 o superior por seguridad y rendimiento."
+
+#: includes/class-healthspark-scanner-performance.php:292
+#: includes/class-healthspark-scanner-security.php:95
+#: includes/class-healthspark-scanner-security.php:112
+#: includes/class-healthspark-scanner-security.php:139
+#: includes/class-healthspark-scanner-security.php:182
+#: includes/class-healthspark-scanner-security.php:204
+#: includes/class-healthspark-scanner-security.php:267
+msgid "View Site Health"
+msgstr "Ver Salud del sitio"
+
+#: includes/class-healthspark-scanner-performance.php:306
+msgid "Persistent object cache is active"
+msgstr "La caché persistente de objetos está activa"
+
+#: includes/class-healthspark-scanner-performance.php:311
+msgid "No Persistent Object Cache"
+msgstr "Sin caché persistente de objetos"
+
+#: includes/class-healthspark-scanner-performance.php:312
+msgid "A persistent object cache (Redis/Memcached) can significantly reduce database queries and improve performance."
+msgstr "Una caché persistente de objetos (Redis/Memcached) puede reducir notablemente las consultas a la base de datos y mejorar el rendimiento."
+
+#: includes/class-healthspark-scanner-performance.php:314
+msgid "Browse caching plugins"
+msgstr "Explorar plugins de caché"
+
+#: includes/class-healthspark-scanner-security.php:59
+msgid "WordPress Update Available"
+msgstr "Actualización de WordPress disponible"
+
+#: includes/class-healthspark-scanner-security.php:62
+#, php-format
+msgid "You are running WordPress %1$s. Version %2$s is available. Keep WordPress updated for security."
+msgstr "Estás usando WordPress %1$s. La versión %2$s está disponible. Mantén WordPress actualizado por seguridad."
+
+#: includes/class-healthspark-scanner-security.php:75
+#, php-format
+msgid "WordPress is up to date (%s)"
+msgstr "WordPress está actualizado (%s)"
+
+#: includes/class-healthspark-scanner-security.php:87
+msgid "SSL/HTTPS is active"
+msgstr "SSL/HTTPS está activo"
+
+#: includes/class-healthspark-scanner-security.php:92
+msgid "SSL/HTTPS Not Active"
+msgstr "SSL/HTTPS no está activo"
+
+#: includes/class-healthspark-scanner-security.php:93
+msgid "Your site is not using HTTPS. SSL encrypts data between your site and visitors. Most hosts offer free SSL."
+msgstr "Tu sitio no usa HTTPS. SSL cifra los datos entre tu sitio y los visitantes. La mayoría de los alojamientos ofrecen SSL gratuito."
+
+#: includes/class-healthspark-scanner-security.php:109
+msgid "Debug Mode Visible to Public"
+msgstr "Modo de depuración visible al público"
+
+#: includes/class-healthspark-scanner-security.php:110
+msgid "WP_DEBUG_DISPLAY is enabled. Error messages may reveal sensitive information to visitors. Disable it in wp-config.php."
+msgstr "WP_DEBUG_DISPLAY está activado. Los mensajes de error pueden revelar información sensible a los visitantes. Desactívalo en wp-config.php."
+
+#: includes/class-healthspark-scanner-security.php:119
+msgid "Debug display is disabled for visitors"
+msgstr "La visualización de depuración está desactivada para los visitantes"
+
+#: includes/class-healthspark-scanner-security.php:131
+msgid "File editor is disabled"
+msgstr "El editor de archivos está desactivado"
+
+#: includes/class-healthspark-scanner-security.php:136
+msgid "File Editor Is Enabled"
+msgstr "El editor de archivos está activado"
+
+#: includes/class-healthspark-scanner-security.php:137
+msgid "The built-in file editor allows anyone with admin access to modify plugin/theme code. Disable it by adding DISALLOW_FILE_EDIT to wp-config.php."
+msgstr "El editor de archivos integrado permite a cualquiera con acceso de administrador modificar código de plugins o temas. Desactívalo añadiendo DISALLOW_FILE_EDIT en wp-config.php."
+
+#: includes/class-healthspark-scanner-security.php:155
+msgid "Default \"admin\" Username Exists"
+msgstr "Existe el nombre de usuario predeterminado «admin»"
+
+#: includes/class-healthspark-scanner-security.php:156
+msgid "The username \"admin\" is the first target for brute-force attacks. Create a new admin user with a unique username and delete this one."
+msgstr "El nombre de usuario «admin» es el primer objetivo de los ataques de fuerza bruta. Crea un nuevo administrador con un nombre único y elimina este."
+
+#: includes/class-healthspark-scanner-security.php:165
+msgid "No default \"admin\" username found"
+msgstr "No se ha encontrado el nombre de usuario predeterminado «admin»"
+
+#: includes/class-healthspark-scanner-security.php:179
+msgid "Default Database Prefix"
+msgstr "Prefijo de base de datos predeterminado"
+
+#: includes/class-healthspark-scanner-security.php:180
+msgid "You are using the default \"wp_\" database prefix. A custom prefix adds an extra layer of protection against SQL injection attacks."
+msgstr "Estás usando el prefijo de base de datos predeterminado «wp_». Un prefijo personalizado añade una capa adicional de protección frente a ataques de inyección SQL."
+
+#: includes/class-healthspark-scanner-security.php:189
+msgid "Custom database prefix is set"
+msgstr "Prefijo de base de datos personalizado configurado"
+
+#: includes/class-healthspark-scanner-security.php:201
+msgid "XML-RPC Is Enabled"
+msgstr "XML-RPC está activado"
+
+#: includes/class-healthspark-scanner-security.php:202
+msgid "XML-RPC can be exploited for brute-force and DDoS attacks. If you don't use external apps to manage your site, consider disabling it."
+msgstr "XML-RPC puede aprovecharse para ataques de fuerza bruta y DDoS. Si no usas aplicaciones externas para gestionar tu sitio, considera desactivarlo."
+
+#: includes/class-healthspark-scanner-security.php:211
+msgid "XML-RPC is disabled"
+msgstr "XML-RPC está desactivado"
+
+#: includes/class-healthspark-scanner-security.php:230
+msgid "Plugin Updates Available"
+msgstr "Actualizaciones de plugins disponibles"
+
+#: includes/class-healthspark-scanner-security.php:233
+#, php-format
+msgid "%d plugins have updates available. Outdated plugins are a major security risk."
+msgstr "%d plugins tienen actualizaciones disponibles. Los plugins desactualizados suponen un grave riesgo de seguridad."
+
+#: includes/class-healthspark-scanner-security.php:237
+msgid "Update plugins"
+msgstr "Actualizar plugins"
+
+#: includes/class-healthspark-scanner-security.php:244
+msgid "All plugins are up to date"
+msgstr "Todos los plugins están actualizados"
+
+#: includes/class-healthspark-scanner-security.php:260
+msgid "wp-config.php Permissions Too Loose"
+msgstr "Permisos de wp-config.php demasiado permisivos"
+
+#: includes/class-healthspark-scanner-security.php:263
+#, php-format
+msgid "wp-config.php has permissions %s. Recommended: 644 or stricter."
+msgstr "wp-config.php tiene permisos %s. Recomendado: 644 o más estrictos."
+
+#: includes/class-healthspark-scanner-security.php:274
+msgid "wp-config.php file permissions are secure"
+msgstr "Los permisos del archivo wp-config.php son seguros"
+
+#: includes/class-healthspark-scanner-security.php:305
+msgid "Security plugin is active"
+msgstr "Hay un plugin de seguridad activo"
+
+#: includes/class-healthspark-scanner-security.php:310
+msgid "No Security Plugin Detected"
+msgstr "No se ha detectado ningún plugin de seguridad"
+
+#: includes/class-healthspark-scanner-security.php:311
+msgid "Consider installing a security plugin like Wordfence, Sucuri, or Solid Security for comprehensive protection."
+msgstr "Considera instalar un plugin de seguridad como Wordfence, Sucuri o Solid Security para una protección completa."
+
+#: includes/class-healthspark-scanner-security.php:313
+msgid "Browse security plugins"
+msgstr "Explorar plugins de seguridad"
+
+#: includes/class-healthspark-scanner-seo.php:135
+msgid "Search Engines Are Blocked!"
+msgstr "¡Los motores de búsqueda están bloqueados!"
+
+#: includes/class-healthspark-scanner-seo.php:136
+msgid "Your site is set to discourage search engines from indexing. It will not appear in search results."
+msgstr "Tu sitio está configurado para disuadir a los motores de búsqueda de indexarlo. No aparecerá en los resultados de búsqueda."
+
+#: includes/class-healthspark-scanner-seo.php:138
+#: includes/class-healthspark-scanner-seo.php:254
+msgid "Fix in Settings"
+msgstr "Corregir en Ajustes"
+
+#: includes/class-healthspark-scanner-seo.php:145
+msgid "Search engines can index your site"
+msgstr "Los motores de búsqueda pueden indexar tu sitio"
+
+#: includes/class-healthspark-scanner-seo.php:201
+msgid "SEO plugin is active"
+msgstr "Hay un plugin SEO activo"
+
+#: includes/class-healthspark-scanner-seo.php:206
+msgid "No SEO Plugin Detected"
+msgstr "No se ha detectado ningún plugin SEO"
+
+#: includes/class-healthspark-scanner-seo.php:207
+msgid "An SEO plugin helps optimize meta tags, sitemaps, and structured data. Install one to improve your rankings."
+msgstr "Un plugin SEO ayuda a optimizar metaetiquetas, sitemaps y datos estructurados. Instala uno para mejorar tu posicionamiento."
+
+#: includes/class-healthspark-scanner-seo.php:209
+#: includes/class-healthspark-scanner-seo.php:234
+msgid "Browse SEO plugins"
+msgstr "Explorar plugins SEO"
+
+#: includes/class-healthspark-scanner-seo.php:226
+msgid "XML sitemap is available"
+msgstr "Hay un sitemap XML disponible"
+
+#: includes/class-healthspark-scanner-seo.php:231
+msgid "No XML Sitemap Found"
+msgstr "No se ha encontrado ningún sitemap XML"
+
+#: includes/class-healthspark-scanner-seo.php:232
+msgid "A sitemap helps search engines discover and index your content."
+msgstr "Un sitemap ayuda a los motores de búsqueda a descubrir e indexar tu contenido."
+
+#: includes/class-healthspark-scanner-seo.php:251
+msgid "Using Plain Permalinks"
+msgstr "Usando enlaces permanentes simples"
+
+#: includes/class-healthspark-scanner-seo.php:252
+msgid "Use a descriptive structure like \"Post name\" for better SEO."
+msgstr "Usa una estructura descriptiva como «Nombre de la entrada» para mejorar el SEO."
+
+#: includes/class-healthspark-scanner-seo.php:261
+msgid "SEO-friendly permalink structure is active"
+msgstr "La estructura de enlaces permanentes amigable para SEO está activa"
+
+#: includes/class-healthspark-scanner-seo.php:307
+msgid "Posts Missing Meta Descriptions"
+msgstr "Entradas sin metadescripción"
+
+#: includes/class-healthspark-scanner-seo.php:310
+#, php-format
+msgid "%d of your recent posts have no meta description or excerpt."
+msgstr "%d de tus entradas recientes no tienen metadescripción ni extracto."
+
+#: includes/class-healthspark-scanner-seo.php:321
+msgid "Recent posts have meta descriptions"
+msgstr "Las entradas recientes tienen metadescripción"
+
+#: includes/class-healthspark-scanner-seo.php:346
+msgid "Published Posts Without Titles"
+msgstr "Entradas publicadas sin título"
+
+#: includes/class-healthspark-scanner-seo.php:349
+#, php-format
+msgid "%d published posts/pages have no title."
+msgstr "%d entradas o páginas publicadas no tienen título."
+
+#: includes/class-healthspark-scanner-seo.php:360
+msgid "All published content has titles"
+msgstr "Todo el contenido publicado tiene título"
+
+#: includes/class-healthspark-scanner-seo.php:385
+msgid "Thin Content Detected"
+msgstr "Contenido escaso detectado"
+
+#: includes/class-healthspark-scanner-seo.php:388
+#, php-format
+msgid "%d published posts/pages have very little content."
+msgstr "%d entradas o páginas publicadas tienen muy poco contenido."
+
+#: includes/class-healthspark-scanner-seo.php:399
+msgid "Content length is generally adequate"
+msgstr "La extensión del contenido es adecuada en general"

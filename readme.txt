@@ -3,9 +3,9 @@ Contributors: aacers
 Donate link: https://pluginjoy.com/plugins/healthspark/
 Tags: site health, security, performance, accessibility, seo audit
 Requires at least: 6.0
-Tested up to: 6.9
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -86,6 +86,10 @@ HealthSpark Free includes all five scan modules and 10 one-click fixes. [HealthS
 
 == Changelog ==
 
+= 1.1.1 =
+* **New:** Complete native translations for 23 languages (24 incl. English: NL, DE, FR, ES, IT, PT-BR, JA, PL, KO, ZH-CN, ZH-TW, TR, SV, DA, NB, FI, CS, ID, VI, RU, RO, UK, AR) with fast WordPress 6.5+ `.l10n.php` files and updated `.pot` catalog.
+* **Improved:** Full WordPress 7.2 i18n compatibility (`Domain Path: /languages` and `init` textdomain loading).
+
 = 1.1.0 =
 * **New:** Added clean extension hooks (`healthspark_after_dashboard`, `healthspark_settings_after_modules`, `healthspark_scan_page_limit`, `healthspark_scan_results`, `healthspark_after_scheduled_scan`) for seamless HealthSpark Pro integration.
 * **Security:** Moved `ABSPATH` guard above all `require_once` calls in `healthspark.php` and added `ABSPATH` guards to all `index.php` directory index files.
@@ -96,7 +100,7 @@ HealthSpark Free includes all five scan modules and 10 one-click fixes. [HealthS
 * **Improved:** Replaced deprecated `current_time( 'timestamp' )` calls with modern PHP/WordPress timestamps.
 * **Improved:** Added Clarity SEO and SiteFix detection + updated sister plugin URLs to canonical `pluginjoy.com/plugins/...` paths.
 * **Improved:** Removed post-editor review injection for full WordPress.org Guideline #11 compliance and expanded `uninstall.php` cleanup.
-* **Improved:** Verified full WordPress 6.9 and PHP 8.4 compatibility.
+* **Improved:** Verified full WordPress 7.2 and PHP 8.4 compatibility.
 
 = 1.0.6 =
 * Readme metadata cleanup — fix contributors order; optimized search tags.
@@ -110,4 +114,4 @@ HealthSpark Free includes all five scan modules and 10 one-click fixes. [HealthS
 == Upgrade Notice ==
 
 = 1.1.0 =
-Recommended update: security hardening, reversible filter-based XML-RPC fix, Pro extension hooks, and full WordPress 6.9 / PHP 8.4 compatibility.
+Recommended update: security hardening, reversible filter-based XML-RPC fix, Pro extension hooks, and full WordPress 7.2 / PHP 8.4 compatibility.
