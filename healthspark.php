@@ -1,13 +1,10 @@
 <?php
-
-// v3 review boost (since 1.0.5)
-require_once plugin_dir_path( __FILE__ ) . 'includes/v3-review-boost.php';
 /**
- * Plugin Name:       HealthSpark Site Health Dashboard
+ * Plugin Name:       HealthSpark – Site Health Dashboard
  * Plugin URI:        https://wordpress.org/plugins/healthspark/
- * Description:       HealthSpark gives your site a complete health overview in one beautiful dashboard. Monitor accessibility, performance, security, SEO, and EU compliance with one-click fixes.
-* Version:     1.0.6
- * Author:            Pluginjoy
+ * Description:       Complete WordPress site health overview in one dashboard. Monitor accessibility, performance, security, SEO health, and EU compliance with one-click fixes.
+ * Version:           1.1.0
+ * Author:            PluginJoy
  * Author URI:        https://pluginjoy.com
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -16,18 +13,22 @@ require_once plugin_dir_path( __FILE__ ) . 'includes/v3-review-boost.php';
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Tested up to:      6.9
+ *
+ * @package HealthSpark
  */
 
-// Exit if accessed directly.
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'HEALTHSPARK_VERSION', '1.0.4' );
+define( 'HEALTHSPARK_VERSION', '1.1.0' );
 define( 'HEALTHSPARK_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'HEALTHSPARK_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'HEALTHSPARK_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );
 define( 'HEALTHSPARK_PLUGIN_FILE', __FILE__ );
+define( 'HEALTHSPARK_PRO_URL', 'https://pluginjoy.com/plugins/healthspark/' );
+
+require_once HEALTHSPARK_PLUGIN_DIR . 'includes/v3-review-boost.php';
 
 /**
  * Main HealthSpark Class.
@@ -46,7 +47,6 @@ final class HealthSpark {
 	/**
 	 * Get single instance.
 	 *
-	 * @since 1.0.0
 	 * @return HealthSpark
 	 */
 	public static function get_instance() {
@@ -58,8 +58,6 @@ final class HealthSpark {
 
 	/**
 	 * Constructor.
-	 *
-	 * @since 1.0.0
 	 */
 	private function __construct() {
 		$this->load_dependencies();
@@ -68,8 +66,6 @@ final class HealthSpark {
 
 	/**
 	 * Load required files.
-	 *
-	 * @since 1.0.0
 	 */
 	private function load_dependencies() {
 		require_once HEALTHSPARK_PLUGIN_DIR . 'includes/class-healthspark-helpers.php';
@@ -89,8 +85,6 @@ final class HealthSpark {
 
 	/**
 	 * Initialize hooks.
-	 *
-	 * @since 1.0.0
 	 */
 	private function init_hooks() {
 		register_activation_hook( HEALTHSPARK_PLUGIN_FILE, array( $this, 'activate' ) );
@@ -101,8 +95,6 @@ final class HealthSpark {
 
 	/**
 	 * Plugin activation.
-	 *
-	 * @since 1.0.0
 	 */
 	public function activate() {
 		$defaults = array(
@@ -122,8 +114,8 @@ final class HealthSpark {
 			update_option( 'healthspark_settings', $defaults );
 		}
 
-		if ( ! get_option( 'healthspark_review_dismissed' ) ) {
-			update_option( 'healthspark_installed_at', time() );
+		if ( ! get_option( 'healthspark_installed_at' ) ) {
+			update_option( 'healthspark_installed_at', time(), false );
 		}
 
 		if ( ! wp_next_scheduled( 'healthspark_scheduled_scan' ) ) {
@@ -133,19 +125,20 @@ final class HealthSpark {
 
 	/**
 	 * Plugin deactivation.
-	 *
-	 * @since 1.0.0
 	 */
 	public function deactivate() {
 		wp_clear_scheduled_hook( 'healthspark_scheduled_scan' );
 	}
 
 	/**
-	 * Initialize plugin.
-	 *
-	 * @since 1.0.0
+	 * Initialize runtime & admin components.
 	 */
 	public function init() {
+		// Reversible filter-based XML-RPC protection when enabled via one-click fix.
+		if ( get_option( 'healthspark_disable_xmlrpc' ) ) {
+			add_filter( 'xmlrpc_enabled', '__return_false' );
+		}
+
 		if ( is_admin() ) {
 			new HealthSpark_Admin();
 			new HealthSpark_Ajax();
@@ -155,42 +148,45 @@ final class HealthSpark {
 	}
 
 	/**
-	 * Load text domain.
-	 *
-	 * Note: Since WordPress 4.6, plugins hosted on WordPress.org
-	 * are translated automatically. This method is kept as a
-	 * no-op for backward compatibility with older WP versions.
-	 *
-	 * @since 1.0.0
+	 * Load text domain (WordPress.org auto-loads translations since WP 4.6).
 	 */
 	public function load_textdomain() {
-		// Translations are handled automatically by WordPress.org since WP 4.6.
+		// Handled automatically by WordPress.org since WordPress 4.6.
 	}
 
 	/**
 	 * Run scheduled scan.
-	 *
-	 * @since 1.0.0
 	 */
 	public function run_scheduled_scan() {
 		$results  = $this->run_all_scans();
 		$settings = get_option( 'healthspark_settings', array() );
+		if ( ! is_array( $settings ) ) {
+			$settings = array();
+		}
 
 		$settings['scan_results'] = $results;
 		$settings['last_scan']    = current_time( 'mysql' );
+		$settings['last_scan_ts'] = time();
 
 		update_option( 'healthspark_settings', $settings );
+
+		/**
+		 * Fires after a scheduled HealthSpark scan finishes.
+		 *
+		 * @since 1.1.0
+		 * @param array $results Scan results keyed by module.
+		 */
+		do_action( 'healthspark_after_scheduled_scan', $results );
 	}
 
 	/**
 	 * Run all enabled scans.
 	 *
-	 * @since 1.0.0
 	 * @return array Scan results keyed by module.
 	 */
 	public function run_all_scans() {
 		$settings = get_option( 'healthspark_settings', array() );
-		$modules  = isset( $settings['modules_enabled'] ) ? $settings['modules_enabled'] : array();
+		$modules  = isset( $settings['modules_enabled'] ) && is_array( $settings['modules_enabled'] ) ? $settings['modules_enabled'] : array();
 		$results  = array();
 
 		$scanners = array(
@@ -208,14 +204,13 @@ final class HealthSpark {
 			}
 		}
 
-		return $results;
+		return apply_filters( 'healthspark_scan_results', $results );
 	}
 }
 
 /**
  * Returns the main instance of HealthSpark.
  *
- * @since 1.0.0
  * @return HealthSpark
  */
 function healthspark() {

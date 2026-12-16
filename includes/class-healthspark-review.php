@@ -1,152 +1,145 @@
 <?php
 /**
- * HealthSpark Review Reminder
+ * HealthSpark Review Reminder (WordPress.org Guideline #11 compliant)
+ *
+ * Shown strictly on HealthSpark's own dashboard after 7+ days and at least one scan,
+ * permanently dismissible with nonce + manage_options verification.
  *
  * @package HealthSpark
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
-    exit;
+	exit;
 }
 
 class HealthSpark_Review {
 
-    /**
-     * Constructor
-     */
-    public function __construct() {
-        add_action( 'admin_notices', array( $this, 'maybe_show_review_notice' ) );
-        add_action( 'admin_enqueue_scripts', array( $this, 'maybe_enqueue_review_script' ) );
-        add_action( 'wp_ajax_healthspark_dismiss_review', array( $this, 'dismiss_review' ) );
-        add_action( 'wp_ajax_healthspark_remind_later', array( $this, 'remind_later' ) );
-    }
+	/**
+	 * Constructor.
+	 */
+	public function __construct() {
+		add_action( 'admin_notices', array( $this, 'maybe_show_review_notice' ) );
+		add_action( 'admin_enqueue_scripts', array( $this, 'maybe_enqueue_review_script' ) );
+		add_action( 'wp_ajax_healthspark_dismiss_review', array( $this, 'dismiss_review' ) );
+		add_action( 'wp_ajax_healthspark_remind_later', array( $this, 'remind_later' ) );
+	}
 
-    /**
-     * Show review notice after 7 days and at least 1 scan
-     */
+	/**
+	 * Shared gate check for review notice rendering and script enqueue.
+	 *
+	 * @return bool
+	 */
+	private function should_display_notice() {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			return false;
+		}
+		$screen = get_current_screen();
+		if ( ! $screen || 'toplevel_page_healthspark' !== $screen->id ) {
+			return false;
+		}
+		if ( get_option( 'healthspark_review_dismissed' ) || get_user_meta( get_current_user_id(), 'healthspark_review_dismissed', true ) ) {
+			return false;
+		}
+		$remind_at = (int) get_option( 'healthspark_review_remind_at', 0 );
+		if ( $remind_at > 0 && time() < $remind_at ) {
+			return false;
+		}
+		$installed_at = (int) get_option( 'healthspark_installed_at', 0 );
+		if ( ! $installed_at || ( time() - $installed_at ) < ( 7 * DAY_IN_SECONDS ) ) {
+			return false;
+		}
+		$settings = get_option( 'healthspark_settings', array() );
+		return ! empty( $settings['scan_results'] );
+	}
 
-    /**
-     * Conditionally enqueue review notice JS — only on screens where the notice can render
-     * and only when the same gating conditions used by maybe_show_review_notice() pass.
-     */
-    public function maybe_enqueue_review_script() {
-        $screen = get_current_screen();
-        if ( ! $screen || ! in_array( $screen->id, array( 'dashboard', 'toplevel_page_healthspark' ), true ) ) {
-            return;
-        }
-        if ( get_option( 'healthspark_review_dismissed' ) ) {
-            return;
-        }
-        $remind_at = get_option( 'healthspark_review_remind_at' );
-        if ( $remind_at && current_time( 'timestamp' ) < (int) $remind_at ) {
-            return;
-        }
-        $installed_at = get_option( 'healthspark_installed_at' );
-        if ( ! $installed_at || ( current_time( 'timestamp' ) - (int) $installed_at ) < ( 7 * DAY_IN_SECONDS ) ) {
-            return;
-        }
-        $settings = get_option( 'healthspark_settings', array() );
-        if ( empty( $settings['scan_results'] ) ) {
-            return;
-        }
-        wp_enqueue_script( 'healthspark-review', HEALTHSPARK_PLUGIN_URL . 'admin/js/healthspark-review.js', array( 'jquery' ), HEALTHSPARK_VERSION, true );
-    }
+	/**
+	 * Enqueue review dismissal script strictly when the notice renders.
+	 */
+	public function maybe_enqueue_review_script() {
+		if ( ! $this->should_display_notice() ) {
+			return;
+		}
+		wp_enqueue_script( 'healthspark-review', HEALTHSPARK_PLUGIN_URL . 'admin/js/healthspark-review.js', array( 'jquery' ), HEALTHSPARK_VERSION, true );
+	}
 
-    public function maybe_show_review_notice() {
-        // Only show on HealthSpark pages or dashboard
-        $screen = get_current_screen();
-        if ( ! $screen || ! in_array( $screen->id, array( 'dashboard', 'toplevel_page_healthspark' ), true ) ) {
-            return;
-        }
+	/**
+	 * Conditionally render review notice.
+	 */
+	public function maybe_show_review_notice() {
+		if ( ! $this->should_display_notice() ) {
+			return;
+		}
+		$this->render_review_notice();
+	}
 
-        // Check if dismissed
-        if ( get_option( 'healthspark_review_dismissed' ) ) {
-            return;
-        }
+	/**
+	 * Render review notice markup.
+	 */
+	private function render_review_notice() {
+		$score    = 0;
+		$settings = get_option( 'healthspark_settings', array() );
+		if ( ! empty( $settings['scan_results'] ) ) {
+			$score = HealthSpark_Helpers::calculate_overall_score( $settings['scan_results'] );
+		}
+		$nonce = wp_create_nonce( 'healthspark_review_nonce' );
+		?>
+		<div class="notice notice-info is-dismissible healthspark-review-notice" style="border-left-color: #6366f1; padding: 16px 20px;">
+			<div style="display: flex; align-items: flex-start; gap: 16px;">
+				<div style="font-size: 28px; line-height: 1;" aria-hidden="true">&#9889;</div>
+				<div style="flex: 1;">
+					<p style="font-size: 14px; font-weight: 600; margin: 0 0 6px;">
+						<?php
+						if ( $score >= 80 ) {
+							esc_html_e( 'Your site scored great! HealthSpark helped you get there.', 'healthspark' );
+						} elseif ( $score >= 50 ) {
+							esc_html_e( 'HealthSpark found important issues to fix. Is it helping you?', 'healthspark' );
+						} else {
+							esc_html_e( 'HealthSpark is working to protect your site!', 'healthspark' );
+						}
+						?>
+					</p>
+					<p style="margin: 0 0 12px; color: #64748b; font-size: 13px;">
+						<?php esc_html_e( 'If HealthSpark is useful for you, a quick review on WordPress.org helps other site owners discover the plugin too.', 'healthspark' ); ?>
+					</p>
+					<div style="display: flex; gap: 8px; flex-wrap: wrap;">
+						<a href="<?php echo esc_url( 'https://wordpress.org/support/plugin/healthspark/reviews/?rate=5#new-post' ); ?>" target="_blank" rel="noopener noreferrer" class="button button-primary" style="background: #6366f1; border-color: #6366f1;">
+							<?php esc_html_e( 'Leave a Review', 'healthspark' ); ?>
+						</a>
+						<button type="button" class="button healthspark-remind-later" data-nonce="<?php echo esc_attr( $nonce ); ?>">
+							<?php esc_html_e( 'Maybe Later', 'healthspark' ); ?>
+						</button>
+						<button type="button" class="button healthspark-dismiss-review" data-nonce="<?php echo esc_attr( $nonce ); ?>" style="color: #64748b;">
+							<?php esc_html_e( "Don't Show Again", 'healthspark' ); ?>
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+		<?php
+	}
 
-        // Check remind later
-        $remind_at = get_option( 'healthspark_review_remind_at' );
-        if ( $remind_at && current_time( 'timestamp' ) < (int) $remind_at ) {
-            return;
-        }
+	/**
+	 * AJAX: Dismiss review permanently (requires nonce + manage_options).
+	 */
+	public function dismiss_review() {
+		check_ajax_referer( 'healthspark_review_nonce', 'nonce' );
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_send_json_error( __( 'Unauthorized', 'healthspark' ), 403 );
+		}
+		update_option( 'healthspark_review_dismissed', true, false );
+		update_user_meta( get_current_user_id(), 'healthspark_review_dismissed', 1 );
+		wp_send_json_success();
+	}
 
-        // Check if installed at least 7 days ago
-        $installed_at = get_option( 'healthspark_installed_at' );
-        if ( ! $installed_at || ( current_time( 'timestamp' ) - (int) $installed_at ) < ( 7 * DAY_IN_SECONDS ) ) {
-            return;
-        }
-
-        // Check if at least one scan was performed
-        $settings = get_option( 'healthspark_settings', array() );
-        if ( empty( $settings['scan_results'] ) ) {
-            return;
-        }
-
-        $this->render_review_notice();
-    }
-
-    /**
-     * Render review notice
-     */
-    private function render_review_notice() {
-        $score = 0;
-        $settings = get_option( 'healthspark_settings', array() );
-        if ( ! empty( $settings['scan_results'] ) ) {
-            $score = HealthSpark_Helpers::calculate_overall_score( $settings['scan_results'] );
-        }
-
-        ?>
-        <div class="notice notice-info is-dismissible healthspark-review-notice" style="border-left-color: #6366f1; padding: 16px 20px;">
-            <div style="display: flex; align-items: flex-start; gap: 16px;">
-                <div style="font-size: 36px; line-height: 1;">⚡</div>
-                <div style="flex: 1;">
-                    <p style="font-size: 14px; font-weight: 600; margin: 0 0 6px;">
-                        <?php
-                        if ( $score >= 80 ) {
-                            esc_html_e( 'Your site scored great! HealthSpark helped you get there.', 'healthspark' );
-                        } elseif ( $score >= 50 ) {
-                            esc_html_e( 'HealthSpark found important issues to fix. Is it helping you?', 'healthspark' );
-                        } else {
-                            esc_html_e( 'HealthSpark is working to protect your site!', 'healthspark' );
-                        }
-                        ?>
-                    </p>
-                    <p style="margin: 0 0 12px; color: #64748b; font-size: 13px;">
-                        <?php esc_html_e( 'If HealthSpark is useful for you, a quick review on WordPress.org would mean the world to us. It helps other site owners discover the plugin too!', 'healthspark' ); ?>
-                    </p>
-                    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                        <a href="https://wordpress.org/support/plugin/healthspark/reviews/#new-post" target="_blank" class="button button-primary" style="background: #6366f1; border-color: #6366f1;">
-                            ⭐ <?php esc_html_e( 'Leave a Review', 'healthspark' ); ?>
-                        </a>
-                        <button class="button healthspark-remind-later" data-nonce="<?php echo esc_attr( wp_create_nonce( 'healthspark_review_nonce' ) ); ?>">
-                            <?php esc_html_e( 'Maybe Later', 'healthspark' ); ?>
-                        </button>
-                        <button class="button healthspark-dismiss-review" data-nonce="<?php echo esc_attr( wp_create_nonce( 'healthspark_review_nonce' ) ); ?>" style="color: #94a3b8;">
-                            <?php esc_html_e( 'Don\'t Show Again', 'healthspark' ); ?>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <?php // JS handled by wp_enqueue_script in class-healthspark-admin.php ?>
-        <?php
-    }
-
-    /**
-     * Dismiss review permanently
-     */
-    public function dismiss_review() {
-        check_ajax_referer( 'healthspark_review_nonce', 'nonce' );
-        update_option( 'healthspark_review_dismissed', true );
-        wp_send_json_success();
-    }
-
-    /**
-     * Remind later (14 days)
-     */
-    public function remind_later() {
-        check_ajax_referer( 'healthspark_review_nonce', 'nonce' );
-        update_option( 'healthspark_review_remind_at', current_time( 'timestamp' ) + ( 14 * DAY_IN_SECONDS ) );
-        wp_send_json_success();
-    }
+	/**
+	 * AJAX: Remind later in 14 days (requires nonce + manage_options).
+	 */
+	public function remind_later() {
+		check_ajax_referer( 'healthspark_review_nonce', 'nonce' );
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_send_json_error( __( 'Unauthorized', 'healthspark' ), 403 );
+		}
+		update_option( 'healthspark_review_remind_at', time() + ( 14 * DAY_IN_SECONDS ), false );
+		wp_send_json_success();
+	}
 }

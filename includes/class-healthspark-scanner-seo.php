@@ -35,6 +35,7 @@ class HealthSpark_Scanner_SEO {
 		'smartcrawl-wpmu-dev/wpmu-dev-seo.php',
 		'wp-seopress/seopress.php',
 		'seopress/seopress.php',
+		'clarity-seo/clarity-seo.php',
 	);
 
 	/**
@@ -67,6 +68,8 @@ class HealthSpark_Scanner_SEO {
 	private $seo_meta_keys = array(
 		'_yoast_wpseo_title',
 		'_yoast_wpseo_metadesc',
+		'_clarity_seo_meta_title',
+		'_clarity_seo_meta_description',
 		'rank_math_title',
 		'rank_math_description',
 		'_aioseo_title',
@@ -271,6 +274,7 @@ class HealthSpark_Scanner_SEO {
 		$missing = 0;
 
 		$desc_keys = array(
+			'_clarity_seo_meta_description',
 			'_yoast_wpseo_metadesc',
 			'rank_math_description',
 			'_aioseo_description',

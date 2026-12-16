@@ -195,7 +195,7 @@ class HealthSpark_Scanner_Security {
      * Check XML-RPC
      */
     private function check_xmlrpc( &$issues, &$passed ) {
-        if ( ! has_filter( 'xmlrpc_enabled', '__return_false' ) ) {
+        if ( ! get_option( 'healthspark_disable_xmlrpc' ) && ! has_filter( 'xmlrpc_enabled', '__return_false' ) ) {
             $issues[] = array(
                 'id'          => 'xmlrpc',
                 'title'       => __( 'XML-RPC Is Enabled', 'healthspark' ),

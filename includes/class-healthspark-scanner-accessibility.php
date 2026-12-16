@@ -95,8 +95,8 @@ class HealthSpark_Scanner_Accessibility {
 					$total_images
 				),
 				'severity'    => $severity,
-				'fix_label'   => esc_html__( 'Improve with A11y Enhancer', 'healthspark' ),
-				'fix_url'     => 'https://pluginjoy.com/a11y-enhancer',
+				'fix_label'   => esc_html__( 'Improve with SiteFix', 'healthspark' ),
+				'fix_url'     => 'https://pluginjoy.com/plugins/sitefix/',
 				'module'      => 'accessibility',
 			);
 		} else {
@@ -123,7 +123,7 @@ class HealthSpark_Scanner_Accessibility {
 
 		foreach ( $active_plugins as $plugin_file ) {
 			$slug = strtolower( dirname( $plugin_file ) );
-			if ( false !== strpos( $slug, 'a11y' ) || false !== strpos( $slug, 'accessibility' ) || false !== strpos( $slug, 'accessibe' ) || false !== strpos( $slug, 'userway' ) ) {
+			if ( false !== strpos( $slug, 'a11y' ) || false !== strpos( $slug, 'sitefix' ) || false !== strpos( $slug, 'accessibility' ) || false !== strpos( $slug, 'accessibe' ) || false !== strpos( $slug, 'userway' ) ) {
 				$has_a11y_plugin = true;
 				break;
 			}
@@ -140,12 +140,12 @@ class HealthSpark_Scanner_Accessibility {
 				'title'       => esc_html__( 'Theme Not Accessibility-Ready', 'healthspark' ),
 				'description' => sprintf(
 					/* translators: %s: theme name. */
-					esc_html__( 'Your theme "%s" is not tagged as accessibility-ready. Add the A11y Enhancer plugin to instantly improve accessibility for your visitors.', 'healthspark' ),
+					esc_html__( 'Your theme "%s" is not tagged as accessibility-ready. Add the SiteFix plugin to apply reversible WCAG 2.2 AA fixes automatically.', 'healthspark' ),
 					esc_html( $theme->get( 'Name' ) )
 				),
 				'severity'    => 'warning',
-				'fix_label'   => esc_html__( 'Get A11y Enhancer by Pluginjoy', 'healthspark' ),
-				'fix_url'     => 'https://pluginjoy.com/a11y-enhancer',
+				'fix_label'   => esc_html__( 'Get SiteFix by PluginJoy', 'healthspark' ),
+				'fix_url'     => 'https://pluginjoy.com/plugins/sitefix/',
 				'module'      => 'accessibility',
 			);
 		}
@@ -189,10 +189,10 @@ class HealthSpark_Scanner_Accessibility {
 			$issues[] = array(
 				'id'          => 'skip_links',
 				'title'       => esc_html__( 'No Skip Navigation Links', 'healthspark' ),
-				'description' => esc_html__( 'Skip links help keyboard users navigate past repetitive content. The A11y Enhancer plugin can add this automatically.', 'healthspark' ),
+				'description' => esc_html__( 'Skip links help keyboard users navigate past repetitive content. The SiteFix plugin adds skip navigation links automatically.', 'healthspark' ),
 				'severity'    => 'warning',
-				'fix_label'   => esc_html__( 'Fix with A11y Enhancer', 'healthspark' ),
-				'fix_url'     => 'https://pluginjoy.com/a11y-enhancer',
+				'fix_label'   => esc_html__( 'Fix with SiteFix', 'healthspark' ),
+				'fix_url'     => 'https://pluginjoy.com/plugins/sitefix/',
 				'module'      => 'accessibility',
 			);
 		}
@@ -283,8 +283,8 @@ class HealthSpark_Scanner_Accessibility {
 				'title'       => esc_html__( 'Forms Missing Labels', 'healthspark' ),
 				'description' => esc_html__( 'Some form inputs may be missing associated label elements. Labels are essential for screen readers.', 'healthspark' ),
 				'severity'    => 'warning',
-				'fix_label'   => esc_html__( 'Fix with A11y Enhancer', 'healthspark' ),
-				'fix_url'     => 'https://pluginjoy.com/a11y-enhancer',
+				'fix_label'   => esc_html__( 'Fix with SiteFix', 'healthspark' ),
+				'fix_url'     => 'https://pluginjoy.com/plugins/sitefix/',
 				'module'      => 'accessibility',
 			);
 		}
@@ -335,8 +335,8 @@ class HealthSpark_Scanner_Accessibility {
 					'title'       => esc_html__( 'Zoom Disabled in Viewport', 'healthspark' ),
 					'description' => esc_html__( 'maximum-scale=1 prevents users from zooming. Remove this restriction for better accessibility.', 'healthspark' ),
 					'severity'    => 'critical',
-					'fix_label'   => esc_html__( 'Fix with A11y Enhancer', 'healthspark' ),
-					'fix_url'     => 'https://pluginjoy.com/a11y-enhancer',
+					'fix_label'   => esc_html__( 'Fix with SiteFix', 'healthspark' ),
+					'fix_url'     => 'https://pluginjoy.com/plugins/sitefix/',
 					'module'      => 'accessibility',
 				);
 				return;

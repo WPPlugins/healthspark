@@ -99,23 +99,29 @@ class HealthSpark_Helpers {
     }
 
     /**
-     * Format timestamp
+     * Format timestamp safely without deprecated current_time('timestamp').
      */
     public static function format_scan_time( $timestamp ) {
         if ( empty( $timestamp ) ) {
             return __( 'Never', 'healthspark' );
         }
+        $settings = get_option( 'healthspark_settings', array() );
+        $scan_ts  = ! empty( $settings['last_scan_ts'] ) ? (int) $settings['last_scan_ts'] : (int) mysql2date( 'U', (string) $timestamp );
+        if ( $scan_ts <= 0 ) {
+            return __( 'Recently', 'healthspark' );
+        }
         return sprintf(
             /* translators: %s: human-readable time difference */
             __( '%s ago', 'healthspark' ),
-            human_time_diff( strtotime( $timestamp ), current_time( 'timestamp' ) )
+            human_time_diff( $scan_ts, time() )
         );
     }
 
     /**
-     * Get published posts count (limited for free version)
+     * Get published posts IDs (filterable so HealthSpark Pro can scan unlimited pages).
      */
     public static function get_scannable_posts( $limit = 5 ) {
+        $limit = (int) apply_filters( 'healthspark_scan_page_limit', $limit );
         return get_posts( array(
             'post_type'      => array( 'post', 'page' ),
             'post_status'    => 'publish',
@@ -127,10 +133,12 @@ class HealthSpark_Helpers {
     }
 
     /**
-     * Check if pro version
+     * Check if HealthSpark Pro is active.
      */
     public static function is_pro() {
-        return defined( 'HEALTHSPARK_PRO_VERSION' );
+        return defined( 'HEALTHSPARK_PRO_VERSION' )
+            || defined( 'HSP_VERSION' )
+            || defined( 'HS_PRO_VERSION' );
     }
 
     /**

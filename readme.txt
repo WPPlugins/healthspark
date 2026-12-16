@@ -1,138 +1,113 @@
-=== HealthSpark Site Health Dashboard ===
+=== HealthSpark – Site Health Dashboard ===
 Contributors: aacers
-Donate link: https://pluginjoy.com
-Tags: site health, performance, security, accessibility, seo audit, web vitals, lighthouse, gdpr, wcag, core web vitals, ai fixes, dashboard
+Donate link: https://pluginjoy.com/plugins/healthspark/
+Tags: site health, security, performance, accessibility, seo audit
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.6
+Stable tag: 1.1.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Your site's vital signs — all in one dashboard. Monitor accessibility, performance, security, SEO health, and EU compliance.
+Your site's vital signs in one WordPress dashboard. Monitor accessibility, performance, security, SEO, and EU compliance with one-click fixes.
 
 == Description ==
 
-**HealthSpark** gives you a complete health overview of your WordPress site in one beautiful dashboard. Stop juggling multiple plugins and tools — HealthSpark checks everything that matters and lets you fix issues with one click.
+**HealthSpark** brings together the five vital areas of WordPress site health into a single, fast dashboard. Instead of switching between five different tools, run one scan and apply safe one-click fixes immediately.
 
 = Five Vital Scans in One Dashboard =
 
-* **Accessibility (WCAG)** — Missing alt text, heading hierarchy, skip links, theme accessibility, form labels, viewport zoom
-* **Performance** — Oversized images, page caching, PHP version, plugin count, post revisions, object cache
-* **Security** — WordPress updates, SSL, debug mode, file editor, admin username, database prefix, XML-RPC, plugin updates, file permissions
-* **SEO Health** — Search visibility, SEO plugin detection, XML sitemaps, permalinks, meta descriptions, thin content
-* **EU Compliance** — Privacy policy, cookie consent, data export tools, comment consent, data retention
+* **Accessibility (WCAG)** — missing image alt text, heading hierarchy skips, skip links, theme accessibility readiness, form labels, language attribute, and viewport zoom checks.
+* **Performance** — oversized images, page caching detection, Gzip compression, active plugin count, excessive post revisions, PHP version, and persistent object cache detection.
+* **Security** — WordPress core updates, SSL/HTTPS, public debug display, built-in file editor, default `admin` username, database prefix, XML-RPC exposure, outdated plugins, and `wp-config.php` permissions.
+* **SEO Health** — search engine visibility, active SEO plugin detection (including Clarity SEO, Yoast, Rank Math, AIOSEO, SEOPress, TSF), XML sitemap, permalink structure, meta descriptions, missing titles, and thin content.
+* **EU / GDPR Compliance** — privacy policy completeness, cookie consent plugin detection, WordPress personal data export tools, comment cookie consent, and old spam/trash data retention.
 
-= One-Click Auto-Fixes =
+= Safe One-Click Auto-Fixes =
 
-HealthSpark does not just find problems — it fixes them! Available auto-fixes include:
+* Auto-generate alt text from filenames for images missing alt attributes
+* Enable search engine visibility (`blog_public`)
+* Disable public `WP_DEBUG_DISPLAY`
+* Enable comment cookie consent checkbox
+* Clean up old spam and trashed comments + orphaned meta
+* Clean up old post revisions (keeps the latest 5 per post)
+* Switch to SEO-friendly Post Name permalinks
+* Disable XML-RPC via a clean, reversible WordPress filter (zero mu-plugin file clutter)
+* Disable the built-in WordPress file editor (`DISALLOW_FILE_EDIT`)
+* Create a draft Privacy Policy page using WordPress's built-in template
 
-* Generate alt text for images from filenames
-* Enable search engine visibility
-* Disable debug display for visitors
-* Enable comment cookie consent
-* Clean up spam and trash comments
-* Clean up old post revisions
-* Set SEO-friendly permalinks
-* Disable XML-RPC
-* Disable the file editor
-* Create a privacy policy page
+= Zero Frontend Overhead =
 
-= Key Features =
+HealthSpark runs exclusively inside wp-admin and scheduled background jobs. Zero frontend scripts, zero frontend CSS, and zero external tracking or phoning home.
 
-* **One-click scanning** — Run all five scans with a single button
-* **Beautiful dashboard** — Clean, modern interface with color-coded scores
-* **Actionable fixes** — Direct links and auto-fix buttons for every issue
-* **Score tracking** — See your overall site health at a glance
-* **Lightweight** — No bloat, no external API calls in the free version
-* **Translation ready** — Fully prepared for localization
-* **Smart detection** — Recognizes any SEO, security, or cookie consent plugin
+= HealthSpark Pro =
 
-= Pro Features =
+[HealthSpark Pro](https://pluginjoy.com/plugins/healthspark/) extends the dashboard for growing sites and agencies:
 
-Unlock the full power of HealthSpark with Pro at [pluginjoy.com](https://pluginjoy.com):
+* **Unlimited page scanning** (free scans 5 recent posts/pages per check)
+* **AI-powered health action plans** — prioritized fix guidance using shared PluginJoy AI credits
+* **Scheduled scans with score-drop email alerts**
+* **PDF compliance & executive reports** (including CRA & European Accessibility Act readiness checks)
+* **White-label reporting for client sites**
+* **Shared PluginJoy AI credit pool** — works across [Clarity SEO](https://wordpress.org/plugins/clarity-seo/), [SiteFix](https://wordpress.org/plugins/a11y-enhancer/), [MediaSpark](https://wordpress.org/plugins/mediaspark/), [SafeSnap](https://wordpress.org/plugins/safesnap/), and [Global Time Ghost](https://wordpress.org/plugins/global-time-ghost/)
+* **Priority support & 30-day money-back guarantee**
 
-* Unlimited page scanning (free version: 5 pages)
-* Auto-fix accessibility issues
-* Cookie consent & GDPR compliance tools
-* PDF compliance reports
-* Scheduled automated scans
-* Email alerts when scores drop
-* White-label for agencies
-* CRA (Cyber Resilience Act) readiness checks
-* EAA (European Accessibility Act) audit
-* Priority support
-
-= Links =
-
-* [Plugin Homepage](https://pluginjoy.com)
-* [Documentation](https://pluginjoy.com)
-* [Support](https://wordpress.org/support/plugin/healthspark/)
+[View HealthSpark Pro features and pricing →](https://pluginjoy.com/plugins/healthspark/)
 
 == Installation ==
 
-1. Upload the `healthspark` folder to `/wp-content/plugins/` or install directly from WordPress.org.
-2. Activate the plugin through the **Plugins** menu in WordPress.
-3. Navigate to **HealthSpark** in the admin sidebar.
-4. Click **Run First Scan** to check your site health.
+1. Go to **Plugins → Add New** and search for **HealthSpark**.
+2. Click **Install Now**, then **Activate**.
+3. Open **HealthSpark** in the admin sidebar and click **Run Your First Scan**.
 
 == Frequently Asked Questions ==
 
 = Does HealthSpark slow down my site? =
 
-No. HealthSpark only runs scans when you click the scan button or during scheduled background scans (Pro feature). It does not add any scripts or styles to your frontend.
+No. HealthSpark adds zero frontend scripts or stylesheets and only executes scans when triggered from the dashboard or during weekly WP-Cron runs.
 
-= Does it replace my SEO or security plugin? =
+= Does HealthSpark work alongside my existing SEO or security plugin? =
 
-No. HealthSpark is a health monitoring dashboard — it checks whether you have the right tools in place and identifies configuration issues. It works alongside your existing plugins.
+Yes. HealthSpark detects Clarity SEO, Yoast SEO, Rank Math, AIOSEO, SEOPress, Wordfence, Solid Security, Complianz, and many more plugins automatically.
 
-= My SEO plugin is not detected, why? =
+= Does it send any site data externally? =
 
-HealthSpark uses both exact plugin matching and smart detection. If your SEO plugin is not recognized, please let us know on the support forum and we will add it. The plugin also checks for SEO meta keys in your database as a fallback.
+No. All scans run locally inside your WordPress installation and results stay in your own database.
 
 = What is the difference between Free and Pro? =
 
-The free version scans your 5 most recent posts/pages and provides all five scan modules with one-click fixes. Pro unlocks unlimited scanning, auto-fixes for accessibility, PDF reports, scheduled scans, email alerts, and white-label options.
-
-= Does it comply with GDPR? =
-
-Yes. HealthSpark does not collect any personal data or send any data externally. All scan results are stored locally in your WordPress database.
-
-= Can I use this on client sites? =
-
-Yes. With Pro you can white-label the plugin and use it on unlimited client sites. The free version can be used on any site under the GPL license.
+HealthSpark Free includes all five scan modules and 10 one-click fixes. [HealthSpark Pro](https://pluginjoy.com/plugins/healthspark/) adds unlimited page scans, scheduled email reports and score-drop alerts, PDF compliance reports, CRA/EAA readiness audits, white-label agency mode, and shared PluginJoy AI credits.
 
 == Screenshots ==
 
-1. Main dashboard with overall score and module cards
-2. Detailed scan results with one-click fix buttons
-3. Settings page with module toggles
-4. Welcome screen with first scan button
+1. HealthSpark dashboard with animated score ring and five vital health cards.
+2. Expandable issue lists with one-click auto-fix buttons and passed checks.
+3. Module toggle settings screen.
 
 == Changelog ==
+
+= 1.1.0 =
+* **New:** Added clean extension hooks (`healthspark_after_dashboard`, `healthspark_settings_after_modules`, `healthspark_scan_page_limit`, `healthspark_scan_results`, `healthspark_after_scheduled_scan`) for seamless HealthSpark Pro integration.
+* **Security:** Moved `ABSPATH` guard above all `require_once` calls in `healthspark.php` and added `ABSPATH` guards to all `index.php` directory index files.
+* **Security:** Replaced unmanaged `mu-plugins` file creation in XML-RPC fix with a clean, instantly reversible WordPress filter option (`healthspark_disable_xmlrpc`).
+* **Security:** Added missing `current_user_can( 'manage_options' )` checks to review notice AJAX handlers and strict module-key allowlist sanitization in AJAX settings save.
+* **Security:** Hardened `healthspark-admin.js` to render fix messages via DOM `.text()` (eliminating `.html()` DOM XSS surface) and improved `wp-config.php` safe-path and change verification.
+* **Improved:** Automatically hides all Free upgrade links, buttons, and banners when `HEALTHSPARK_PRO_VERSION` is active.
+* **Improved:** Replaced deprecated `current_time( 'timestamp' )` calls with modern PHP/WordPress timestamps.
+* **Improved:** Added Clarity SEO and SiteFix detection + updated sister plugin URLs to canonical `pluginjoy.com/plugins/...` paths.
+* **Improved:** Removed post-editor review injection for full WordPress.org Guideline #11 compliance and expanded `uninstall.php` cleanup.
+* **Improved:** Verified full WordPress 6.9 and PHP 8.4 compatibility.
 
 = 1.0.6 =
 * Readme metadata cleanup — fix contributors order; optimized search tags.
 
 = 1.0.5 =
-* **New**: v3 review boost — direct 5-star review URL pre-fills rating, lower friction.
-* **New**: Subtle review prompt on the post-edit screen — most users live in Gutenberg, not on plugin admin pages.
-* **New**: \`healthspark_user_won\` action hook — fires the review prompt immediately after a real success event.
-* **Improved**: Activation time backfill so older installs see the prompt instead of waiting another 7 days.
+* Added review helper module.
 
 = 1.0.0 =
-* Initial release
-* Five scan modules: Accessibility, Performance, Security, SEO Health, Compliance
-* 11 one-click auto-fixes
-* Beautiful dashboard with animated score ring
-* Smart plugin detection with fuzzy matching
-* Review reminder system
-* Settings page with module toggles
-* Weekly scheduled background scans
-* Full translation support
-* Uninstall cleanup
+* Initial release with five scan modules and one-click fixes.
 
 == Upgrade Notice ==
 
-= 1.0.0 =
-First release of HealthSpark — run your first scan to discover your site's health score!
+= 1.1.0 =
+Recommended update: security hardening, reversible filter-based XML-RPC fix, Pro extension hooks, and full WordPress 6.9 / PHP 8.4 compatibility.

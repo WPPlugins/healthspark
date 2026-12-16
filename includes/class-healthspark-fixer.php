@@ -79,7 +79,7 @@ class HealthSpark_Fixer {
             ),
             'xmlrpc' => array(
                 'label'       => __( 'Disable XML-RPC', 'healthspark' ),
-                'description' => __( 'Adds a filter to disable XML-RPC. This is applied via a must-use plugin.', 'healthspark' ),
+                'description' => __( 'Disables XML-RPC safely via WordPress filter (reversible anytime by deactivating HealthSpark).', 'healthspark' ),
                 'type'        => 'auto',
             ),
             'file_editor' => array(
@@ -191,10 +191,26 @@ class HealthSpark_Fixer {
     }
 
     /**
+     * Resolve wp-config.php path safely (supports WordPress's one-directory-up standard).
+     *
+     * @return string
+     */
+    private function locate_wp_config() {
+        if ( file_exists( ABSPATH . 'wp-config.php' ) ) {
+            return ABSPATH . 'wp-config.php';
+        }
+        $parent_config = dirname( ABSPATH ) . '/wp-config.php';
+        if ( file_exists( $parent_config ) && ! file_exists( dirname( ABSPATH ) . '/wp-settings.php' ) ) {
+            return $parent_config;
+        }
+        return ABSPATH . 'wp-config.php';
+    }
+
+    /**
      * Fix: Disable WP_DEBUG_DISPLAY in wp-config.php
      */
     private function fix_debug_mode() {
-        $config_path = ABSPATH . 'wp-config.php';
+        $config_path = $this->locate_wp_config();
 
         // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_is_writable
         if ( ! file_exists( $config_path ) || ! is_writable( $config_path ) ) {
@@ -205,27 +221,43 @@ class HealthSpark_Fixer {
         }
 
         // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- Reading wp-config.
-        $config = file_get_contents( $config_path );
+        $original = file_get_contents( $config_path );
+        if ( false === $original ) {
+            return array(
+                'success' => false,
+                'message' => __( 'Could not read wp-config.php.', 'healthspark' ),
+            );
+        }
 
-        // Check if WP_DEBUG_DISPLAY is already defined
+        $config = $original;
         if ( strpos( $config, 'WP_DEBUG_DISPLAY' ) !== false ) {
-            // Replace existing
-            $config = preg_replace(
+            $config = (string) preg_replace(
                 "/define\s*\(\s*['\"]WP_DEBUG_DISPLAY['\"]\s*,\s*true\s*\)/i",
                 "define( 'WP_DEBUG_DISPLAY', false )",
                 $config
             );
         } else {
-            // Add after WP_DEBUG line
-            $config = preg_replace(
+            $config = (string) preg_replace(
                 "/(define\s*\(\s*['\"]WP_DEBUG['\"]\s*,.*?\);)/i",
                 "$1\ndefine( 'WP_DEBUG_DISPLAY', false );",
                 $config
             );
         }
 
+        if ( '' === $config || $config === $original ) {
+            return array(
+                'success' => false,
+                'message' => __( 'Could not safely locate WP_DEBUG in wp-config.php. Please set define( \'WP_DEBUG_DISPLAY\', false ); manually.', 'healthspark' ),
+            );
+        }
+
         // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_file_put_contents
-        file_put_contents( $config_path, $config );
+        if ( false === file_put_contents( $config_path, $config ) ) {
+            return array(
+                'success' => false,
+                'message' => __( 'Failed to write wp-config.php. Please update it manually.', 'healthspark' ),
+            );
+        }
 
         return array(
             'success' => true,
@@ -350,34 +382,15 @@ class HealthSpark_Fixer {
     }
 
     /**
-     * Fix: Disable XML-RPC via must-use plugin
+     * Fix: Disable XML-RPC via reversible WordPress filter option (no unmanaged filesystem writes).
      */
     private function fix_xmlrpc() {
-        $mu_dir = WPMU_PLUGIN_DIR;
-
-        if ( ! file_exists( $mu_dir ) ) {
-            if ( ! wp_mkdir_p( $mu_dir ) ) {
-                return array(
-                    'success' => false,
-                    'message' => __( 'Could not create mu-plugins directory. Please add this to your theme\'s functions.php: add_filter( \'xmlrpc_enabled\', \'__return_false\' );', 'healthspark' ),
-                );
-            }
-        }
-
-        $mu_file = $mu_dir . '/healthspark-disable-xmlrpc.php';
-        $content = "<?php\n/**\n * Disable XML-RPC (added by HealthSpark)\n */\nadd_filter( 'xmlrpc_enabled', '__return_false' );\n";
-
-        // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_file_put_contents
-        if ( file_put_contents( $mu_file, $content ) === false ) {
-            return array(
-                'success' => false,
-                'message' => __( 'Could not write mu-plugin file. Please add this to your theme\'s functions.php: add_filter( \'xmlrpc_enabled\', \'__return_false\' );', 'healthspark' ),
-            );
-        }
+        update_option( 'healthspark_disable_xmlrpc', 1, false );
+        add_filter( 'xmlrpc_enabled', '__return_false' );
 
         return array(
             'success' => true,
-            'message' => __( 'XML-RPC has been disabled via a must-use plugin. This protects against brute-force and DDoS attacks.', 'healthspark' ),
+            'message' => __( 'XML-RPC has been disabled via WordPress filter. This protects against brute-force and amplification attacks.', 'healthspark' ),
         );
     }
 
@@ -385,7 +398,7 @@ class HealthSpark_Fixer {
      * Fix: Disable file editor in wp-config.php
      */
     private function fix_file_editor() {
-        $config_path = ABSPATH . 'wp-config.php';
+        $config_path = $this->locate_wp_config();
 
         // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_is_writable
         if ( ! file_exists( $config_path ) || ! is_writable( $config_path ) ) {
@@ -480,13 +493,10 @@ class HealthSpark_Fixer {
         update_option( 'wp_page_for_privacy_policy', $page_id );
 
         return array(
-            'success'  => true,
-            'message'  => sprintf(
-                /* translators: %s: link to edit the privacy policy page. */
-                __( 'Privacy policy page created as a draft. Please review and publish it: %s', 'healthspark' ),
-                '<a href="' . get_edit_post_link( $page_id, 'raw' ) . '" target="_blank">' . __( 'Edit page', 'healthspark' ) . '</a>'
-            ),
-            'edit_url' => get_edit_post_link( $page_id, 'raw' ),
+            'success'    => true,
+            'message'    => __( 'Privacy policy page created as a draft. Please review and publish it:', 'healthspark' ),
+            'edit_url'   => esc_url_raw( (string) get_edit_post_link( $page_id, 'raw' ) ),
+            'edit_label' => __( 'Edit page', 'healthspark' ),
         );
     }
 }
