@@ -102,8 +102,11 @@ class HealthSpark_Review {
 						<?php esc_html_e( 'If HealthSpark is useful for you, a quick review on WordPress.org helps other site owners discover the plugin too.', 'healthspark' ); ?>
 					</p>
 					<div style="display: flex; gap: 8px; flex-wrap: wrap;">
-						<a href="<?php echo esc_url( 'https://wordpress.org/support/plugin/healthspark/reviews/?rate=5#new-post' ); ?>" target="_blank" rel="noopener noreferrer" class="button button-primary" style="background: #6366f1; border-color: #6366f1;">
+						<a href="<?php echo esc_url( 'https://wordpress.org/support/plugin/healthspark/reviews/#new-post' ); ?>" target="_blank" rel="noopener noreferrer" class="button button-primary" style="background: #6366f1; border-color: #6366f1;">
 							<?php esc_html_e( 'Leave a Review', 'healthspark' ); ?>
+						</a>
+						<a href="<?php echo esc_url( 'https://wordpress.org/support/plugin/healthspark/' ); ?>" target="_blank" rel="noopener noreferrer" class="button">
+							<?php esc_html_e( 'Need Help? Support Forum', 'healthspark' ); ?>
 						</a>
 						<button type="button" class="button healthspark-remind-later" data-nonce="<?php echo esc_attr( $nonce ); ?>">
 							<?php esc_html_e( 'Maybe Later', 'healthspark' ); ?>

@@ -54,7 +54,7 @@ $healthspark_modules         = array( 'accessibility', 'performance', 'security'
 			<div class="healthspark-scanning__pulse"></div>
 			<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
 			<h2><?php esc_html_e( 'Scanning your site...', 'healthspark' ); ?></h2>
-			<p><?php esc_html_e( 'Checking accessibility, performance, security, SEO, and compliance.', 'healthspark' ); ?></p>
+			<p><?php esc_html_e( 'Checking WCAG accessibility readiness, performance, security, SEO health, and EU privacy & GDPR diagnostics.', 'healthspark' ); ?></p>
 			<div class="healthspark-scanning__bar"><div class="healthspark-scanning__bar-fill"></div></div>
 		</div>
 	</div>
@@ -65,7 +65,7 @@ $healthspark_modules         = array( 'accessibility', 'performance', 'security'
 		<div class="healthspark-welcome__inner">
 			<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
 			<h2><?php esc_html_e( 'Welcome to HealthSpark', 'healthspark' ); ?></h2>
-			<p><?php esc_html_e( "Your site's vital signs — all in one dashboard. Run your first scan to check accessibility, performance, security, SEO health, and EU compliance.", 'healthspark' ); ?></p>
+			<p><?php esc_html_e( "Your site's vital signs — all in one dashboard. Run your first scan to check WCAG accessibility readiness, performance, security, SEO health, and EU privacy & GDPR diagnostics.", 'healthspark' ); ?></p>
 			<div class="healthspark-welcome__modules">
 				<?php foreach ( $healthspark_modules as $healthspark_mod ) : ?>
 				<div class="healthspark-welcome__module">
@@ -230,7 +230,7 @@ $healthspark_modules         = array( 'accessibility', 'performance', 'security'
 				<ul>
 					<li><?php esc_html_e( 'Unlimited page scans (free: 5 recent pages)', 'healthspark' ); ?></li>
 					<li><?php esc_html_e( 'AI-powered fix recommendations & priority action plans', 'healthspark' ); ?></li>
-					<li><?php esc_html_e( 'PDF compliance & executive health reports', 'healthspark' ); ?></li>
+					<li><?php esc_html_e( 'PDF readiness & executive health reports', 'healthspark' ); ?></li>
 					<li><?php esc_html_e( 'Scheduled scans with score-drop email alerts', 'healthspark' ); ?></li>
 					<li><?php esc_html_e( 'CRA & European Accessibility Act (EAA) readiness checks', 'healthspark' ); ?></li>
 					<li><?php esc_html_e( 'White-label reporting for agencies', 'healthspark' ); ?></li>

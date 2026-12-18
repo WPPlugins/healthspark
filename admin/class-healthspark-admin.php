@@ -18,6 +18,8 @@ class HealthSpark_Admin {
 		add_action( 'admin_menu', array( $this, 'add_menu' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'enqueue_assets' ) );
 		add_filter( 'plugin_action_links_' . HEALTHSPARK_PLUGIN_BASENAME, array( $this, 'plugin_action_links' ) );
+		add_filter( 'plugin_row_meta', array( $this, 'plugin_row_meta' ), 10, 2 );
+		add_filter( 'admin_footer_text', array( $this, 'admin_footer_text' ) );
 	}
 
 	/**
@@ -78,6 +80,47 @@ class HealthSpark_Admin {
 	}
 
 	/**
+	 * Zero-nag plugin row meta links (Support + Rate this plugin).
+	 *
+	 * @param array  $links Existing meta links.
+	 * @param string $file  Current plugin basename.
+	 * @return array
+	 */
+	public function plugin_row_meta( $links, $file ) {
+		if ( HEALTHSPARK_PLUGIN_BASENAME !== $file ) {
+			return $links;
+		}
+
+		$links[] = '<a href="' . esc_url( 'https://wordpress.org/support/plugin/healthspark/' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Support', 'healthspark' ) . '</a>';
+		$links[] = '<a href="' . esc_url( 'https://wordpress.org/support/plugin/healthspark/reviews/#new-post' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Rate this plugin', 'healthspark' ) . '</a>';
+
+		return $links;
+	}
+
+	/**
+	 * Subtle admin footer text strictly on HealthSpark's own admin screens.
+	 *
+	 * @param string $text Existing footer text.
+	 * @return string
+	 */
+	public function admin_footer_text( $text ) {
+		$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
+		if ( ! $screen || false === strpos( (string) $screen->id, 'healthspark' ) ) {
+			return $text;
+		}
+
+		$review_link  = '<a href="' . esc_url( 'https://wordpress.org/support/plugin/healthspark/reviews/#new-post' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Leave a review on WordPress.org', 'healthspark' ) . '</a>';
+		$support_link = '<a href="' . esc_url( 'https://wordpress.org/support/plugin/healthspark/' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Support Forum', 'healthspark' ) . '</a>';
+
+		return sprintf(
+			/* translators: 1: WordPress.org reviews link HTML, 2: WordPress.org support forum link HTML. */
+			esc_html__( 'Using HealthSpark? %1$s or ask a question in the %2$s.', 'healthspark' ),
+			$review_link,
+			$support_link
+		);
+	}
+
+	/**
 	 * Render Dashboard view.
 	 */
 	public function render_dashboard() {
@@ -106,6 +149,15 @@ class HealthSpark_Admin {
 			$modules = array( 'accessibility', 'performance', 'security', 'seo', 'compliance' );
 			foreach ( $modules as $mod ) {
 				$settings['modules_enabled'][ $mod ] = isset( $_POST[ 'module_' . $mod ] );
+			}
+			$weekly_scan             = isset( $_POST['weekly_scan'] );
+			$settings['weekly_scan'] = $weekly_scan;
+			if ( $weekly_scan ) {
+				if ( ! wp_next_scheduled( 'healthspark_scheduled_scan' ) ) {
+					wp_schedule_event( time() + WEEK_IN_SECONDS, 'weekly', 'healthspark_scheduled_scan' );
+				}
+			} else {
+				wp_clear_scheduled_hook( 'healthspark_scheduled_scan' );
 			}
 			if ( HealthSpark_Helpers::is_pro() ) {
 				$settings['email_reports'] = isset( $_POST['email_reports'] );

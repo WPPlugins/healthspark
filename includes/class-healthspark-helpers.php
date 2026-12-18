@@ -197,7 +197,7 @@ class HealthSpark_Helpers {
             'performance'   => __( 'Performance', 'healthspark' ),
             'security'      => __( 'Security', 'healthspark' ),
             'seo'           => __( 'SEO Health', 'healthspark' ),
-            'compliance'    => __( 'Compliance', 'healthspark' ),
+            'compliance'    => __( 'Privacy & GDPR', 'healthspark' ),
         );
         return isset( $labels[ $module ] ) ? $labels[ $module ] : ucfirst( $module );
     }

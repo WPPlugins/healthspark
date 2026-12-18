@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:       HealthSpark – Site Health Dashboard
+ * Plugin Name:       HealthSpark – Site Health Dashboard, Site Audit & Health Check
  * Plugin URI:        https://wordpress.org/plugins/healthspark/
- * Description:       Complete WordPress site health overview in one dashboard. Monitor accessibility, performance, security, SEO health, and EU compliance with one-click fixes.
- * Version:           1.1.1
+ * Description:       Run a one-click site checkup and health audit in one dashboard: security, SEO, WCAG accessibility, performance, and EU GDPR diagnostics + fixes.
+ * Version:           1.1.2
  * Author:            PluginJoy
  * Author URI:        https://pluginjoy.com
  * License:           GPL-2.0-or-later
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'HEALTHSPARK_VERSION', '1.1.1' );
+define( 'HEALTHSPARK_VERSION', '1.1.2' );
 define( 'HEALTHSPARK_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'HEALTHSPARK_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'HEALTHSPARK_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );
